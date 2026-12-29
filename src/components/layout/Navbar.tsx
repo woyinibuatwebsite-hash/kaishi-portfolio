@@ -46,7 +46,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
             >
               <img
                 src="/assets/icon-kai-cat1.png"
-                alt="Kai Shi"
+                alt="Xin"
                 className="w-6 h-6 object-contain"
                 style={{
                   imageRendering: 'pixelated',
@@ -67,7 +67,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
               className="font-pixel text-[13px] text-[#cc1133] tracking-widest hidden sm:block"
               style={{ textShadow: '0 0 12px rgba(204,17,51,0.9), 0 0 25px rgba(204,17,51,0.4)' }}
             >
-              KAI SHI
+              XIN
             </span>
           </motion.button>
 
