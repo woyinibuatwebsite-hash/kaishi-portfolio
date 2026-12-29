@@ -15,9 +15,7 @@ interface KaiShiChatModalProps {
 }
 
 /* ── Config ── */
-const OPENROUTER_API = 'https://openrouter.ai/api/v1/chat/completions';
-const MODEL          = 'openai/gpt-4o-mini';
-const API_KEY        = import.meta.env.VITE_OPENROUTER_API_KEY as string | undefined;
+const MODEL = 'llama-3.3-70b-versatile';
 
 const SYSTEM_PROMPT = `You are Xin — an AI companion living inside a cyberpunk anime-inspired portfolio world.
 
@@ -126,8 +124,6 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
   const [messages, setMessages]       = useState<Message[]>([WELCOME]);
   const [input, setInput]             = useState('');
   const [loading, setLoading]         = useState(false);
-  const [apiKeyInput, setApiKeyInput] = useState('');
-  const [resolvedKey, setResolvedKey] = useState<string | undefined>(API_KEY);
   const [streamText, setStreamText]   = useState('');
   const [glitching, setGlitching]     = useState(false);
   const bottomRef = useRef<HTMLDivElement>(null);
@@ -160,9 +156,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
   }, [open]);
 
   const sendMessage = useCallback(async () => {
-    const key = resolvedKey || apiKeyInput.trim();
-    if (!key || !input.trim() || loading) return;
-    if (!resolvedKey && apiKeyInput.trim()) setResolvedKey(apiKeyInput.trim());
+    if (!input.trim() || loading) return;
 
     const userMsg: Message = {
       id: Date.now().toString(),
@@ -178,21 +172,10 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
     const history = [...messages, userMsg].map(m => ({ role: m.role, content: m.content }));
 
     try {
-      const res = await fetch(OPENROUTER_API, {
+      const res = await fetch('/api/chat', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${key}`,
-          'HTTP-Referer': window.location.href,
-          'X-Title': 'Xin Portfolio',
-        },
-        body: JSON.stringify({
-          model: MODEL,
-          messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history],
-          stream: true,
-          max_tokens: 500,
-          temperature: 0.88,
-        }),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history] }),
       });
 
       if (!res.ok) {
@@ -231,14 +214,14 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
       setMessages(p => [...p, {
         id: (Date.now() + 1).toString(),
         role: 'assistant',
-        content: `✕ TRANSMISSION ERROR ✕\n\n${err instanceof Error ? err.message : 'Unknown error'}.\n\nCheck your API key and try again.`,
+        content: `✕ TRANSMISSION ERROR ✕\n\n${err instanceof Error ? err.message : 'Unknown error'}.\n\nPlease try again later.`,
         timestamp: new Date(),
       }]);
       setStreamText('');
     } finally {
       setLoading(false);
     }
-  }, [input, loading, messages, resolvedKey, apiKeyInput]);
+  }, [input, loading, messages]);
 
   const handleMessageKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     e.stopPropagation();
@@ -246,17 +229,11 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
     if (e.key === 'Escape') onClose();
   };
 
-  const handleApiKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    e.stopPropagation();
-    if (e.key === 'Enter' && apiKeyInput.trim()) setResolvedKey(apiKeyInput.trim());
-    if (e.key === 'Escape') onClose();
-  };
-
   const stopKeyboardPropagation = (e: React.KeyboardEvent<HTMLInputElement>) => {
     e.stopPropagation();
   };
 
-  const needsKey = !resolvedKey;
+  const needsKey = false;
 
   /* ── Portal target ── */
   const portal = (
@@ -400,53 +377,6 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
             </div>
 
             {/* ── API KEY GATE ── */}
-            {needsKey && (
-              <div style={{
-                padding: '10px 18px', flexShrink: 0,
-                background: 'rgba(36,6,12,0.8)',
-                borderBottom: '1px solid rgba(61,15,26,0.7)',
-              }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
-                  <span style={{ color: '#f59e0b', fontSize: '11px' }}>⚠</span>
-                  <span className="font-pixel" style={{ fontSize: '8px', color: '#f59e0b', letterSpacing: '0.1em' }}>
-                    OPENROUTER API KEY REQUIRED
-                  </span>
-                </div>
-                <div style={{ display: 'flex', gap: '8px', alignItems: 'stretch' }}>
-                  <input
-                    type="password"
-                    placeholder="sk-or-v1-..."
-                    value={apiKeyInput}
-                    onChange={e => setApiKeyInput(e.target.value)}
-                    onKeyDown={handleApiKeyDown}
-                    onKeyUp={stopKeyboardPropagation}
-                    className="font-mono"
-                    style={{
-                      flex: 1, background: '#080210', border: '1px solid #2a1018',
-                      padding: '8px 12px', fontSize: '12px', color: '#e8e0e3',
-                      outline: 'none', transition: 'border-color 0.15s',
-                    }}
-                    onFocus={e => (e.target.style.borderColor = '#cc1133')}
-                    onBlur={e => (e.target.style.borderColor = '#2a1018')}
-                  />
-                  <button
-                    onClick={() => apiKeyInput.trim() && setResolvedKey(apiKeyInput.trim())}
-                    className="font-pixel"
-                    style={{
-                      fontSize: '8px', color: '#fff', padding: '8px 16px',
-                      background: '#cc1133', border: 'none', cursor: 'var(--cursor-pointer)',
-                      letterSpacing: '0.1em', whiteSpace: 'nowrap',
-                      clipPath: 'polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px))',
-                    }}
-                  >
-                    CONNECT
-                  </button>
-                </div>
-                <p className="font-mono" style={{ fontSize: '9px', color: '#3a2030', marginTop: '6px' }}>
-                  openrouter.ai · Session only · Not stored anywhere
-                </p>
-              </div>
-            )}
 
             {/* ── MESSAGES ── */}
             <div
@@ -505,7 +435,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
                 <input
                   ref={inputRef}
                   type="text"
-                  placeholder={needsKey ? 'Connect API key first…' : 'Send a message… (Enter)'}
+                  placeholder="Send a message… (Enter)"
                   value={input}
                   disabled={loading || needsKey}
                   onChange={e => setInput(e.target.value)}
