@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useMouseParallax } from '../../hooks/useMouseParallax';
 import { useTypingEffect } from '../../hooks/useTypingEffect';
 import type { SectionId } from '../../App';
-import { XenChatModal } from '../ui/XenChatModal';
+import { KaiShiChatModal } from '../ui/KaiShiChatModal';
 
 /* Glitch flash hook */
 function useGlitchFlash(baseMs = 5000) {
@@ -438,7 +438,7 @@ export function Hero({ onNavigate }: HeroProps) {
       <BottomHUD />
 
       {/* AI CHAT MODAL */}
-      <XenChatModal open={chatOpen} onClose={() => setChatOpen(false)} />
+      <KaiShiChatModal open={chatOpen} onClose={() => setChatOpen(false)} />
     </div>
   );
 }
