@@ -10,15 +10,15 @@ export function Footer() {
           <div className="flex items-center gap-2">
             <img
               src="/assets/icon-kai-cat1.png"
-              alt="Kai Shi"
+              alt="Xin"
               className="w-6 h-6 object-contain"
               style={{ imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #cc1133)' }}
             />
-            <span className="font-pixel text-[8px] text-kai-red">KAI SHI</span>
+            <span className="font-pixel text-[8px] text-kai-red">XIN</span>
           </div>
 
           <div className="font-pixel text-[7px] text-kai-muted text-center leading-relaxed">
-            &copy; 2025 KAI SHI. CRAFTED WITH{' '}
+            &copy; 2026 XIN. CRAFTED WITH{' '}
             <span className="text-kai-red">♥</span>{' '}
             AND WAY TOO MUCH CAFFEINE.
           </div>
