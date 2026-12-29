@@ -15,7 +15,7 @@ interface KaiShiChatModalProps {
 }
 
 /* ── Config ── */
-const MODEL = 'llama-3.3-70b-versatile';
+const MODEL = 'Claude (TokenMurah)';
 
 const SYSTEM_PROMPT = `You are Xin — an AI companion living inside a cyberpunk anime-inspired portfolio world.
 
