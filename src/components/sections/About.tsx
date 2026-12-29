@@ -228,7 +228,7 @@ function ProfileCard({inView}:{inView:boolean}) {
         >
           <img
             src="/assets/kai-icon-anime-wink.png"
-            alt="Kai Shi"
+            alt="Xin"
             className="w-full h-full object-cover object-top transition-transform duration-75"
             style={{
               filter: glitch
@@ -272,7 +272,7 @@ function ProfileCard({inView}:{inView:boolean}) {
               ? `3px 0 #ff0044,-3px 0 #0088ff,0 0 24px ${R}`
               : `0 0 18px ${R}88,2px 2px 0 rgba(204,17,51,0.4)`,
           }}>
-          <span className="text-[#cc1133]" style={{fontSize:'clamp(10px, 3vw, 14px)'}}>✦</span> KAI SHI <span className="text-[#cc1133]" style={{fontSize:'clamp(10px, 3vw, 14px)'}}>✦</span>
+          <span className="text-[#cc1133]" style={{fontSize:'clamp(10px, 3vw, 14px)'}}>✦</span> XIN <span className="text-[#cc1133]" style={{fontSize:'clamp(10px, 3vw, 14px)'}}>✦</span>
         </div>
         <div className="font-pixel text-[9px] tracking-[0.22em] mt-[10px] text-[#8a6878]">
           DIGITAL BUILDER <br></br> CONTENT CREATOR
@@ -981,7 +981,7 @@ function AboutRailStack({inView}: {onNavigate:(id:SectionId)=>void;inView:boolea
         <div className="flex-1 flex flex-col gap-[12px] p-[12px_14px_14px]">
           <div className="flex gap-[12px] items-stretch">
             <div className="relative w-[100px] shrink-0 overflow-hidden border border-[#cc1133]/30 bg-[#0a0208]/90">
-              <img src="/assets/KaiShi-Main.png" alt="Kai Shi" className="w-full h-full min-h-[108px] object-cover object-top block" />
+              <img src="/assets/Xen-Main.png" alt="Xin" className="w-full h-full min-h-[108px] object-cover object-top block" />
               <div className="absolute inset-0 shadow-[inset_0_0_24px_rgba(204,17,51,0.22),0_0_18px_rgba(204,17,51,0.12)] pointer-events-none" />
             </div>
             <div className="min-w-0 flex-1 flex flex-col justify-center gap-[8px]">
