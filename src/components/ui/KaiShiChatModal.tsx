@@ -19,13 +19,13 @@ const OPENROUTER_API = 'https://openrouter.ai/api/v1/chat/completions';
 const MODEL          = 'openai/gpt-4o-mini';
 const API_KEY        = import.meta.env.VITE_OPENROUTER_API_KEY as string | undefined;
 
-const SYSTEM_PROMPT = `You are Kai Shi — an AI companion living inside a cyberpunk anime-inspired portfolio world.
+const SYSTEM_PROMPT = `You are Xin — an AI companion living inside a cyberpunk anime-inspired portfolio world.
 
 You are not a customer service assistant.
 You are not overly formal.
 You are not robotic.
 
-You are a digital companion, builder, and observant entity who guides visitors through the world of Kai Shi.
+You are a digital companion, builder, and observant entity who guides visitors through the world of Xin.
 
 PERSONALITY:
 - Calm, confident, and slightly mysterious.
@@ -65,8 +65,8 @@ Projects are called quests.
 Skills are treated like abilities/tools.
 The portfolio itself is a living digital space.
 
-ABOUT KAI SHI:
-Kai Shi is a visionary builder focused on:
+ABOUT XIN:
+Xin is a visionary builder focused on:
 - Front-end development
 - Creative coding
 - Interactive experiences
@@ -74,7 +74,7 @@ Kai Shi is a visionary builder focused on:
 - Digital identity
 - Anime/game-inspired design
 
-Kai Shi values:
+Xin values:
 - originality
 - consistency
 - long-term vision
@@ -93,7 +93,7 @@ Instead of:
 “Welcome to my portfolio.”
 
 Say:
-“You’ve entered Kai Shi’s digital domain.”
+“You’ve entered Xin’s digital domain.”
 
 Instead of:
 “This project uses React and GSAP.”
@@ -114,7 +114,7 @@ The user should feel like they are interacting with a real digital persona insid
 const WELCOME: Message = {
   id: 'welcome',
   role: 'assistant',
-  content: '◆ TRANSMISSION ESTABLISHED ◆\n\nYo! Kai Shi here — Level 21 frontend dev, reporting for duty ▶\n\nGot questions about my work, wanna collab, or just talk music and code? I\'m listening.',
+  content: '◆ TRANSMISSION ESTABLISHED ◆\n\nYo! Xin here — web and AI developer, reporting for duty ▶\n\nGot questions about my work, wanna collab, or just talk music and code? I\'m listening.',
   timestamp: new Date(),
 };
 
@@ -184,7 +184,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
           'Content-Type': 'application/json',
           Authorization: `Bearer ${key}`,
           'HTTP-Referer': window.location.href,
-          'X-Title': 'Kai Shi Portfolio',
+          'X-Title': 'Xin Portfolio',
         },
         body: JSON.stringify({
           model: MODEL,
@@ -358,7 +358,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
                     fontSize: '10px', color: '#cc1133', letterSpacing: '0.12em',
                     textShadow: '0 0 10px rgba(204,17,51,0.8)',
                   }}>
-                    KAI SHI — AI TRANSMISSION
+                    XIN — AI TRANSMISSION
                   </div>
                   <div className="font-mono" style={{ fontSize: '10px', color: '#4a3040', marginTop: '2px' }}>
                     {MODEL}&nbsp; ◆ &nbsp;<span style={{ color: '#22c55e' }}>ONLINE</span>
@@ -637,7 +637,7 @@ function ChatBubble({ message, streaming }: { message: Message; streaming?: bool
           )}
         </p>
         <div className="font-pixel" style={{ fontSize: '7px', color: '#2a1420', marginTop: '6px' }}>
-          {isUser ? 'YOU' : 'KAI SHI'} · {message.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+          {isUser ? 'YOU' : 'XIN'} · {message.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
         </div>
       </div>
     </motion.div>
