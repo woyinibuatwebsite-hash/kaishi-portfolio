@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useMouseParallax } from '../../hooks/useMouseParallax';
 import { useTypingEffect } from '../../hooks/useTypingEffect';
 import type { SectionId } from '../../App';
-import { KaiShiChatModal } from '../ui/KaiShiChatModal';
+import { XenChatModal } from '../ui/XenChatModal';
 
 /* Glitch flash hook */
 function useGlitchFlash(baseMs = 5000) {
@@ -62,7 +62,7 @@ export function Hero({ onNavigate }: HeroProps) {
   const [chatOpen, setChatOpen] = useState(false);
 
   const typedText = useTypingEffect(
-    ['FRONTEND BUILDER', 'CONTENT CREATOR', 'FULLSTACK EXPLORER', 'SYSTEM FORGER', 'CODE WEAVER'],
+    ['WEB DEVELOPER', 'XEN AI CREATOR', 'GAME DEVELOPER', 'FULLSTACK EXPLORER', 'DIGITAL BUILDER'],
     68, 34, 2000
   );
 
@@ -82,7 +82,7 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.07 }}
       >
         <img
-          src="/assets/KaiShi-Main.png" alt=""
+          src="/assets/Xen-Main.png" alt=""
           className="w-full h-full object-cover object-center"
           style={{ filter: 'brightness(0.52) saturate(1.2)' }}
           draggable={false}
@@ -116,7 +116,7 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.05 }}
       >
         <img
-          src="/assets/kai-nobg-hero.png" alt="Kai Shi"
+          src="/assets/kai-nobg-hero.png" alt="Xin"
           className="w-full h-full object-cover object-center"
           style={{
             filter: 'brightness(0.62) saturate(1.15) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
@@ -166,7 +166,7 @@ export function Hero({ onNavigate }: HeroProps) {
           <span className="font-mono hidden sm:inline" style={{ fontSize: '12px', color: '#fff' }}>～～～</span>
         </motion.div>
 
-        {/* ── NAME: KAI SHI (centered, huge) ── */}
+        {/* ── NAME: XIN (centered, huge) ── */}
         <motion.div
           initial={{ opacity: 0, scale: 0.88 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -213,7 +213,7 @@ export function Hero({ onNavigate }: HeroProps) {
               padding: '0 8px',
             }}
           >
-            <span className="glitch-text" data-text="KAI SHI">KAI SHI</span>
+            <span className="glitch-text" data-text="XIN">XIN</span>
 
             {/* JS glitch slice overlay */}
             <AnimatePresence>
@@ -228,7 +228,7 @@ export function Hero({ onNavigate }: HeroProps) {
                       fontSize: 'clamp(2.25rem, 16vw, 8rem)', lineHeight: 0.92, letterSpacing: '0.06em',
                       color: '#ff2255', transform: 'translateX(6px)', opacity: 0.8, whiteSpace: 'nowrap',
                     }}>
-                    KAI SHI
+                    XIN
                   </span>
                 </motion.span>
               )}
@@ -282,7 +282,7 @@ export function Hero({ onNavigate }: HeroProps) {
             textShadow: '0 1px 8px rgba(0,0,0,0.8)',
           }}>
             <span style={{ color: '#cc1133', marginRight: '7px' }}>◆</span>
-            I build digital experiences through code,<br className="hidden sm:inline" />
+            I build AI experiences, websites and games through code,<br className="hidden sm:inline" />
             curiosity, and endless exploration.
           </p>
           <p className="font-mono" style={{
@@ -374,7 +374,7 @@ export function Hero({ onNavigate }: HeroProps) {
           </button>
         </div>
 
-        {/* ── AI KAI SHI CTA ── */}
+        {/* ── AI XIN CTA ── */}
         <AIChatButton onClick={() => setChatOpen(true)} />
       </motion.div>
 
@@ -438,7 +438,7 @@ export function Hero({ onNavigate }: HeroProps) {
       <BottomHUD />
 
       {/* AI CHAT MODAL */}
-      <KaiShiChatModal open={chatOpen} onClose={() => setChatOpen(false)} />
+      <XenChatModal open={chatOpen} onClose={() => setChatOpen(false)} />
     </div>
   );
 }
@@ -734,7 +734,7 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
           textShadow: hovered ? '0 0 12px rgba(204,17,51,0.8)' : '0 0 6px rgba(204,17,51,0.4)',
           transition: 'color 0.15s, text-shadow 0.15s',
         }}>
-        TALK TO KAI SHI
+        TALK TO XIN
       </span>
 
       {/* Signal icon */}
