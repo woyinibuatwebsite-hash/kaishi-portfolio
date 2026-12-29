@@ -171,7 +171,7 @@ const MAIN_PROJECTS: Project[] = [
   },
   {
     id: 'kaishi',
-    title: 'Kaishi Portfolio v3',
+    title: 'Xin Portfolio',
     category: 'WEB',
     year: '2026',
     status: 'SHIPPED',
@@ -181,7 +181,7 @@ const MAIN_PROJECTS: Project[] = [
     tools: ['React', 'TypeScript', 'Framer', 'Tailwind', 'Vite'],
     links: [
       { label: 'YOU ARE HERE', href: '#' },
-      { label: 'GITHUB', href: 'https://github.com/syfaarizal/kaishi-portfolio' },
+      { label: 'GITHUB', href: 'https://github.com/woyinibuatwebsite-hash/kaishi-portfolio' },
     ],
     accent: '#cc1133',
   },
