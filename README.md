@@ -1,4 +1,4 @@
-# 🎮 KAI SHI — Cyberpunk Anime Portfolio
+# 🎮 XIN — Cyberpunk Anime Portfolio
 
 > *"Level up your digital journey."*
 
