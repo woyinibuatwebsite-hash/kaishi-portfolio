@@ -14,11 +14,11 @@ const SECTION_LABELS: Record<SectionId, string> = {
 };
 
 const socials = [
-  { label: 'GITHUB', handle: 'kaishi-portfolio', href: 'https://github.com/syfaarizal/kaishi-portfolio' },
-  { label: 'TWITTER / X', handle: '@kaishiscd', href: 'https://twitter.com/kaishiscd' },
-  { label: 'INSTAGRAM', handle: '@kaishiscd', href: 'https://instagram.com/kaishiscd' },
-  { label: 'TIKTOK', handle: '@kaishiscd', href: 'https://tiktok.com/@kaishiscd' },
-  { label: 'YOUTUBE', handle: '@kaishiscd', href: 'https://youtube.com/@kaishiscd' },
+  { label: 'GITHUB', handle: 'kaishi-portfolio', href: 'https://github.com/woyinibuatwebsite-hash/kaishi-portfolio' },
+  { label: 'TWITTER / X', handle: 'XIN', href: 'https://github.com/woyinibuatwebsite-hash' },
+  { label: 'INSTAGRAM', handle: 'XIN', href: 'https://github.com/woyinibuatwebsite-hash' },
+  { label: 'TIKTOK', handle: 'XIN', href: 'https://github.com/woyinibuatwebsite-hash' },
+  { label: 'YOUTUBE', handle: 'XIN', href: 'https://github.com/woyinibuatwebsite-hash' },
   { label: 'JOIN DISCORD SERVER', handle: 'discord.gg/84NbEnYNdN', href: 'https://discord.gg/84NbEnYNdN' },
 ];
 
@@ -234,7 +234,7 @@ export function Contact({ onNavigate }: ContactProps) {
       <div className="pointer-events-none absolute right-4 top-4 z-[3] hidden text-right sm:block">
         <div className="flex items-center justify-end gap-1.5 font-pixel text-[7px] text-[#cc1133]">
           <Icon name="spark" className="h-3 w-3" />
-          <span>KAISHI PORTAL V1.0</span>
+          <span>XIN PORTAL V1.0</span>
           <Icon name="spark" className="h-3 w-3" />
         </div>
         <div className="mt-2 h-px w-full bg-[#cc1133]/30" />
