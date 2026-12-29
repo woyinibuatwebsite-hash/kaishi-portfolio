@@ -469,7 +469,7 @@ function BiographyPanel({inView}:{inView:boolean}) {
           </div>
           <div className="p-[10px_14px_12px] flex flex-col gap-[5px]">
             {([
-              {prompt:'$', pre:'project : ', val:'kai-shi.exe',       col:R2, fsz:'clamp(10px, 2.5vw, 13px)'},
+              {prompt:'$', pre:'project : ', val:'xin.exe',       col:R2, fsz:'clamp(10px, 2.5vw, 13px)'},
               {prompt:'$', pre:'stack   : ', val:'react · next.js · node', col:'#88c4ff', fsz:'clamp(10px, 2.5vw, 13px)'},
               {prompt:'$', pre:'status  : ', val:'HYPERFOCUS ENGAGED ▌',    col:'#22c55e', fsz:'clamp(10px, 2.5vw, 13px)'},
             ]).map((ln,i)=>(
