@@ -82,7 +82,7 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.07 }}
       >
         <img
-          src="/assets/Xin-Main.png" alt=""
+          src="/assets/Xin-Main.svg" alt=""
           className="w-full h-full object-cover object-center"
           style={{ filter: 'brightness(0.28) saturate(1.1) blur(6px)' }}
           draggable={false}
@@ -116,7 +116,7 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.05 }}
       >
         <img
-          src="/assets/Xin-Main.png" alt="Xin"
+          src="/assets/Xin-Main.svg" alt="Xin"
           className="w-full h-full object-cover object-center"
           style={{
             filter: 'brightness(0.92) saturate(1.1) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
