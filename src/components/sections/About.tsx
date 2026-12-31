@@ -227,7 +227,7 @@ function ProfileCard({inView}:{inView:boolean}) {
           }}
         >
           <img
-            src="/assets/kai-icon-anime-wink.png"
+            src="/assets/xin-icon.png"
             alt="Xin"
             className="w-full h-full object-cover object-top transition-transform duration-75"
             style={{
@@ -432,7 +432,7 @@ function BiographyPanel({inView}:{inView:boolean}) {
               </div>
             </div>
             <div className="w-[70px] sm:w-[100px] h-[70px] sm:h-[100px] shrink-0 flex items-center justify-center">
-              <img src="/assets/kai-icon-chibi.png" alt="code" width={28} height={28} style={{filter:`drop-shadow(0 0 6px ${R})`}} className="w-full h-full object-contain [image-rendering:pixelated]" />
+              <img src="/assets/xin-icon.png" alt="code" width={28} height={28} style={{filter:`drop-shadow(0 0 6px ${R})`}} className="w-full h-full object-contain [image-rendering:pixelated]" />
             </div>
           </div>
         </motion.div>
@@ -981,7 +981,7 @@ function AboutRailStack({inView}: {onNavigate:(id:SectionId)=>void;inView:boolea
         <div className="flex-1 flex flex-col gap-[12px] p-[12px_14px_14px]">
           <div className="flex gap-[12px] items-stretch">
             <div className="relative w-[100px] shrink-0 overflow-hidden border border-[#cc1133]/30 bg-[#0a0208]/90">
-              <img src="/assets/Xen-Main.png" alt="Xin" className="w-full h-full min-h-[108px] object-cover object-top block" />
+              <img src="/assets/Xin-Main.png" alt="Xin" className="w-full h-full min-h-[108px] object-cover object-top block" />
               <div className="absolute inset-0 shadow-[inset_0_0_24px_rgba(204,17,51,0.22),0_0_18px_rgba(204,17,51,0.12)] pointer-events-none" />
             </div>
             <div className="min-w-0 flex-1 flex flex-col justify-center gap-[8px]">

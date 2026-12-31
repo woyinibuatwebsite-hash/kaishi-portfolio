@@ -82,9 +82,9 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.07 }}
       >
         <img
-          src="/assets/Xen-Main.png" alt=""
+          src="/assets/Xin-Main.png" alt=""
           className="w-full h-full object-cover object-center"
-          style={{ filter: 'brightness(0.52) saturate(1.2)' }}
+          style={{ filter: 'brightness(0.28) saturate(1.1) blur(6px)' }}
           draggable={false}
         />
       </motion.div>
@@ -116,10 +116,10 @@ export function Hero({ onNavigate }: HeroProps) {
         style={{ scale: 1.05 }}
       >
         <img
-          src="/assets/kai-nobg-hero.png" alt="Xin"
+          src="/assets/Xin-Main.png" alt="Xin"
           className="w-full h-full object-cover object-center"
           style={{
-            filter: 'brightness(0.62) saturate(1.15) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
+            filter: 'brightness(0.92) saturate(1.1) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
           }}
           draggable={false}
         />
