@@ -11,7 +11,7 @@ export default async function handler(req, res) {
     const upstream = await fetch('https://tokenmurah.net/v1/chat/completions', {
       method: 'POST',
       headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'claude-opus-5.5', messages, max_tokens: 500, temperature: 0.8, stream: true }),
+      body: JSON.stringify({ model: 'claude-opus-5.6', messages, max_tokens: 500, temperature: 0.8, stream: true }),
       signal: AbortSignal.timeout(25000)
     });
     if (!upstream.ok) {
