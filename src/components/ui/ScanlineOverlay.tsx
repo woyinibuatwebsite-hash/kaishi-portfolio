@@ -13,7 +13,7 @@ export function ScanlineOverlay() {
         className="pointer-events-none fixed left-0 w-full z-[9997] opacity-10"
         style={{
           height: '120px',
-          background: 'linear-gradient(to bottom, transparent, rgba(204,17,51,0.15), transparent)',
+          background: 'linear-gradient(to bottom, transparent, rgba(235,235,235,0.15), transparent)',
           animation: 'scanline 5s linear infinite',
           top: 0,
         }}

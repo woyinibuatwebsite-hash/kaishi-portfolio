@@ -5,12 +5,12 @@
 @tailwind utilities;
 
 :root {
-  --kai-red: #cc1133;
-  --kai-crimson: #ff1144;
-  --kai-glow: #ff2255;
+  --kai-red: #ebebeb;
+  --kai-crimson: #ebebeb;
+  --kai-glow: #ebebeb;
   --kai-bg: #080808;
-  --kai-panel: #110a0d;
-  --kai-border: #3d0f1a;
+  --kai-panel: #0c0c0c;
+  --kai-border: #1e1e1e;
 
 /* Custom cursors — using SVG files from public/assets/cursor/
    SVG cursors must use <svg xmlns cursor="none"> + hotspot rect to work.
@@ -70,14 +70,14 @@ body [contenteditable] {
 html { scroll-behavior: smooth; }
 
 ::selection {
-  background: rgba(204, 17, 51, 0.55);
+  background: rgba(235,235,235,0.55);
   color: #fff;
 }
 
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: #080808; }
-::-webkit-scrollbar-thumb { background: #cc1133; border-radius: 2px; }
-::-webkit-scrollbar-thumb:hover { background: #ff1144; }
+::-webkit-scrollbar-thumb { background: #ebebeb; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #ebebeb; }
 
 /* Moving scanline */
 @keyframes scanline {
@@ -108,12 +108,12 @@ html { scroll-behavior: smooth; }
   width: 100%; height: 100%;
 }
 .glitch-text::before {
-  color: #ff1144;
+  color: #ebebeb;
   animation: glitch1 4s infinite;
   opacity: 0.6;
 }
 .glitch-text::after {
-  color: #0088ff;
+  color: #6d6d6d;
   animation: glitch2 4s infinite 0.05s;
   opacity: 0.4;
 }
@@ -143,34 +143,34 @@ html { scroll-behavior: smooth; }
 }
 
 .text-glow {
-  text-shadow: 0 0 8px rgba(204,17,51,0.9), 0 0 20px rgba(204,17,51,0.5);
+  text-shadow: 0 0 8px rgba(235,235,235,0.9), 0 0 20px rgba(235,235,235,0.5);
 }
 
 .hud-panel {
-  background: rgba(13, 4, 8, 0.88);
+  background: rgba(7,7,7,0.88);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(61,15,26,0.8);
-  box-shadow: 0 0 20px rgba(204,17,51,0.08), inset 0 0 20px rgba(0,0,0,0.5);
+  border: 1px solid rgba(30,30,30,0.8);
+  box-shadow: 0 0 20px rgba(235,235,235,0.08), inset 0 0 20px rgba(0,0,0,0.5);
 }
 
 .kai-progress {
   height: 6px;
-  background: rgba(61,15,26,0.8);
+  background: rgba(30,30,30,0.8);
   position: relative;
   overflow: hidden;
 }
 
 .nav-link {
-  color: #7a6068;
+  color: #696969;
   transition: color 0.2s, text-shadow 0.2s;
 }
 .nav-link:hover {
-  color: #e8e0e3;
-  text-shadow: 0 0 8px rgba(204,17,51,0.8);
+  color: #e3e3e3;
+  text-shadow: 0 0 8px rgba(235,235,235,0.8);
 }
 .nav-link.active {
-  color: #cc1133;
-  text-shadow: 0 0 10px rgba(204,17,51,0.9);
+  color: #ebebeb;
+  text-shadow: 0 0 10px rgba(235,235,235,0.9);
 }
 
 /* Floating particle */

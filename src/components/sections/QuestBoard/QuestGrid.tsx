@@ -9,14 +9,14 @@ interface QuestGridProps {
 }
 
 const statusColor: Record<string, string> = {
-  COMPLETED: '#22c55e',
-  IN_PROGRESS: '#f59e0b',
-  PLANNING: '#6b7280',
-  PLAYABLE: '#cc1133',
+  COMPLETED: '#898989',
+  IN_PROGRESS: '#a7a7a7',
+  PLANNING: '#727272',
+  PLAYABLE: '#ebebeb',
 };
 
 // Corner bracket accent for anime HUD feel
-function CornerBrackets({ color = '#cc1133', size = 12 }: { color?: string; size?: number }) {
+function CornerBrackets({ color = '#ebebeb', size = 12 }: { color?: string; size?: number }) {
   return (
     <div className="pointer-events-none absolute inset-0" aria-hidden="true">
       <span
@@ -100,7 +100,7 @@ function DifficultyStars({ difficulty, color }: { difficulty: number; color: str
           key={si}
           style={{
             fontSize: 'clamp(7px, 1.2vw, 12px)',
-            color: si < difficulty ? color : 'rgba(61,15,26,0.6)',
+            color: si < difficulty ? color : 'rgba(30,30,30,0.6)',
             textShadow: si < difficulty ? `0 0 6px ${color}66` : 'none',
           }}
         >
@@ -121,7 +121,7 @@ function PlayButton({ onClick }: { onClick: (e: React.MouseEvent) => void }) {
       className="font-pixel flex items-center gap-1 px-2 sm:px-2.5 py-0.5 sm:py-1 border border-kai-red/50 text-kai-red/80 hover:text-white hover:border-kai-red hover:bg-kai-red/20 transition-all"
       style={{
         fontSize: 'clamp(5px, 0.9vw, 7px)',
-        boxShadow: '0 0 6px rgba(204,17,51,0.2)',
+        boxShadow: '0 0 6px rgba(235,235,235,0.2)',
         animation: 'play-pulse 3s ease-in-out infinite',
       }}
     >
@@ -129,8 +129,8 @@ function PlayButton({ onClick }: { onClick: (e: React.MouseEvent) => void }) {
       PLAY
       <style>{`
         @keyframes play-pulse {
-          0%, 100% { boxShadow: 0 0 4px rgba(204,17,51,0.2); }
-          50% { boxShadow: 0 0 12px rgba(204,17,51,0.5); }
+          0%, 100% { boxShadow: 0 0 4px rgba(235,235,235,0.2); }
+          50% { boxShadow: 0 0 12px rgba(235,235,235,0.5); }
         }
       `}</style>
     </motion.button>
@@ -153,7 +153,7 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
             onClick={() => onSelectQuest(quest)}
             className="group relative cursor-pointer overflow-hidden"
             style={{
-              background: completed ? `${quest.color}07` : 'rgba(13,4,8,0.7)',
+              background: completed ? `${quest.color}07` : 'rgba(7,7,7,0.7)',
               border: `1px solid ${quest.color}28`,
               boxShadow: 'none',
               transition: 'border-color 0.2s, box-shadow 0.2s, background 0.2s',
@@ -196,7 +196,7 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
                   className="font-pixel tracking-[0.2em] shrink-0"
                   style={{
                     fontSize: 'clamp(5px, 0.9vw, 8px)',
-                    color: '#7a6068',
+                    color: '#696969',
                   }}
                 >
                   {quest.type}
@@ -209,7 +209,7 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
                 className="font-pixel tracking-wide mb-1.5 sm:mb-2 leading-tight"
                 style={{
                   fontSize: 'clamp(11px, 1.8vw, 16px)',
-                  color: '#e8d8dc',
+                  color: '#dddddd',
                   transition: 'color 0.2s',
                 }}
               >
@@ -226,7 +226,7 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
                 className="leading-relaxed mb-2.5 sm:mb-3"
                 style={{
                   fontSize: 'clamp(9px, 1.3vw, 12px)',
-                  color: '#7a6068',
+                  color: '#696969',
                   display: '-webkit-box',
                   WebkitLineClamp: 2,
                   WebkitBoxOrient: 'vertical',
@@ -244,15 +244,15 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
                     className="font-pixel px-1 sm:px-1.5 py-0.5"
                     style={{
                       fontSize: 'clamp(5px, 0.85vw, 7px)',
-                      border: '1px solid rgba(122,96,104,0.3)',
-                      color: 'rgba(122,96,104,0.8)',
+                      border: '1px solid rgba(105,105,105,0.3)',
+                      color: 'rgba(105,105,105,0.8)',
                     }}
                   >
                     {tag}
                   </span>
                 ))}
                 {quest.tags.length > 3 && (
-                  <span className="font-pixel px-1 py-0.5" style={{ fontSize: 'clamp(5px, 0.85vw, 7px)', color: 'rgba(122,96,104,0.5)' }}>
+                  <span className="font-pixel px-1 py-0.5" style={{ fontSize: 'clamp(5px, 0.85vw, 7px)', color: 'rgba(105,105,105,0.5)' }}>
                     +{quest.tags.length - 3}
                   </span>
                 )}
@@ -261,12 +261,12 @@ export function QuestGrid({ quests, onSelectQuest, onLaunchGame, isQuestComplete
               {/* Footer */}
               <div
                 className="flex items-center justify-between pt-2 sm:pt-3"
-                style={{ borderTop: '1px solid rgba(61,15,26,0.5)' }}
+                style={{ borderTop: '1px solid rgba(30,30,30,0.5)' }}
               >
                 <div className="flex items-center gap-1.5">
                   <span
                     className="font-pixel"
-                    style={{ fontSize: 'clamp(6px, 1vw, 9px)', color: 'rgba(122,96,104,0.7)' }}
+                    style={{ fontSize: 'clamp(6px, 1vw, 9px)', color: 'rgba(105,105,105,0.7)' }}
                   >
                     REWARD
                   </span>

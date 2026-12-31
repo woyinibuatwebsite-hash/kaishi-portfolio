@@ -192,7 +192,7 @@ export function Loadout({ onNavigate }: LoadoutProps) {
   return (
     <section
       className="relative w-full h-full overflow-y-auto overflow-x-hidden overscroll-contain"
-      style={{ background: '#07020a' }}
+      style={{ background: '#040404' }}
     >
       <div className="pointer-events-none sticky top-0 z-0 -mb-[100vh] h-screen overflow-hidden">
         <video
@@ -207,7 +207,7 @@ export function Loadout({ onNavigate }: LoadoutProps) {
         >
           <source src="/assets/loadout-background.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0" style={{ background: 'rgba(7,2,10,0.74)', zIndex: 1 }} />
+        <div className="absolute inset-0" style={{ background: 'rgba(4,4,4,0.74)', zIndex: 1 }} />
         <div className="relative z-[2] h-full">
           <PixelGrid />
         </div>
@@ -218,34 +218,34 @@ export function Loadout({ onNavigate }: LoadoutProps) {
         className="hidden lg:flex fixed right-5 top-1/2 -translate-y-1/2 z-10 flex-col items-center gap-3"
         aria-hidden="true"
       >
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.4)' }}>◇</span>
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.4)' }}>◇</span>
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.7)' }}>◇</span>
-        <span className="font-pixel text-[10px]" style={{ color: '#cc1133' }}>◆</span>
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.7)' }}>◇</span>
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.4)' }}>◇</span>
-        <span className="font-pixel text-[8px]" style={{ color: 'rgba(204,17,51,0.4)' }}>◇</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.4)' }}>◇</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.4)' }}>◇</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.7)' }}>◇</span>
+        <span className="font-pixel text-[10px]" style={{ color: '#ebebeb' }}>◆</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.7)' }}>◇</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.4)' }}>◇</span>
+        <span className="font-pixel text-[8px]" style={{ color: 'rgba(235,235,235,0.4)' }}>◇</span>
       </div>
 
       <div className="relative z-10 flex flex-col pt-20 pb-10 sm:pt-24 md:pt-[80px] sm:pb-10 md:pb-10 px-4 sm:px-6 md:px-8 lg:px-10 min-h-full h-full">
         {/* Header */}
         <header className="mb-6 sm:mb-7 md:mb-8">
           <div className="flex items-center gap-3 mb-2.5 sm:mb-3">
-            <span className="font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#cc1133]/70">
+            <span className="font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#ebebeb]/70">
               [ LOADOUT.MOD ]
             </span>
-            <span className="block h-px flex-1 max-w-[80px] sm:max-w-[100px] md:max-w-[120px] bg-gradient-to-r from-[#cc1133]/40 to-transparent" />
+            <span className="block h-px flex-1 max-w-[80px] sm:max-w-[100px] md:max-w-[120px] bg-gradient-to-r from-[#ebebeb]/40 to-transparent" />
           </div>
           <h1
-            className="font-pixel text-[#cc1133] tracking-widest leading-none"
+            className="font-pixel text-[#ebebeb] tracking-widest leading-none"
             style={{
               fontSize: 'clamp(18px, 3.4vw, 40px)',
-              textShadow: '0 0 18px rgba(204,17,51,0.55), 0 0 36px rgba(204,17,51,0.25)',
+              textShadow: '0 0 18px rgba(235,235,235,0.55), 0 0 36px rgba(235,235,235,0.25)',
             }}
           >
             EQUIPPED GEAR
           </h1>
-          <p className="mt-2 text-[10px] sm:text-[11px] md:text-[12px] lg:text-[13px] tracking-[0.18em] sm:tracking-[0.22em] text-[#7a6068] max-w-[640px] leading-relaxed">
+          <p className="mt-2 text-[10px] sm:text-[11px] md:text-[12px] lg:text-[13px] tracking-[0.18em] sm:tracking-[0.22em] text-[#696969] max-w-[640px] leading-relaxed">
             Tools I keep slotted for daily work. Filter by category — no filler, no badges for the sake of badges.
           </p>
         </header>
@@ -260,10 +260,10 @@ export function Loadout({ onNavigate }: LoadoutProps) {
                 onClick={() => setFilter(f.id)}
                 className="px-2.5 sm:px-3 py-1 sm:py-1.5 font-pixel text-[8px] sm:text-[9px] tracking-[0.16em] sm:tracking-[0.18em] transition-all min-h-[36px] sm:min-h-0"
                 style={{
-                  border: `1px solid ${active ? '#cc1133' : 'rgba(122,96,104,0.45)'}`,
-                  color: active ? '#cc1133' : '#7a6068',
-                  background: active ? 'rgba(204,17,51,0.08)' : 'transparent',
-                  boxShadow: active ? '0 0 10px rgba(204,17,51,0.4)' : 'none',
+                  border: `1px solid ${active ? '#ebebeb' : 'rgba(105,105,105,0.45)'}`,
+                  color: active ? '#ebebeb' : '#696969',
+                  background: active ? 'rgba(235,235,235,0.08)' : 'transparent',
+                  boxShadow: active ? '0 0 10px rgba(235,235,235,0.4)' : 'none',
                 }}
               >
                 {f.label}
@@ -271,7 +271,7 @@ export function Loadout({ onNavigate }: LoadoutProps) {
             );
           })}
 
-          <span className="ml-auto font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#7a6068]">
+          <span className="ml-auto font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#696969]">
             {String(visible.length).padStart(2, '0')} / {String(ITEMS.length).padStart(2, '0')} ACTIVE
           </span>
         </div>
@@ -287,26 +287,26 @@ export function Loadout({ onNavigate }: LoadoutProps) {
                   <div className="flex items-center gap-2 sm:gap-3 mt-5 sm:mt-6 mb-2.5 sm:mb-3">
                     <span
                       className="font-pixel shrink-0"
-                      style={{ fontSize: 'clamp(9px, 1.4vw, 11px)', color: '#cc1133' }}
+                      style={{ fontSize: 'clamp(9px, 1.4vw, 11px)', color: '#ebebeb' }}
                     >
                       ◆
                     </span>
                     <span
                       className="font-pixel uppercase font-bold shrink-0"
-                      style={{ fontSize: 'clamp(9px, 1.4vw, 11px)', color: '#cc1133', letterSpacing: '0.3em' }}
+                      style={{ fontSize: 'clamp(9px, 1.4vw, 11px)', color: '#ebebeb', letterSpacing: '0.3em' }}
                     >
                       {meta.label}
                     </span>
                     <span
                       className="font-pixel hidden sm:inline truncate"
-                      style={{ fontSize: 'clamp(8px, 1.2vw, 10px)', color: '#7a6068' }}
+                      style={{ fontSize: 'clamp(8px, 1.2vw, 10px)', color: '#696969' }}
                     >
                       {meta.comment}
                     </span>
                     <span
                       className="block h-px flex-1"
                       style={{
-                        background: 'linear-gradient(to right, rgba(204,17,51,0.3), transparent)',
+                        background: 'linear-gradient(to right, rgba(235,235,235,0.3), transparent)',
                       }}
                     />
                   </div>
@@ -357,37 +357,37 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
       className="group relative flex flex-row"
       style={{
         height: 'clamp(60px, 8vw, 72px)',
-        background: 'rgba(13,4,8,0.75)',
-        border: '1px solid rgba(61,15,26,0.9)',
+        background: 'rgba(7,7,7,0.75)',
+        border: '1px solid rgba(30,30,30,0.9)',
         clipPath:
           'polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)',
         transition: 'border-color 0.2s, box-shadow 0.2s',
       }}
       onMouseEnter={e => {
-        (e.currentTarget as HTMLElement).style.borderColor = 'rgba(204,17,51,0.6)';
-        (e.currentTarget as HTMLElement).style.boxShadow = '0 0 16px rgba(204,17,51,0.12)';
+        (e.currentTarget as HTMLElement).style.borderColor = 'rgba(235,235,235,0.6)';
+        (e.currentTarget as HTMLElement).style.boxShadow = '0 0 16px rgba(235,235,235,0.12)';
       }}
       onMouseLeave={e => {
-        (e.currentTarget as HTMLElement).style.borderColor = 'rgba(61,15,26,0.9)';
+        (e.currentTarget as HTMLElement).style.borderColor = 'rgba(30,30,30,0.9)';
         (e.currentTarget as HTMLElement).style.boxShadow = 'none';
       }}
     >
       {/* Corner accents on hover (border-only) */}
       <span
         className="absolute top-0 left-0 w-2 h-2 opacity-0 group-hover:opacity-100 transition-opacity"
-        style={{ borderTop: '2px solid #cc1133', borderLeft: '2px solid #cc1133' }}
+        style={{ borderTop: '2px solid #ebebeb', borderLeft: '2px solid #ebebeb' }}
       />
       <span
         className="absolute top-0 right-0 w-2 h-2 opacity-0 group-hover:opacity-100 transition-opacity"
-        style={{ borderTop: '2px solid #cc1133', borderRight: '2px solid #cc1133' }}
+        style={{ borderTop: '2px solid #ebebeb', borderRight: '2px solid #ebebeb' }}
       />
       <span
         className="absolute bottom-0 left-0 w-2 h-2 opacity-0 group-hover:opacity-100 transition-opacity"
-        style={{ borderBottom: '2px solid #cc1133', borderLeft: '2px solid #cc1133' }}
+        style={{ borderBottom: '2px solid #ebebeb', borderLeft: '2px solid #ebebeb' }}
       />
       <span
         className="absolute bottom-0 right-0 w-2 h-2 opacity-0 group-hover:opacity-100 transition-opacity"
-        style={{ borderBottom: '2px solid #cc1133', borderRight: '2px solid #cc1133' }}
+        style={{ borderBottom: '2px solid #ebebeb', borderRight: '2px solid #ebebeb' }}
       />
 
       {/* Left block */}
@@ -399,15 +399,15 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
           className="font-pixel leading-none"
           style={{
             fontSize: 'clamp(18px, 2.6vw, 24px)',
-            color: '#cc1133',
-            textShadow: '0 0 8px rgba(204,17,51,0.5)',
+            color: '#ebebeb',
+            textShadow: '0 0 8px rgba(235,235,235,0.5)',
           }}
         >
           {item.short}
         </span>
         <span
           className="font-pixel tracking-wide block min-w-0 break-words"
-          style={{ fontSize: 'clamp(9px, 1.2vw, 11px)', color: '#e8d8dc' }}
+          style={{ fontSize: 'clamp(9px, 1.2vw, 11px)', color: '#dddddd' }}
           title={item.name}
         >
           {item.name}
@@ -415,7 +415,7 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
         <div className="flex items-center justify-between mt-0.5 gap-1 min-w-0">
           <span
             className="font-pixel tracking-widest whitespace-nowrap shrink-0"
-            style={{ fontSize: 'clamp(7px, 0.9vw, 9px)', color: '#7a6068' }}
+            style={{ fontSize: 'clamp(7px, 0.9vw, 9px)', color: '#696969' }}
           >
             {item.mark} {item.years}
           </span>
@@ -423,8 +423,8 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
             className="font-pixel px-1 pt-1 whitespace-nowrap shrink-0"
             style={{
               fontSize: 'clamp(6px, 0.8vw, 8px)',
-              color: '#7a6068',
-              border: '1px solid rgba(122,96,104,0.35)',
+              color: '#696969',
+              border: '1px solid rgba(105,105,105,0.35)',
             }}
           >
             {CAT_LABEL[item.category]}
@@ -447,8 +447,8 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
             width: 'clamp(26px, 3.6vw, 32px)',
             height: 'clamp(26px, 3.6vw, 32px)',
             opacity: 0.12,
-            color: '#cc1133',
-            filter: 'sepia(1) saturate(5) hue-rotate(310deg)',
+            color: '#ebebeb',
+            filter: 'grayscale(1)',
             userSelect: 'none',
             display: 'inline-flex',
             alignItems: 'center',
@@ -459,7 +459,7 @@ function ItemCard({ item, idx }: { item: Item; idx: number }) {
         </span>
         <span
           className="absolute left-0 top-2 bottom-2"
-          style={{ width: '1px', background: 'rgba(204,17,51,0.2)' }}
+          style={{ width: '1px', background: 'rgba(235,235,235,0.2)' }}
         />
       </div>
     </motion.div>
@@ -500,16 +500,16 @@ function SectionNav({ active, onNavigate }: { active: SectionId; onNavigate: (id
                 animate={{
                   width:       isActive ? '11px' : '8px',
                   height:      isActive ? '11px' : '8px',
-                  background:  isActive ? '#cc1133' : 'transparent',
-                  borderColor: isActive ? '#cc1133' : 'rgba(204,17,51,0.5)',
-                  boxShadow:   isActive ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.4)' : 'none',
+                  background:  isActive ? '#ebebeb' : 'transparent',
+                  borderColor: isActive ? '#ebebeb' : 'rgba(235,235,235,0.5)',
+                  boxShadow:   isActive ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.4)' : 'none',
                   rotate: 45,
                 }}
                 transition={{ duration: 0.2 }}
               />
               <span
                 className="absolute -top-7 left-1/2 -translate-x-1/2 font-pixel whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 hidden sm:block"
-                style={{ fontSize: '6px', color: '#cc1133', textShadow: '0 0 8px #cc1133' }}
+                style={{ fontSize: '6px', color: '#ebebeb', textShadow: '0 0 8px #ebebeb' }}
               >
                 {SECTION_LABELS[section]}
               </span>
@@ -536,22 +536,22 @@ function NavBtn({ label, icon, onClick, side }: { label: string; icon: string; o
       className="flex-shrink-0 flex items-center gap-1.5 sm:gap-2 font-pixel transition-all whitespace-nowrap"
       style={{
         fontSize: 'clamp(7px, 2vw, 9px)',
-        color: '#7a6068',
-        border: '1px solid rgba(61,15,26,0.9)',
+        color: '#696969',
+        border: '1px solid rgba(30,30,30,0.9)',
         padding: 'clamp(6px, 2vw, 9px) clamp(8px, 3vw, 18px)',
-        background: 'rgba(8,2,6,0.78)',
+        background: 'rgba(4,4,4,0.78)',
         clipPath: clip,
       }}
       onMouseEnter={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#cc1133';
-        element.style.borderColor = '#cc1133';
-        element.style.boxShadow = '0 0 12px rgba(204,17,51,0.3)';
+        element.style.color = '#ebebeb';
+        element.style.borderColor = '#ebebeb';
+        element.style.boxShadow = '0 0 12px rgba(235,235,235,0.3)';
       }}
       onMouseLeave={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#7a6068';
-        element.style.borderColor = 'rgba(61,15,26,0.9)';
+        element.style.color = '#696969';
+        element.style.borderColor = 'rgba(30,30,30,0.9)';
         element.style.boxShadow = 'none';
       }}
     >

@@ -369,7 +369,7 @@ export function CodeRunner({ onFinish, onExit }: CodeRunnerProps) {
         className="relative flex-1 min-h-[220px] overflow-hidden border border-kai-border"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 0%, rgba(204,17,51,0.08), transparent 60%), #080808',
+            'radial-gradient(ellipse at 50% 0%, rgba(235,235,235,0.08), transparent 60%), #080808',
           aspectRatio: '900 / 380',
         }}
       >
@@ -411,9 +411,9 @@ export function CodeRunner({ onFinish, onExit }: CodeRunnerProps) {
             transition={{ duration: 1.4, repeat: Infinity }}
             className="w-full h-full rounded-full border-4"
             style={{
-              borderColor: fragmentsCollected === FRAGMENTS.length ? '#22c55e' : '#3d0f1a',
+              borderColor: fragmentsCollected === FRAGMENTS.length ? '#898989' : '#1e1e1e',
               boxShadow:
-                fragmentsCollected === FRAGMENTS.length ? '0 0 24px #22c55e88' : '0 0 8px rgba(61,15,26,0.5)',
+                fragmentsCollected === FRAGMENTS.length ? '0 0 24px #89898988' : '0 0 8px rgba(30,30,30,0.5)',
             }}
           />
         </div>
@@ -489,7 +489,7 @@ function Overlay({ title, subtitle, actions }: { title: string; subtitle?: strin
       className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-4"
       style={{ background: 'rgba(8,8,8,0.88)' }}
     >
-      <h4 className="font-pixel text-sm text-kai-red" style={{ textShadow: '0 0 16px #cc113399' }}>
+      <h4 className="font-pixel text-sm text-kai-red" style={{ textShadow: '0 0 16px #ebebeb99' }}>
         {title}
       </h4>
       {subtitle && <p className="font-pixel text-[8px] text-kai-muted">{subtitle}</p>}

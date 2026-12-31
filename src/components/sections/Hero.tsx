@@ -84,7 +84,7 @@ export function Hero({ onNavigate }: HeroProps) {
         <img
           src="/assets/Xin-Main.svg" alt=""
           className="w-full h-full object-cover object-center"
-          style={{ filter: 'brightness(0.28) saturate(1.1) blur(6px)' }}
+          style={{ filter: 'brightness(0.28) grayscale(1) blur(6px)' }}
           draggable={false}
         />
       </motion.div>
@@ -92,20 +92,20 @@ export function Hero({ onNavigate }: HeroProps) {
       {/* GRADIENT MASKS */}
       {/* Strong top dark band for name text */}
       <div className="absolute inset-0 z-[2] pointer-events-none" style={{
-        background: 'linear-gradient(to bottom, rgba(4,1,10,0.93) 0%, rgba(4,1,10,0.75) 12%, rgba(4,1,10,0.3) 30%, transparent 46%)'
+        background: 'linear-gradient(to bottom, rgba(3,3,3,0.93) 0%, rgba(3,3,3,0.75) 12%, rgba(3,3,3,0.3) 30%, transparent 46%)'
       }} />
       {/* Strong bottom dark band for HUD */}
       <div className="absolute inset-0 z-[2] pointer-events-none" style={{
-        background: 'linear-gradient(to top, rgba(4,1,10,0.97) 0%, rgba(4,1,10,0.85) 12%, rgba(4,1,10,0.5) 26%, rgba(4,1,10,0.12) 40%, transparent 52%)'
+        background: 'linear-gradient(to top, rgba(3,3,3,0.97) 0%, rgba(3,3,3,0.85) 12%, rgba(3,3,3,0.5) 26%, rgba(3,3,3,0.12) 40%, transparent 52%)'
       }} />
       {/* Edge vignette */}
       <div className="absolute inset-0 z-[2] pointer-events-none" style={{
-        background: 'radial-gradient(ellipse 90% 85% at 50% 48%, transparent 40%, rgba(4,1,10,0.45) 100%)'
+        background: 'radial-gradient(ellipse 90% 85% at 50% 48%, transparent 40%, rgba(3,3,3,0.45) 100%)'
       }} />
 
       {/* PIXEL GRID */}
       <div className="pointer-events-none absolute inset-0 z-[3]" style={{
-        backgroundImage: 'linear-gradient(rgba(204,17,51,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(204,17,51,0.06) 1px,transparent 1px)',
+        backgroundImage: 'linear-gradient(rgba(235,235,235,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(235,235,235,0.06) 1px,transparent 1px)',
         backgroundSize: '40px 40px', opacity: 0.18,
       }} />
 
@@ -120,14 +120,14 @@ export function Hero({ onNavigate }: HeroProps) {
           className="w-full h-full object-cover"
           style={{
             objectPosition: '72% center',
-            filter: 'brightness(0.92) saturate(1.1) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
+            filter: 'brightness(0.95) grayscale(1) drop-shadow(0 0 28px rgba(255,255,255,0.35))',
           }}
           draggable={false}
         />
         {/* Feet glow */}
         <motion.div
           className="absolute bottom-0 left-1/2 -translate-x-1/2 pointer-events-none"
-          style={{ width: '55%', height: '110px', background: 'radial-gradient(ellipse, rgba(204,17,51,0.2) 0%, transparent 70%)', filter: 'blur(18px)' }}
+          style={{ width: '55%', height: '110px', background: 'radial-gradient(ellipse, rgba(235,235,235,0.2) 0%, transparent 70%)', filter: 'blur(18px)' }}
           animate={{ opacity: [0.55, 1, 0.55], scaleX: [0.88, 1.12, 0.88] }}
           transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
         />
@@ -135,11 +135,11 @@ export function Hero({ onNavigate }: HeroProps) {
 
       {/* Additional character top-darkener so name text pops */}
       <div className="absolute inset-0 z-[5] pointer-events-none" style={{
-        background: 'linear-gradient(to bottom, rgba(4,1,10,0.55) 0%, rgba(4,1,10,0.2) 18%, transparent 35%)'
+        background: 'linear-gradient(to bottom, rgba(3,3,3,0.55) 0%, rgba(3,3,3,0.2) 18%, transparent 35%)'
       }} />
       {/* Mid-section darkener — behind description text */}
       <div className="absolute inset-0 z-[5] pointer-events-none" style={{
-        background: 'radial-gradient(ellipse 70% 38% at 50% 68%, rgba(4,1,10,0.72) 0%, rgba(4,1,10,0.45) 55%, transparent 100%)'
+        background: 'radial-gradient(ellipse 70% 38% at 50% 68%, rgba(3,3,3,0.72) 0%, rgba(3,3,3,0.45) 55%, transparent 100%)'
       }} />
 
       {/* HUD SCREEN FRAME */}
@@ -158,7 +158,7 @@ export function Hero({ onNavigate }: HeroProps) {
           className="flex items-center gap-1.5 sm:gap-2 mb-2 px-2 text-center"
         >
           <img src="/assets/icon-kai-pedang.png" alt=""
-            style={{ width: '13px', height: '13px', objectFit: 'contain', imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #cc1133)', opacity: 0.8, flexShrink: 0 }}
+            style={{ width: '13px', height: '13px', objectFit: 'contain', imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #ebebeb)', opacity: 0.8, flexShrink: 0 }}
           />
           <span className="font-pixel uppercase tracking-[0.16em] sm:tracking-[0.22em]"
             style={{ fontSize: 'clamp(7px, 2vw, 10px)', color: '#fff' }}>
@@ -180,14 +180,14 @@ export function Hero({ onNavigate }: HeroProps) {
               <motion.div key="scan" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
                 className="absolute inset-x-[-20%] pointer-events-none z-10">
                 {/* Top scan line */}
-                <motion.div className="absolute w-full h-px bg-[#ff2244]"
-                  style={{ top: '-6px', boxShadow: '0 0 8px #ff2244', opacity: 0.8 }}
+                <motion.div className="absolute w-full h-px bg-[#ebebeb]"
+                  style={{ top: '-6px', boxShadow: '0 0 8px #ebebeb', opacity: 0.8 }}
                   animate={{ x: ['-100%', '100%'] }}
                   transition={{ duration: 0.12, ease: 'linear' }}
                 />
                 {/* Bottom scan line */}
-                <motion.div className="absolute w-full h-px bg-[#0088ff]"
-                  style={{ bottom: '-6px', boxShadow: '0 0 8px #0088ff', opacity: 0.6 }}
+                <motion.div className="absolute w-full h-px bg-[#6d6d6d]"
+                  style={{ bottom: '-6px', boxShadow: '0 0 8px #6d6d6d', opacity: 0.6 }}
                   animate={{ x: ['100%', '-100%'] }}
                   transition={{ duration: 0.15, ease: 'linear' }}
                 />
@@ -207,8 +207,8 @@ export function Hero({ onNavigate }: HeroProps) {
               letterSpacing: '0.06em',
               wordSpacing: '-0.5em',
               textShadow: nameGlitch
-                ? '5px 0 #ff0044, -5px 0 #0088ff, 0 0 50px rgba(255,34,68,0.9)'
-                : '6px 5px 0 rgba(204,17,51,0.6), 0 0 55px rgba(204,17,51,0.35)',
+                ? '5px 0 #ebebeb, -5px 0 #6d6d6d, 0 0 50px rgba(235,235,235,0.9)'
+                : '6px 5px 0 rgba(235,235,235,0.6), 0 0 55px rgba(235,235,235,0.35)',
               transform: nameGlitch ? `translateX(${nameGlitchShift}px)` : 'none',
               transition: 'text-shadow 0.04s, transform 0.04s',
               padding: '0 8px',
@@ -227,7 +227,7 @@ export function Hero({ onNavigate }: HeroProps) {
                   <span className="font-pixel text-center"
                     style={{
                       fontSize: 'clamp(2.25rem, 16vw, 8rem)', lineHeight: 0.92, letterSpacing: '0.06em',
-                      color: '#ff2255', transform: 'translateX(6px)', opacity: 0.8, whiteSpace: 'nowrap',
+                      color: '#ebebeb', transform: 'translateX(6px)', opacity: 0.8, whiteSpace: 'nowrap',
                     }}>
                     XIN
                   </span>
@@ -245,17 +245,17 @@ export function Hero({ onNavigate }: HeroProps) {
           className="mb-3 sm:mb-4 px-3 max-w-full"
         >
           <div className="inline-flex items-center gap-2 sm:gap-2.5 px-3 sm:px-5 py-2 sm:py-2.5 max-w-[95vw] sm:max-w-none" style={{
-            background: 'rgba(8,2,6,0.82)',
-            border: '1px solid rgba(61,15,26,0.9)',
+            background: 'rgba(4,4,4,0.82)',
+            border: '1px solid rgba(30,30,30,0.9)',
             clipPath: 'polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))',
-            boxShadow: '0 0 14px rgba(204,17,51,0.1)',
+            boxShadow: '0 0 14px rgba(235,235,235,0.1)',
           }}>
             <img src="/assets/icon-kai-cat2.png" alt=""
-              style={{ width: '14px', height: '14px', objectFit: 'contain', imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #cc1133)', flexShrink: 0 }}
+              style={{ width: '14px', height: '14px', objectFit: 'contain', imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #ebebeb)', flexShrink: 0 }}
             />
-            <span className="font-pixel tracking-[0.1em] sm:tracking-[0.16em] whitespace-nowrap overflow-hidden text-ellipsis" style={{ fontSize: 'clamp(7px, 2.4vw, 10px)', color: '#e8e0e3', maxWidth: '80vw' }}>
+            <span className="font-pixel tracking-[0.1em] sm:tracking-[0.16em] whitespace-nowrap overflow-hidden text-ellipsis" style={{ fontSize: 'clamp(7px, 2.4vw, 10px)', color: '#e3e3e3', maxWidth: '80vw' }}>
               {typedText}
-              <span className="animate-blink ml-0.5" style={{ color: '#cc1133' }}>_</span>
+              <span className="animate-blink ml-0.5" style={{ color: '#ebebeb' }}>_</span>
             </span>
             <img src="/assets/icon-kai-cat1.png" alt=""
               style={{ width: '14px', height: '14px', objectFit: 'contain', imageRendering: 'pixelated', opacity: 0.5, flexShrink: 0 }}
@@ -270,26 +270,26 @@ export function Hero({ onNavigate }: HeroProps) {
           transition={{ delay: 0.48, duration: 0.44 }}
           className="flex flex-col items-center gap-1 text-center px-4 sm:px-6 py-2 sm:py-3 mx-2 sm:mx-4 max-w-[94vw] sm:max-w-[580px]"
           style={{
-            background: 'rgba(4,1,10,0.62)',
-            border: '1px solid rgba(61,15,26,0.5)',
+            background: 'rgba(3,3,3,0.62)',
+            border: '1px solid rgba(30,30,30,0.5)',
             backdropFilter: 'blur(6px)',
             clipPath: 'polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))',
           }}
         >
           <p className="font-display text-center" style={{
             fontSize: 'clamp(11px, 3.2vw, 17px)',
-            color: 'rgba(232,224,227,0.88)',
+            color: 'rgba(227,227,227,0.88)',
             lineHeight: 1.6,
             textShadow: '0 1px 8px rgba(0,0,0,0.8)',
           }}>
-            <span style={{ color: '#cc1133', marginRight: '7px' }}>◆</span>
+            <span style={{ color: '#ebebeb', marginRight: '7px' }}>◆</span>
             I build AI experiences, websites and games through code,<br className="hidden sm:inline" />
             curiosity, and endless exploration.
           </p>
           <p className="font-mono" style={{
             fontSize: 'clamp(10px, 2.8vw, 15px)',
-            color: '#cc1133',
-            textShadow: '0 0 12px rgba(204,17,51,0.65)',
+            color: '#ebebeb',
+            textShadow: '0 0 12px rgba(235,235,235,0.65)',
             letterSpacing: '0.04em',
           }}>
             Level up your digital journey.
@@ -307,7 +307,7 @@ export function Hero({ onNavigate }: HeroProps) {
         }}
       >
         {/* Hint */}
-        <span className="font-pixel hidden sm:block" style={{ fontSize: 'clamp(6px, 1.6vw, 7px)', color: 'rgba(160,144,152,1)', letterSpacing: '0.22em' }}>
+        <span className="font-pixel hidden sm:block" style={{ fontSize: 'clamp(6px, 1.6vw, 7px)', color: 'rgba(150,150,150,1)', letterSpacing: '0.22em' }}>
           ◆ TAP TO BEGIN ◆
         </span>
 
@@ -318,7 +318,7 @@ export function Hero({ onNavigate }: HeroProps) {
             className="absolute pointer-events-none hidden sm:block"
             style={{
               inset: '-6px',
-              border: '1px solid rgba(204,17,51,0.35)',
+              border: '1px solid rgba(235,235,235,0.35)',
               clipPath: 'polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px))',
             }}
             animate={{ opacity: [0.3, 0.8, 0.3], scale: [0.97, 1.02, 0.97] }}
@@ -330,11 +330,11 @@ export function Hero({ onNavigate }: HeroProps) {
             className="relative flex items-center gap-2 sm:gap-3 overflow-hidden group"
             style={{
               padding: 'clamp(11px, 3vw, 15px) clamp(24px, 6vw, 44px)',
-              background: btnGlitch ? '#ff2244' : '#cc1133',
+              background: btnGlitch ? '#ebebeb' : '#ebebeb',
               clipPath: 'polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))',
               boxShadow: btnGlitch
-                ? '-4px 0 0 rgba(0,140,255,0.5), 4px 0 0 rgba(255,34,68,0.5), 0 0 35px rgba(255,34,68,0.65), 5px 5px 0 rgba(0,0,0,0.7)'
-                : '0 0 30px rgba(204,17,51,0.52), 5px 5px 0 rgba(0,0,0,0.7)',
+                ? '-4px 0 0 rgba(111,111,111,0.5), 4px 0 0 rgba(235,235,235,0.5), 0 0 35px rgba(235,235,235,0.65), 5px 5px 0 rgba(0,0,0,0.7)'
+                : '0 0 30px rgba(235,235,235,0.52), 5px 5px 0 rgba(0,0,0,0.7)',
               transform: btnGlitch ? `translateX(${buttonGlitchShift}px)` : 'none',
               transition: 'background 0.05s, box-shadow 0.05s, transform 0.05s',
               minWidth: 'min(220px, 80vw)',
@@ -344,14 +344,14 @@ export function Hero({ onNavigate }: HeroProps) {
             <img src="/assets/icon-kai-pedang.png" alt=""
               style={{
                 width: 'clamp(18px, 5vw, 30px)', height: 'clamp(18px, 5vw, 30px)', objectFit: 'contain', imageRendering: 'pixelated',
-                filter: btnGlitch ? 'brightness(1.9) hue-rotate(150deg)' : 'drop-shadow(0 0 5px rgba(255,200,200,0.5))',
+                filter: btnGlitch ? 'brightness(1.9) grayscale(1) invert(0.85)' : 'drop-shadow(0 0 5px rgba(216,216,216,0.5))',
                 transition: 'filter 0.05s', flexShrink: 0, position: 'relative', zIndex: 1,
               }}
             />
             <span className="font-pixel tracking-widest relative whitespace-nowrap"
               style={{
                 fontSize: 'clamp(8px, 2.6vw, 11px)', color: '#fff', zIndex: 1,
-                textShadow: btnGlitch ? '3px 0 #ff4466, -3px 0 #0088ff' : '0 1px 4px rgba(0,0,0,0.5)',
+                textShadow: btnGlitch ? '3px 0 #ebebeb, -3px 0 #6d6d6d' : '0 1px 4px rgba(0,0,0,0.5)',
                 transition: 'text-shadow 0.05s',
               }}>
               START JOURNEY
@@ -368,7 +368,7 @@ export function Hero({ onNavigate }: HeroProps) {
               {btnGlitch && (
                 <motion.div key="bg" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
                   className="absolute inset-0 pointer-events-none"
-                  style={{ background: 'linear-gradient(transparent 28%,rgba(0,140,255,0.18) 28%,rgba(0,140,255,0.18) 37%,transparent 37%)' }}
+                  style={{ background: 'linear-gradient(transparent 28%,rgba(111,111,111,0.18) 28%,rgba(111,111,111,0.18) 37%,transparent 37%)' }}
                 />
               )}
             </AnimatePresence>
@@ -412,10 +412,10 @@ export function Hero({ onNavigate }: HeroProps) {
                   animate={{
                     width:       active ? '11px' : '8px',
                     height:      active ? '11px' : '8px',
-                    background:  active ? '#cc1133' : 'transparent',
-                    borderColor: active ? '#cc1133' : 'rgba(204,17,51,0.5)',
+                    background:  active ? '#ebebeb' : 'transparent',
+                    borderColor: active ? '#ebebeb' : 'rgba(235,235,235,0.5)',
                     boxShadow:   active
-                      ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.4)'
+                      ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.4)'
                       : 'none',
                     rotate: 45,
                   }}
@@ -423,7 +423,7 @@ export function Hero({ onNavigate }: HeroProps) {
                 />
                 <span
                   className="absolute -top-7 left-1/2 -translate-x-1/2 font-pixel whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 hidden sm:block"
-                  style={{ fontSize: '6px', color: '#cc1133', textShadow: '0 0 8px #cc1133' }}
+                  style={{ fontSize: '6px', color: '#ebebeb', textShadow: '0 0 8px #ebebeb' }}
                 >
                   {LABELS[s]}
                 </span>
@@ -445,7 +445,7 @@ export function Hero({ onNavigate }: HeroProps) {
 }
 
 function NameCornerMarks({ glitch }: { glitch: boolean }) {
-  const c = glitch ? '#ff2244' : '#cc1133';
+  const c = glitch ? '#ebebeb' : '#ebebeb';
   const s = glitch ? `0 0 12px ${c}` : `0 0 6px ${c}`;
   const cornerStyle: CSSProperties = { position: 'absolute', color: c, textShadow: s, fontSize: '10px', fontFamily: 'monospace', transition: 'color 0.05s, text-shadow 0.05s', lineHeight: 1 };
   return (
@@ -472,8 +472,8 @@ function HUDScreenFrame() {
     <div className="pointer-events-none absolute inset-0 z-[25]">
       {/* 4 border lines */}
       {['top-0 left-0 right-0 h-[2px]','bottom-0 left-0 right-0 h-[2px]','top-0 bottom-0 left-0 w-[2px]','top-0 bottom-0 right-0 w-[2px]'].map((c,i)=>(
-        <div key={i} className={`absolute ${c} bg-[#cc1133]`}
-          style={{ boxShadow: '0 0 8px #cc1133, 0 0 22px rgba(204,17,51,0.4)' }} />
+        <div key={i} className={`absolute ${c} bg-[#ebebeb]`}
+          style={{ boxShadow: '0 0 8px #ebebeb, 0 0 22px rgba(235,235,235,0.4)' }} />
       ))}
       {/* Corners */}
       <CornerBracket pos="top-0 left-0"     path="M3 48 L3 3 L48 3"     sqX={0}  sqY={0}  />
@@ -482,32 +482,32 @@ function HUDScreenFrame() {
       <CornerBracket pos="bottom-0 right-0" path="M12 55 L55 55 L55 12" sqX={47} sqY={47} />
       {/* Top center diamond */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 flex items-center">
-        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to right,transparent,#cc1133)' }}/>
-        <div style={{ width:'14px',height:'14px',background:'#cc1133',transform:'rotate(45deg)',marginTop:'-1px',flexShrink:0,boxShadow:'0 0 12px #cc1133' }}/>
-        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to left,transparent,#cc1133)' }}/>
+        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to right,transparent,#ebebeb)' }}/>
+        <div style={{ width:'14px',height:'14px',background:'#ebebeb',transform:'rotate(45deg)',marginTop:'-1px',flexShrink:0,boxShadow:'0 0 12px #ebebeb' }}/>
+        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to left,transparent,#ebebeb)' }}/>
       </div>
       {/* Bottom center diamond */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 flex items-center">
-        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to right,transparent,#cc1133)' }}/>
-        <div style={{ width:'14px',height:'14px',background:'#cc1133',transform:'rotate(45deg)',marginBottom:'-1px',flexShrink:0,boxShadow:'0 0 12px #cc1133' }}/>
-        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to left,transparent,#cc1133)' }}/>
+        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to right,transparent,#ebebeb)' }}/>
+        <div style={{ width:'14px',height:'14px',background:'#ebebeb',transform:'rotate(45deg)',marginBottom:'-1px',flexShrink:0,boxShadow:'0 0 12px #ebebeb' }}/>
+        <div style={{ width:'96px',height:'2px',background:'linear-gradient(to left,transparent,#ebebeb)' }}/>
       </div>
       {/* Tick marks */}
-      {[12,22,78,88].map(p=><div key={`t${p}`} className="absolute top-0 bg-[#cc1133]/55" style={{left:`${p}%`,width:'1px',height:'14px'}}/>)}
-      {[12,22,78,88].map(p=><div key={`b${p}`} className="absolute bottom-0 bg-[#cc1133]/55" style={{left:`${p}%`,width:'1px',height:'14px'}}/>)}
-      {[25,50,75].map(p=><div key={`l${p}`} className="absolute left-0 bg-[#cc1133]/40" style={{top:`${p}%`,width:'14px',height:'1px'}}/>)}
-      {[25,50,75].map(p=><div key={`r${p}`} className="absolute right-0 bg-[#cc1133]/40" style={{top:`${p}%`,width:'14px',height:'1px'}}/>)}
+      {[12,22,78,88].map(p=><div key={`t${p}`} className="absolute top-0 bg-[#ebebeb]/55" style={{left:`${p}%`,width:'1px',height:'14px'}}/>)}
+      {[12,22,78,88].map(p=><div key={`b${p}`} className="absolute bottom-0 bg-[#ebebeb]/55" style={{left:`${p}%`,width:'1px',height:'14px'}}/>)}
+      {[25,50,75].map(p=><div key={`l${p}`} className="absolute left-0 bg-[#ebebeb]/40" style={{top:`${p}%`,width:'14px',height:'1px'}}/>)}
+      {[25,50,75].map(p=><div key={`r${p}`} className="absolute right-0 bg-[#ebebeb]/40" style={{top:`${p}%`,width:'14px',height:'1px'}}/>)}
       {/* Sweeping glows */}
       <motion.div className="absolute top-0 h-[2px]"
-        style={{width:130,background:'linear-gradient(90deg,transparent,#ff2244,#ff6677,#ff2244,transparent)',boxShadow:'0 0 16px #cc1133'}}
+        style={{width:130,background:'linear-gradient(90deg,transparent,#ebebeb,#ebebeb,#ebebeb,transparent)',boxShadow:'0 0 16px #ebebeb'}}
         animate={{left:[-130,'100%']}} transition={{duration:6,repeat:Infinity,ease:'linear',repeatDelay:2.5}}
       />
       <motion.div className="absolute bottom-0 h-[2px]"
-        style={{width:130,background:'linear-gradient(90deg,transparent,#ff2244,#ff6677,#ff2244,transparent)',boxShadow:'0 0 16px #cc1133'}}
+        style={{width:130,background:'linear-gradient(90deg,transparent,#ebebeb,#ebebeb,#ebebeb,transparent)',boxShadow:'0 0 16px #ebebeb'}}
         animate={{left:['100%',-130]}} transition={{duration:6,repeat:Infinity,ease:'linear',repeatDelay:2.5,delay:3}}
       />
       <motion.div className="absolute left-0 w-[2px]"
-        style={{height:100,background:'linear-gradient(180deg,transparent,#ff4466,transparent)',boxShadow:'0 0 8px #cc1133'}}
+        style={{height:100,background:'linear-gradient(180deg,transparent,#ebebeb,transparent)',boxShadow:'0 0 8px #ebebeb'}}
         animate={{top:[-100,'100%']}} transition={{duration:7,repeat:Infinity,ease:'linear',repeatDelay:2}}
       />
     </div>
@@ -517,8 +517,8 @@ function HUDScreenFrame() {
 function CornerBracket({pos,path,sqX,sqY}:{pos:string;path:string;sqX:number;sqY:number}) {
   return (
     <svg className={`absolute ${pos}`} width="58" height="58" viewBox="0 0 58 58" fill="none">
-      <path d={path} stroke="#cc1133" strokeWidth="2.5" style={{filter:'drop-shadow(0 0 5px #cc1133)'}}/>
-      <rect x={sqX} y={sqY} width="10" height="10" fill="#cc1133" opacity="0.95" style={{filter:'drop-shadow(0 0 4px #cc1133)'}}/>
+      <path d={path} stroke="#ebebeb" strokeWidth="2.5" style={{filter:'drop-shadow(0 0 5px #ebebeb)'}}/>
+      <rect x={sqX} y={sqY} width="10" height="10" fill="#ebebeb" opacity="0.95" style={{filter:'drop-shadow(0 0 4px #ebebeb)'}}/>
     </svg>
   );
 }
@@ -538,28 +538,28 @@ function BottomHUD() {
       {/* PLAYER STATUS */}
       <HUDPanel glitch={panelGlitch} style={{width:'clamp(132px,40vw,300px)'}}>
         <div className="flex items-center gap-1.5 mb-2.5">
-          <span style={{color:'#cc1133',fontSize:'11px'}}>◆</span>
-          <span className="font-pixel tracking-widest whitespace-nowrap" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#cc1133'}}>PLAYER STATUS</span>
-          <span style={{color:'#cc1133',fontSize:'11px'}}>◆</span>
+          <span style={{color:'#ebebeb',fontSize:'11px'}}>◆</span>
+          <span className="font-pixel tracking-widest whitespace-nowrap" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#ebebeb'}}>PLAYER STATUS</span>
+          <span style={{color:'#ebebeb',fontSize:'11px'}}>◆</span>
         </div>
         <div className="flex items-center gap-1.5 sm:gap-3">
           <div className="relative shrink-0">
-            <img src="/assets/icon-kai-cat2.png" alt="" style={{width:'clamp(34px, 9vw, 50px)',height:'clamp(34px, 9vw, 50px)',objectFit:'contain',imageRendering:'pixelated',border:'1px solid #3d0f1a'}}/>
-            <span className="absolute -bottom-1 -right-1 w-3 sm:w-3.5 h-3 sm:h-3.5 rounded-full border-2 block" style={{background:'#22c55e',borderColor:'#040108',boxShadow:'0 0 7px #22c55e'}}/>
+            <img src="/assets/icon-kai-cat2.png" alt="" style={{width:'clamp(34px, 9vw, 50px)',height:'clamp(34px, 9vw, 50px)',objectFit:'contain',imageRendering:'pixelated',border:'1px solid #1e1e1e'}}/>
+            <span className="absolute -bottom-1 -right-1 w-3 sm:w-3.5 h-3 sm:h-3.5 rounded-full border-2 block" style={{background:'#898989',borderColor:'#030303',boxShadow:'0 0 7px #898989'}}/>
           </div>
           <div className="flex-1 min-w-0 space-y-1 sm:space-y-1.5">
             <div className="flex items-center gap-1.5 sm:gap-2">
-              <span className="font-pixel" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#7a6068'}}>LVL</span>
+              <span className="font-pixel" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#696969'}}>LVL</span>
               <span className="font-pixel text-white" style={{
                 fontSize:'clamp(16px, 4.5vw, 22px)', lineHeight:1,
-                textShadow: panelGlitch ? '2px 0 #ff0044, -2px 0 #0088ff, 0 0 12px rgba(255,34,68,0.9)' : '0 0 12px rgba(204,17,51,0.8)',
+                textShadow: panelGlitch ? '2px 0 #ebebeb, -2px 0 #6d6d6d, 0 0 12px rgba(235,235,235,0.9)' : '0 0 12px rgba(235,235,235,0.8)',
                 transition: 'text-shadow 0.05s',
               }}>21</span>
               <img src="/assets/icon-kai-shild.png"  alt="" className="hidden sm:inline-block" style={{width:'15px',height:'15px',objectFit:'contain',imageRendering:'pixelated'}}/>
               <img src="/assets/icon-kai-console.png" alt="" className="hidden sm:inline-block" style={{width:'15px',height:'15px',objectFit:'contain',imageRendering:'pixelated'}}/>
             </div>
-            <StatBar label="EXP" value={75}  color="#cc1133" display="75%"     glitch={panelGlitch} />
-            <StatBar label="HP"  value={100} color="#22c55e" display="850/850" glitch={false} />
+            <StatBar label="EXP" value={75}  color="#ebebeb" display="75%"     glitch={panelGlitch} />
+            <StatBar label="HP"  value={100} color="#898989" display="850/850" glitch={false} />
           </div>
         </div>
       </HUDPanel>
@@ -570,23 +570,23 @@ function BottomHUD() {
       {/* CURRENT QUEST */}
       <HUDPanel glitch={panelGlitch} style={{width:'clamp(132px,40vw,290px)'}}>
         <div className="flex items-center gap-1.5 mb-2.5">
-          <span style={{color:'#cc1133',fontSize:'11px'}}>◆</span>
-          <span className="font-pixel tracking-widest whitespace-nowrap" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#cc1133'}}>CURRENT QUEST</span>
-          <span style={{color:'#cc1133',fontSize:'11px'}}>◆</span>
+          <span style={{color:'#ebebeb',fontSize:'11px'}}>◆</span>
+          <span className="font-pixel tracking-widest whitespace-nowrap" style={{fontSize:'clamp(6.5px, 1.8vw, 8px)',color:'#ebebeb'}}>CURRENT QUEST</span>
+          <span style={{color:'#ebebeb',fontSize:'11px'}}>◆</span>
         </div>
         <div className="flex items-center gap-1.5 sm:gap-3">
           <img src="/assets/icon-kai-pedang2.png" alt="" style={{
             width:'clamp(28px, 8vw, 42px)', height:'clamp(28px, 8vw, 42px)', objectFit:'contain', imageRendering:'pixelated', flexShrink:0,
-            filter: panelGlitch ? 'drop-shadow(0 0 14px #ff2244) brightness(1.3)' : 'drop-shadow(0 0 9px #cc1133)',
+            filter: panelGlitch ? 'drop-shadow(0 0 14px #ebebeb) brightness(1.3)' : 'drop-shadow(0 0 9px #ebebeb)',
             transition: 'filter 0.05s',
           }}/>
           <div className="flex-1 min-w-0 space-y-1.5 sm:space-y-2">
             <div className="font-pixel leading-snug" style={{
               fontSize:'clamp(7px, 2vw, 9px)',
-              color: panelGlitch ? '#ff8899' : '#fff',
+              color: panelGlitch ? '#aeaeae' : '#fff',
               transition: 'color 0.05s',
             }}>BUILD AMAZING<br/>WEBSITES</div>
-            <StatBar label="PROGRESS" value={60} color="#cc1133" display="3 / 5" glitch={panelGlitch}/>
+            <StatBar label="PROGRESS" value={60} color="#ebebeb" display="3 / 5" glitch={panelGlitch}/>
           </div>
         </div>
       </HUDPanel>
@@ -610,9 +610,9 @@ function HUDPanel({ children, glitch, style }: {
       onHoverEnd={() => setHovered(false)}
       animate={{
         boxShadow: glitch
-          ? '-2px 0 0 rgba(0,140,255,0.4), 2px 0 0 rgba(255,34,68,0.4), 0 0 22px rgba(204,17,51,0.35)'
+          ? '-2px 0 0 rgba(111,111,111,0.4), 2px 0 0 rgba(235,235,235,0.4), 0 0 22px rgba(235,235,235,0.35)'
           : hovered
-            ? '0 0 18px rgba(204,17,51,0.35), 0 0 6px rgba(204,17,51,0.2)'
+            ? '0 0 18px rgba(235,235,235,0.35), 0 0 6px rgba(235,235,235,0.2)'
             : '0 0 0px transparent',
         x: glitch ? [-1, 1, 0] : 0,
       }}
@@ -620,7 +620,7 @@ function HUDPanel({ children, glitch, style }: {
       style={{
         ...style,
         padding: 'clamp(7px, 2vw, 10px) clamp(8px, 2.5vw, 13px) clamp(8px, 2.2vw, 12px)',
-        borderColor: hovered ? 'rgba(204,17,51,0.6)' : undefined,
+        borderColor: hovered ? 'rgba(235,235,235,0.6)' : undefined,
         transition: 'border-color 0.2s',
       }}
     >
@@ -628,7 +628,7 @@ function HUDPanel({ children, glitch, style }: {
       {hovered && (
         <motion.div
           className="absolute top-0 left-0 right-0 h-px pointer-events-none"
-          style={{ background: 'linear-gradient(90deg,transparent,#cc1133,transparent)', zIndex: 2 }}
+          style={{ background: 'linear-gradient(90deg,transparent,#ebebeb,transparent)', zIndex: 2 }}
           initial={{ opacity: 0 }}
           animate={{ opacity: [0, 1, 0] }}
           transition={{ duration: 1.2, repeat: Infinity }}
@@ -642,10 +642,10 @@ function HUDPanel({ children, glitch, style }: {
             className="absolute inset-0 pointer-events-none overflow-hidden"
             style={{ zIndex: 2 }}
           >
-            <motion.div className="absolute left-0 right-0 h-px bg-[#ff2244]/60"
+            <motion.div className="absolute left-0 right-0 h-px bg-[#ebebeb]/60"
               animate={{ top: ['10%', '85%'] }}
               transition={{ duration: 0.18, ease: 'linear' }}
-              style={{ boxShadow: '0 0 4px #ff2244' }}
+              style={{ boxShadow: '0 0 4px #ebebeb' }}
             />
           </motion.div>
         )}
@@ -660,10 +660,10 @@ function StatBar({label,value,color,display,glitch=false}:{label:string;value:nu
   return (
     <div>
       <div className="flex justify-between mb-0.5">
-        <span className="font-pixel" style={{fontSize:'8px',color:'#7a6068'}}>{label}</span>
+        <span className="font-pixel" style={{fontSize:'8px',color:'#696969'}}>{label}</span>
         <span className="font-pixel" style={{fontSize:'8px',color, textShadow: glitch ? `0 0 8px ${color}` : 'none', transition:'text-shadow 0.05s'}}>{display}</span>
       </div>
-      <div className="rounded-sm overflow-hidden" style={{height:'7px',background:'#1a0810'}}>
+      <div className="rounded-sm overflow-hidden" style={{height:'7px',background:'#0e0e0e'}}>
         <motion.div className="h-full rounded-sm"
           style={{width:`${value}%`,background:`linear-gradient(90deg,${color}80,${color})`}}
           animate={{ boxShadow: glitch ? `0 0 14px ${color}, 0 0 4px #fff` : `0 0 7px ${color}` }}
@@ -692,14 +692,14 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
         minWidth: 'min(240px, 78vw)',
         width: 'fit-content',
         justifyContent: 'center',
-        background: hovered ? 'rgba(204,17,51,0.12)' : 'rgba(10,2,8,0.85)',
-        border: `1px solid ${pulse ? '#ff2244' : hovered ? '#cc1133' : 'rgba(204,17,51,0.55)'}`,
+        background: hovered ? 'rgba(235,235,235,0.12)' : 'rgba(5,5,5,0.85)',
+        border: `1px solid ${pulse ? '#ebebeb' : hovered ? '#ebebeb' : 'rgba(235,235,235,0.55)'}`,
         clipPath: 'polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))',
         boxShadow: pulse
-          ? '-2px 0 0 rgba(0,140,255,0.3), 2px 0 0 rgba(255,34,68,0.3), 0 0 18px rgba(204,17,51,0.35)'
+          ? '-2px 0 0 rgba(111,111,111,0.3), 2px 0 0 rgba(235,235,235,0.3), 0 0 18px rgba(235,235,235,0.35)'
           : hovered
-          ? '0 0 20px rgba(204,17,51,0.3)'
-          : '0 0 8px rgba(204,17,51,0.1)',
+          ? '0 0 20px rgba(235,235,235,0.3)'
+          : '0 0 8px rgba(235,235,235,0.1)',
         transition: 'background 0.15s, border-color 0.15s, box-shadow 0.15s',
       }}
     >
@@ -709,10 +709,10 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
         animate={{ scale: pulse ? [1, 1.4, 1] : 1 }}
         transition={{ duration: 0.18 }}
       >
-        <span className="block w-2 h-2 rounded-full bg-green-400"
-          style={{ boxShadow: '0 0 6px #4ade80' }} />
+        <span className="block w-2 h-2 rounded-full bg-neutral-400"
+          style={{ boxShadow: '0 0 6px #a7a7a7' }} />
         <motion.span
-          className="absolute inset-0 rounded-full bg-green-400"
+          className="absolute inset-0 rounded-full bg-neutral-400"
           animate={{ scale: [1, 2, 1], opacity: [0.6, 0, 0.6] }}
           transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' }}
         />
@@ -722,7 +722,7 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
       <img src="/assets/icon-kai-cat1.png" alt=""
         style={{
           width: '18px', height: '18px', objectFit: 'contain', imageRendering: 'pixelated',
-          filter: hovered ? 'drop-shadow(0 0 6px #cc1133) brightness(1.2)' : 'drop-shadow(0 0 3px #cc1133)',
+          filter: hovered ? 'drop-shadow(0 0 6px #ebebeb) brightness(1.2)' : 'drop-shadow(0 0 3px #ebebeb)',
           transition: 'filter 0.15s', flexShrink: 0,
         }}
       />
@@ -731,8 +731,8 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
       <span className="font-pixel tracking-widest whitespace-nowrap"
         style={{
           fontSize: 'clamp(7px, 2vw, 8px)',
-          color: hovered ? '#ff8899' : '#cc1133',
-          textShadow: hovered ? '0 0 12px rgba(204,17,51,0.8)' : '0 0 6px rgba(204,17,51,0.4)',
+          color: hovered ? '#aeaeae' : '#ebebeb',
+          textShadow: hovered ? '0 0 12px rgba(235,235,235,0.8)' : '0 0 6px rgba(235,235,235,0.4)',
           transition: 'color 0.15s, text-shadow 0.15s',
         }}>
         TALK TO XIN
@@ -740,20 +740,20 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
 
       {/* Signal icon */}
       <span className="font-mono relative z-10"
-        style={{ fontSize: '12px', color: hovered ? '#cc1133' : 'rgba(204,17,51,0.5)', transition: 'color 0.15s' }}>
+        style={{ fontSize: '12px', color: hovered ? '#ebebeb' : 'rgba(235,235,235,0.5)', transition: 'color 0.15s' }}>
         ◈
       </span>
 
       {/* Shimmer on hover */}
       <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-500 pointer-events-none"
-        style={{ background: 'linear-gradient(90deg,transparent,rgba(204,17,51,0.08),transparent)' }} />
+        style={{ background: 'linear-gradient(90deg,transparent,rgba(235,235,235,0.08),transparent)' }} />
 
       {/* Glitch slice on pulse */}
       <AnimatePresence>
         {pulse && (
           <motion.div key="aiglitch" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
             className="absolute inset-0 pointer-events-none"
-            style={{ background: 'linear-gradient(transparent 35%,rgba(0,140,255,0.1) 35%,rgba(0,140,255,0.1) 44%,transparent 44%)' }}
+            style={{ background: 'linear-gradient(transparent 35%,rgba(111,111,111,0.1) 35%,rgba(111,111,111,0.1) 44%,transparent 44%)' }}
           />
         )}
       </AnimatePresence>
@@ -774,14 +774,14 @@ function NavBtn({ label, icon, onClick, side }: { label: string; icon: string; o
       className="flex-shrink-0 flex items-center gap-1.5 sm:gap-2 font-pixel transition-all whitespace-nowrap"
       style={{
         fontSize: 'clamp(7px, 2vw, 9px)',
-        color: '#7a6068',
-        border: '1px solid rgba(61,15,26,0.9)',
+        color: '#696969',
+        border: '1px solid rgba(30,30,30,0.9)',
         padding: 'clamp(6px, 2vw, 9px) clamp(8px, 3vw, 18px)',
-        background: 'rgba(8,2,6,0.78)',
+        background: 'rgba(4,4,4,0.78)',
         clipPath: clip,
       }}
-      onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.color = '#cc1133'; el.style.borderColor = '#cc1133'; el.style.boxShadow = '0 0 12px rgba(204,17,51,0.3)'; }}
-      onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.color = '#7a6068'; el.style.borderColor = 'rgba(61,15,26,0.9)'; el.style.boxShadow = 'none'; }}
+      onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.color = '#ebebeb'; el.style.borderColor = '#ebebeb'; el.style.boxShadow = '0 0 12px rgba(235,235,235,0.3)'; }}
+      onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.color = '#696969'; el.style.borderColor = 'rgba(30,30,30,0.9)'; el.style.boxShadow = 'none'; }}
     >
       {side === 'left' && <span style={{ fontSize: '13px' }}>{icon}</span>}
       {/* Label: hidden di mobile, tampil di sm ke atas */}

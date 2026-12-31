@@ -35,7 +35,7 @@ interface ProgressBarProps {
   color?: string;
 }
 
-export function ProgressBar({ value, max = 100, label, color = '#cc1133' }: ProgressBarProps) {
+export function ProgressBar({ value, max = 100, label, color = '#ebebeb' }: ProgressBarProps) {
   const pct = (value / max) * 100;
   return (
     <div className="space-y-0.5">

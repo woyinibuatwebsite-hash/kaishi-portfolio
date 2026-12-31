@@ -582,7 +582,7 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
             width: `${STAGE_WIDTH}%`,
             height: '100%',
             background:
-              'linear-gradient(180deg, #0a0508 0%, #1a0a10 60%, #2a0a14 100%)',
+              'linear-gradient(180deg, #070707 0%, #0f0f0f 60%, #151515 100%)',
           }}
         >
           {/* Grid backdrop */}
@@ -590,7 +590,7 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
             className="absolute inset-0 opacity-30"
             style={{
               backgroundImage:
-                'linear-gradient(rgba(204,17,51,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(204,17,51,0.15) 1px, transparent 1px)',
+                'linear-gradient(rgba(235,235,235,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(235,235,235,0.15) 1px, transparent 1px)',
               backgroundSize: '40px 40px',
             }}
           />
@@ -636,9 +636,9 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
             <div
               className="relative w-full h-full flex flex-col items-center justify-end"
               style={{
-                border: '3px solid #ff1144',
-                boxShadow: '0 0 24px #ff1144, 0 0 48px rgba(255,17,68,0.4), inset 0 0 16px rgba(255,17,68,0.2)',
-                background: 'linear-gradient(180deg, #1a0005 0%, #3a0010 40%, #cc1133 100%)',
+                border: '3px solid #ebebeb',
+                boxShadow: '0 0 24px #ebebeb, 0 0 48px rgba(235,235,235,0.4), inset 0 0 16px rgba(235,235,235,0.2)',
+                background: 'linear-gradient(180deg, #080808 0%, #131313 40%, #ebebeb 100%)',
               }}
             >
               {/* Animated glow pulse */}
@@ -647,7 +647,7 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
                 animate={{ opacity: [0.3, 0.8, 0.3] }}
                 transition={{ duration: 1.2, repeat: Infinity, ease: 'easeInOut' }}
                 style={{
-                  background: 'radial-gradient(ellipse at 50% 80%, rgba(255,17,68,0.5) 0%, transparent 70%)',
+                  background: 'radial-gradient(ellipse at 50% 80%, rgba(235,235,235,0.5) 0%, transparent 70%)',
                 }}
               />
               {/* Door knob */}
@@ -659,14 +659,14 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
                   width: '12%',
                   height: '8%',
                   borderRadius: '50%',
-                  background: '#ffaa33',
-                  boxShadow: '0 0 4px #ffaa33',
+                  background: '#b6b6b6',
+                  boxShadow: '0 0 4px #b6b6b6',
                 }}
               />
               {/* EXIT label */}
               <motion.div
                 className="absolute top-1 w-full text-center font-pixel"
-                style={{ fontSize: '4px', color: '#ff6688', letterSpacing: '1px' }}
+                style={{ fontSize: '4px', color: '#aaaaaa', letterSpacing: '1px' }}
                 animate={{ opacity: [1, 0.4, 1] }}
                 transition={{ duration: 0.8, repeat: Infinity }}
               >
@@ -675,7 +675,7 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
               {/* Arrow indicator */}
               <motion.div
                 className="absolute font-pixel"
-                style={{ top: '30%', fontSize: '6px', color: '#ff1144' }}
+                style={{ top: '30%', fontSize: '6px', color: '#ebebeb' }}
                 animate={{ y: [0, -3, 0] }}
                 transition={{ duration: 0.6, repeat: Infinity }}
               >
@@ -727,7 +727,7 @@ export function CodeRunner({ onComplete }: CodeRunnerProps) {
               className="absolute inset-0 flex items-center justify-center bg-black/80 backdrop-blur-sm"
             >
               <div className="text-center px-6">
-                <div className="font-pixel text-sm text-green-400 text-glow mb-2">
+                <div className="font-pixel text-sm text-neutral-400 text-glow mb-2">
                   LEVEL COMPLETE
                 </div>
                 <div className="font-pixel text-[8px] text-kai-muted mb-1">FISH COLLECTED</div>

@@ -37,7 +37,7 @@ export function FloatingParticles({ count = 20 }: { count?: number }) {
             opacity: p.opacity,
             animationDuration: `${p.duration}s`,
             animationDelay: `${p.delay}s`,
-            boxShadow: '0 0 4px #cc1133',
+            boxShadow: '0 0 4px #ebebeb',
           }}
         />
       ))}

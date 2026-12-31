@@ -117,7 +117,7 @@ interface RoundResult {
 
 function rankFor(score: number, maxScore: number): { rank: string; label: string; tone: string } {
   const pct = maxScore > 0 ? score / maxScore : 0;
-  if (pct >= 0.85) return { rank: 'S', label: 'NETRUNNER', tone: 'text-yellow-300' };
+  if (pct >= 0.85) return { rank: 'S', label: 'NETRUNNER', tone: 'text-neutral-300' };
   if (pct >= 0.65) return { rank: 'A', label: 'OPERATIVE', tone: 'text-kai-red' };
   if (pct >= 0.4) return { rank: 'B', label: 'ANALYST', tone: 'text-kai-text' };
   return { rank: 'C', label: 'ROOKIE', tone: 'text-kai-muted' };
@@ -235,7 +235,7 @@ export function BugHunter({ onComplete }: BugHunterProps) {
               transition={{ duration: 0.35 }}
               className={`pixel-border hud-panel font-mono text-xs leading-6 overflow-hidden ${
                 feedback === 'correct'
-                  ? 'border-green-400'
+                  ? 'border-neutral-400'
                   : feedback === 'wrong'
                     ? 'border-kai-red'
                     : ''
@@ -262,7 +262,7 @@ export function BugHunter({ onComplete }: BugHunterProps) {
                       disabled={locked}
                       className={`w-full text-left flex gap-3 px-2 py-0.5 transition-colors ${
                         showCorrectHighlight
-                          ? 'bg-green-500/20 text-green-300'
+                          ? 'bg-neutral-500/20 text-neutral-300'
                           : showWrongHighlight
                             ? 'bg-kai-red/20 text-kai-red'
                             : 'hover:bg-kai-red/10 text-kai-text'
@@ -310,7 +310,7 @@ export function BugHunter({ onComplete }: BugHunterProps) {
                   key={i}
                   className={`aspect-square flex items-center justify-center border font-pixel text-[8px] ${
                     r.correct
-                      ? 'border-green-400 text-green-300 bg-green-500/10'
+                      ? 'border-neutral-400 text-neutral-300 bg-neutral-500/10'
                       : 'border-kai-red text-kai-red bg-kai-red/10'
                   }`}
                 >

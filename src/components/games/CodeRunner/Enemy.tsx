@@ -17,14 +17,14 @@ export function Enemy({ x, y, speed = 1 }: EnemyProps) {
         top: `${y}%`,
         width: `${(4 / STAGE_WIDTH) * 100}%`,
         height: `6%`,
-        filter: `drop-shadow(0 0 ${Math.min(10, 4 + speed)}px rgba(255,17,68,0.7))`,
+        filter: `drop-shadow(0 0 ${Math.min(10, 4 + speed)}px rgba(235,235,235,0.7))`,
       }}
     >
       <img
         src={OBSTACLE_SPRITE}
         alt="Obstacle"
         className="w-full h-full object-contain"
-        style={{ filter: 'drop-shadow(0 0 6px rgba(255,17,68,0.6))' }}
+        style={{ filter: 'drop-shadow(0 0 6px rgba(235,235,235,0.6))' }}
         draggable={false}
       />
     </div>

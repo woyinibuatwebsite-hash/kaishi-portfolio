@@ -24,7 +24,7 @@ export function Collectible({ x, y, collected }: CollectibleProps) {
             src={HAZARDS_SPRITE}
             alt="Collectible"
             className="w-full h-full object-contain"
-            style={{ filter: 'drop-shadow(0 0 6px rgba(255,210,63,0.8))' }}
+            style={{ filter: 'drop-shadow(0 0 6px rgba(207,207,207,0.8))' }}
             draggable={false}
           />
         </motion.div>

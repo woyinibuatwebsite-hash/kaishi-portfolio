@@ -116,9 +116,9 @@ export function AILab({ onComplete }: AILabProps) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10 }}
             className="absolute -top-2 left-1/2 -translate-x-1/2 z-20 pixel-border hud-panel px-4 py-2"
-            style={{ borderColor: '#9c27b044' }}
+            style={{ borderColor: '#ebebeb44' }}
           >
-            <span className="font-pixel text-[8px]" style={{ color: '#c77dff' }}>
+            <span className="font-pixel text-[8px]" style={{ color: '#a2a2a2' }}>
               ✨ DISCOVERY: {toast.name.toUpperCase()}
             </span>
           </motion.div>
@@ -200,7 +200,7 @@ export function AILab({ onComplete }: AILabProps) {
 
       {/* Output console */}
       <div className="pixel-border hud-panel p-4 mb-5">
-        <pre className="font-mono text-[11px] text-green-400 whitespace-pre-wrap leading-relaxed min-h-[4.5rem]">
+        <pre className="font-mono text-[11px] text-neutral-400 whitespace-pre-wrap leading-relaxed min-h-[4.5rem]">
           {output}
         </pre>
       </div>
@@ -226,7 +226,7 @@ export function AILab({ onComplete }: AILabProps) {
             {found.map((d) => (
               <span
                 key={d.id}
-                className="font-pixel text-[7px] px-2 py-1 border border-purple-500/40 text-purple-300"
+                className="font-pixel text-[7px] px-2 py-1 border border-neutral-500/40 text-neutral-300"
               >
                 {d.name}
               </span>

@@ -1,6 +1,7 @@
 import { useState, useCallback } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ScanlineOverlay } from './components/ui/ScanlineOverlay';
+import { FloatingParticles } from './components/ui/FloatingParticles';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
@@ -24,7 +25,7 @@ const pageVariants: any = {
   enter: (dir: number) => ({
     x: dir > 0 ? '100%' : '-100%',
     opacity: 0,
-    filter: 'brightness(2.5) saturate(4) hue-rotate(160deg) blur(2px)',
+    filter: 'brightness(2.5) saturate(0) invert(0.85) blur(2px)',
     skewX: dir > 0 ? 6 : -6,
   }),
   center: {
@@ -42,7 +43,7 @@ const pageVariants: any = {
   exit: (dir: number) => ({
     x: dir > 0 ? '-100%' : '100%',
     opacity: 0,
-    filter: 'brightness(2.5) saturate(4) hue-rotate(-160deg) blur(2px)',
+    filter: 'brightness(2.5) saturate(0) invert(0.85) blur(2px)',
     skewX: dir > 0 ? -6 : 6,
     transition: {
       x:      { type: 'spring', stiffness: 300, damping: 30 },
@@ -83,6 +84,7 @@ function App() {
   return (
     <div className="w-screen h-screen overflow-hidden bg-kai-bg text-kai-text relative">
       <ScanlineOverlay />
+      <div className="fixed inset-0 z-[1] pointer-events-none"><FloatingParticles count={90} /></div>
       <Navbar activeSection={activeSection} onNavigate={navigate} />
 
       {/* Page swap container */}
@@ -129,9 +131,9 @@ function SectionDots({ active, onNavigate }: {
           <motion.span
             className="block w-2.5 h-2.5 border border-kai-red/70"
             animate={{
-              background: active === s ? '#cc1133' : 'transparent',
+              background: active === s ? '#ebebeb' : 'transparent',
               boxShadow: active === s
-                ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.5)'
+                ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.5)'
                 : '0 0 0px transparent',
               rotate: 45,
               scale: active === s ? 1.25 : 1,
@@ -140,7 +142,7 @@ function SectionDots({ active, onNavigate }: {
           />
           {/* Hover label */}
           <span className="absolute right-6 opacity-0 group-hover:opacity-100 transition-opacity duration-150 font-pixel text-[7px] text-kai-red whitespace-nowrap pointer-events-none"
-            style={{ textShadow: '0 0 8px #cc1133' }}>
+            style={{ textShadow: '0 0 8px #ebebeb' }}>
             {labels[s]}
           </span>
         </button>

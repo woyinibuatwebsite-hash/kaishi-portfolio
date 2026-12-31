@@ -28,7 +28,7 @@ function ScanlineFX() {
           key={i}
           className="absolute w-full h-px"
           style={{
-            background: 'linear-gradient(90deg, transparent, #cc1133 20%, #cc1133 80%, transparent)',
+            background: 'linear-gradient(90deg, transparent, #ebebeb 20%, #ebebeb 80%, transparent)',
             top: `${(i * 13.7) % 100}%`,
             animation: `scanline-sweep ${3 + (i * 0.7)}s ease-in-out infinite`,
             animationDelay: `${i * 0.4}s`,
@@ -46,7 +46,7 @@ function ScanlineFX() {
 }
 
 // Pulsing dot accent
-function PulseDot({ color = '#cc1133', size = 6 }: { color?: string; size?: number }) {
+function PulseDot({ color = '#ebebeb', size = 6 }: { color?: string; size?: number }) {
   return (
     <span
       className="inline-block rounded-full"
@@ -68,7 +68,7 @@ function PulseDot({ color = '#cc1133', size = 6 }: { color?: string; size?: numb
 }
 
 // Animated horizontal rule with glow
-function GlowingRule({ color = '#cc1133' }: { color?: string }) {
+function GlowingRule({ color = '#ebebeb' }: { color?: string }) {
   return (
     <div className="relative h-px w-full" style={{ background: `${color}18` }}>
       <div
@@ -121,7 +121,7 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
     <section
       id="projects"
       className="relative h-screen overflow-hidden"
-      style={{ background: '#07020a' }}
+      style={{ background: '#040404' }}
     >
       <PixelGrid />
       <ScanlineFX />
@@ -130,7 +130,7 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
       <div
         className="pointer-events-none absolute inset-0 z-[1]"
         style={{
-          background: 'radial-gradient(ellipse 70% 50% at 50% 0%, rgba(204,17,51,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse 70% 50% at 50% 0%, rgba(235,235,235,0.08) 0%, transparent 70%)',
         }}
       />
 
@@ -148,7 +148,7 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
               <div
                 className="h-px flex-1"
                 style={{
-                  background: 'linear-gradient(90deg, transparent, rgba(204,17,51,0.5))',
+                  background: 'linear-gradient(90deg, transparent, rgba(235,235,235,0.5))',
                 }}
               />
               <div className="flex items-center gap-2">
@@ -161,7 +161,7 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
               <div
                 className="h-px flex-1"
                 style={{
-                  background: 'linear-gradient(90deg, rgba(204,17,51,0.5), transparent)',
+                  background: 'linear-gradient(90deg, rgba(235,235,235,0.5), transparent)',
                 }}
               />
             </div>
@@ -175,7 +175,7 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
                   className="font-pixel text-kai-red shrink-0"
                   style={{
                     fontSize: 'clamp(16px, 3vw, 28px)',
-                    textShadow: '0 0 20px rgba(204,17,51,0.5), 0 0 40px rgba(204,17,51,0.2)',
+                    textShadow: '0 0 20px rgba(235,235,235,0.5), 0 0 40px rgba(235,235,235,0.2)',
                     animation: 'title-glitch 8s ease-in-out infinite',
                   }}
                 >
@@ -186,9 +186,9 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
                 <span
                   className="font-pixel text-[6px] sm:text-[7px] tracking-widest px-2 sm:px-3 py-1 sm:py-1.5 border font-bold"
                   style={{
-                    color: '#cc1133',
-                    borderColor: 'rgba(204,17,51,0.5)',
-                    boxShadow: '0 0 8px rgba(204,17,51,0.3)',
+                    color: '#ebebeb',
+                    borderColor: 'rgba(235,235,235,0.5)',
+                    boxShadow: '0 0 8px rgba(235,235,235,0.3)',
                     animation: 'status-pulse 2s ease-in-out infinite',
                   }}
                 >
@@ -197,8 +197,8 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
                 <span
                   className="font-pixel text-[6px] sm:text-[7px] tracking-widest px-2 sm:px-3 py-1 sm:py-1.5 border"
                   style={{
-                    color: '#7a6068',
-                    borderColor: 'rgba(122,96,104,0.3)',
+                    color: '#696969',
+                    borderColor: 'rgba(105,105,105,0.3)',
                   }}
                 >
                   {quests.length} QUESTS
@@ -213,14 +213,14 @@ export function QuestBoard({ onNavigate }: QuestBoardProps) {
 
             <style>{`
               @keyframes title-glitch {
-                0%, 95%, 100% { textShadow: '0 0 20px rgba(204,17,51,0.5), 0 0 40px rgba(204,17,51,0.2)'; }
-                96% { textShadow: '-2px 0 #ff0040, 2px 0 #00ffff, 0 0 20px rgba(204,17,51,0.5)'; }
-                97% { textShadow: '2px 0 #ff0040, -2px 0 #00ffff, 0 0 20px rgba(204,17,51,0.5)'; }
-                98% { textShadow: '0 0 20px rgba(204,17,51,0.5)'; }
+                0%, 95%, 100% { textShadow: '0 0 20px rgba(235,235,235,0.5), 0 0 40px rgba(235,235,235,0.2)'; }
+                96% { textShadow: '-2px 0 #ebebeb, 2px 0 #b3b3b3, 0 0 20px rgba(235,235,235,0.5)'; }
+                97% { textShadow: '2px 0 #ebebeb, -2px 0 #b3b3b3, 0 0 20px rgba(235,235,235,0.5)'; }
+                98% { textShadow: '0 0 20px rgba(235,235,235,0.5)'; }
               }
               @keyframes status-pulse {
-                0%, 100% { boxShadow: '0 0 8px rgba(204,17,51,0.3)'; }
-                50% { boxShadow: '0 0 16px rgba(204,17,51,0.6), 0 0 24px rgba(204,17,51,0.2)'; }
+                0%, 100% { boxShadow: '0 0 8px rgba(235,235,235,0.3)'; }
+                50% { boxShadow: '0 0 16px rgba(235,235,235,0.6), 0 0 24px rgba(235,235,235,0.2)'; }
               }
             `}</style>
           </motion.div>
@@ -296,16 +296,16 @@ function SectionNav({ active, onNavigate }: { active: SectionId; onNavigate: (id
                 animate={{
                   width:       isActive ? '11px' : '8px',
                   height:      isActive ? '11px' : '8px',
-                  background:  isActive ? '#cc1133' : 'transparent',
-                  borderColor: isActive ? '#cc1133' : 'rgba(204,17,51,0.5)',
-                  boxShadow:   isActive ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.4)' : 'none',
+                  background:  isActive ? '#ebebeb' : 'transparent',
+                  borderColor: isActive ? '#ebebeb' : 'rgba(235,235,235,0.5)',
+                  boxShadow:   isActive ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.4)' : 'none',
                   rotate: 45,
                 }}
                 transition={{ duration: 0.2 }}
               />
               <span
                 className="absolute -top-7 left-1/2 -translate-x-1/2 font-pixel whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 hidden sm:block"
-                style={{ fontSize: '6px', color: '#cc1133', textShadow: '0 0 8px #cc1133' }}
+                style={{ fontSize: '6px', color: '#ebebeb', textShadow: '0 0 8px #ebebeb' }}
               >
                 {SECTION_LABELS[section]}
               </span>
@@ -332,22 +332,22 @@ function NavBtn({ label, icon, onClick, side }: { label: string; icon: string; o
       className="flex-shrink-0 flex items-center gap-1.5 sm:gap-2 font-pixel transition-all whitespace-nowrap"
       style={{
         fontSize: 'clamp(7px, 2vw, 9px)',
-        color: '#7a6068',
-        border: '1px solid rgba(61,15,26,0.9)',
+        color: '#696969',
+        border: '1px solid rgba(30,30,30,0.9)',
         padding: 'clamp(6px, 2vw, 9px) clamp(8px, 3vw, 18px)',
-        background: 'rgba(8,2,6,0.78)',
+        background: 'rgba(4,4,4,0.78)',
         clipPath: clip,
       }}
       onMouseEnter={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#cc1133';
-        element.style.borderColor = '#cc1133';
-        element.style.boxShadow = '0 0 12px rgba(204,17,51,0.3)';
+        element.style.color = '#ebebeb';
+        element.style.borderColor = '#ebebeb';
+        element.style.boxShadow = '0 0 12px rgba(235,235,235,0.3)';
       }}
       onMouseLeave={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#7a6068';
-        element.style.borderColor = 'rgba(61,15,26,0.9)';
+        element.style.color = '#696969';
+        element.style.borderColor = 'rgba(30,30,30,0.9)';
         element.style.boxShadow = 'none';
       }}
     >

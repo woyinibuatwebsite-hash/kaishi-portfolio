@@ -31,7 +31,7 @@ export function QuestGameLauncher({ quest, onClose }: QuestGameLauncherProps) {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.2 }}
       className="fixed inset-0 z-[250] flex items-center justify-center p-3 sm:p-6"
-      style={{ background: 'rgba(7,2,10,0.96)', backdropFilter: 'blur(8px)' }}
+      style={{ background: 'rgba(4,4,4,0.96)', backdropFilter: 'blur(8px)' }}
       onClick={onClose}
     >
       {/* Ambient glow */}
@@ -49,7 +49,7 @@ export function QuestGameLauncher({ quest, onClose }: QuestGameLauncherProps) {
         transition={{ type: 'spring', stiffness: 260, damping: 22 }}
         className="relative w-full max-w-3xl max-h-[88vh] overflow-hidden flex flex-col"
         style={{
-          background: 'rgba(8,3,7,0.98)',
+          background: 'rgba(5,5,5,0.98)',
           border: `1px solid ${quest.color}30`,
           boxShadow: `0 0 40px ${quest.color}18, 0 0 80px ${quest.color}08`,
         }}
@@ -77,7 +77,7 @@ export function QuestGameLauncher({ quest, onClose }: QuestGameLauncherProps) {
                 animation: 'launch-dot 1.5s ease-in-out infinite',
               }}
             />
-            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#7a6068', letterSpacing: '0.2em' }}>
+            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#696969', letterSpacing: '0.2em' }}>
               NOW PLAYING
             </span>
           </div>
@@ -91,8 +91,8 @@ export function QuestGameLauncher({ quest, onClose }: QuestGameLauncherProps) {
             className="font-pixel flex items-center gap-1 px-2 sm:px-3 py-1 sm:py-1.5 border"
             style={{
               fontSize: 'clamp(6px, 0.9vw, 8px)',
-              color: '#7a6068',
-              borderColor: 'rgba(122,96,104,0.3)',
+              color: '#696969',
+              borderColor: 'rgba(105,105,105,0.3)',
               letterSpacing: '0.1em',
             }}
           >

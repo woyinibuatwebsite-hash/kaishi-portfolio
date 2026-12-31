@@ -9,14 +9,14 @@ interface QuestDetailsProps {
 }
 
 const statusColor: Record<string, string> = {
-  COMPLETED: '#22c55e',
-  IN_PROGRESS: '#f59e0b',
-  PLANNING: '#6b7280',
-  PLAYABLE: '#cc1133',
+  COMPLETED: '#898989',
+  IN_PROGRESS: '#a7a7a7',
+  PLANNING: '#727272',
+  PLAYABLE: '#ebebeb',
 };
 
 // Corner brackets for modal
-function CornerBrackets({ color = '#cc1133', size = 14 }: { color?: string; size?: number }) {
+function CornerBrackets({ color = '#ebebeb', size = 14 }: { color?: string; size?: number }) {
   return (
     <div className="pointer-events-none absolute inset-0" aria-hidden="true">
       <span style={{ position: 'absolute', width: size, height: size, top: 0, left: 0, borderTop: `2px solid ${color}`, borderLeft: `2px solid ${color}`, boxShadow: `0 0 8px ${color}66` }} />
@@ -28,7 +28,7 @@ function CornerBrackets({ color = '#cc1133', size = 14 }: { color?: string; size
 }
 
 // Pulse dot
-function PulseDot({ color = '#cc1133' }: { color?: string }) {
+function PulseDot({ color = '#ebebeb' }: { color?: string }) {
   return (
     <span
       className="inline-block rounded-full"
@@ -49,7 +49,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
       exit={{ opacity: 0 }}
       transition={{ duration: 0.2 }}
       className="fixed inset-0 z-[200] flex items-center justify-center p-3 sm:p-6"
-      style={{ background: 'rgba(7,2,10,0.92)', backdropFilter: 'blur(6px)' }}
+      style={{ background: 'rgba(4,4,4,0.92)', backdropFilter: 'blur(6px)' }}
       onClick={onClose}
     >
       {/* Ambient glow behind modal */}
@@ -67,7 +67,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
         transition={{ type: 'spring', stiffness: 280, damping: 24 }}
         className="relative w-full max-w-lg max-h-[85vh] overflow-y-auto"
         style={{
-          background: `rgba(10,3,7,0.97)`,
+          background: `rgba(6,6,6,0.97)`,
           border: `1px solid ${quest.color}33`,
           boxShadow: `0 0 40px ${quest.color}18, 0 0 80px ${quest.color}08`,
         }}
@@ -89,7 +89,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
           <div className="flex items-center justify-between mb-3 sm:mb-4">
             <div className="flex items-center gap-2">
               <PulseDot color={quest.color} />
-              <span className="font-pixel" style={{ fontSize: 'clamp(6px, 1vw, 8px)', color: '#7a6068', letterSpacing: '0.2em' }}>
+              <span className="font-pixel" style={{ fontSize: 'clamp(6px, 1vw, 8px)', color: '#696969', letterSpacing: '0.2em' }}>
                 {quest.type}
               </span>
               <PulseDot color={quest.color} />
@@ -137,7 +137,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
             className="leading-relaxed mb-4 sm:mb-5"
             style={{
               fontSize: 'clamp(10px, 1.5vw, 13px)',
-              color: '#c7b5bd',
+              color: '#bbbbbb',
             }}
           >
             {quest.description}
@@ -145,7 +145,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
 
           {/* Difficulty */}
           <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-5">
-            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#7a6068', letterSpacing: '0.15em' }}>
+            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#696969', letterSpacing: '0.15em' }}>
               DIFFICULTY
             </span>
             <div className="flex gap-0.5 sm:gap-1">
@@ -154,7 +154,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
                   key={si}
                   style={{
                     fontSize: 'clamp(8px, 1.4vw, 14px)',
-                    color: si < quest.difficulty ? quest.color : 'rgba(61,15,26,0.6)',
+                    color: si < quest.difficulty ? quest.color : 'rgba(30,30,30,0.6)',
                     textShadow: si < quest.difficulty ? `0 0 6px ${quest.color}66` : 'none',
                   }}
                 >
@@ -172,8 +172,8 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
                 className="font-pixel px-2 sm:px-2.5 py-0.5 sm:py-1"
                 style={{
                   fontSize: 'clamp(6px, 0.9vw, 8px)',
-                  border: `1px solid rgba(122,96,104,0.3)`,
-                  color: 'rgba(122,96,104,0.8)',
+                  border: `1px solid rgba(105,105,105,0.3)`,
+                  color: 'rgba(105,105,105,0.8)',
                 }}
               >
                 {tag}
@@ -186,7 +186,7 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
             className="flex items-center justify-between mb-5 sm:mb-6"
             style={{ borderTop: `1px solid ${quest.color}20`, paddingTop: '12px' }}
           >
-            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#7a6068', letterSpacing: '0.15em' }}>
+            <span className="font-pixel" style={{ fontSize: 'clamp(6px, 0.9vw, 8px)', color: '#696969', letterSpacing: '0.15em' }}>
               REWARD
             </span>
             <span
@@ -226,8 +226,8 @@ export function QuestDetails({ quest, onClose, onLaunchGame, isCompleted }: Ques
               onClick={onClose}
               className="font-pixel py-2 sm:py-2.5 text-center"
               style={{
-                border: '1px solid rgba(122,96,104,0.3)',
-                color: '#7a6068',
+                border: '1px solid rgba(105,105,105,0.3)',
+                color: '#696969',
                 fontSize: 'clamp(7px, 1vw, 9px)',
                 letterSpacing: '0.1em',
               }}

@@ -8,16 +8,16 @@ export default {
     extend: {
       colors: {
         kai: {
-          red: '#cc1133',
-          darkred: '#8b0022',
-          crimson: '#ff1144',
-          glow: '#ff2255',
+          red: '#f5f5f5',
+          darkred: '#a3a3a3',
+          crimson: '#ffffff',
+          glow: '#ffffff',
           bg: '#080808',
           surface: '#0d0d0d',
-          panel: '#110a0d',
-          border: '#3d0f1a',
-          text: '#e8e0e3',
-          muted: '#7a6068',
+          panel: '#0a0a0a',
+          border: '#262626',
+          text: '#e5e5e5',
+          muted: '#8a8a8a',
         }
       },
       fontFamily: {
@@ -43,8 +43,8 @@ export default {
           '66%': { transform: 'translateY(-6px) rotate(0.5deg)' },
         },
         glowPulse: {
-          '0%, 100%': { boxShadow: '0 0 10px #cc1133, 0 0 20px #cc113366' },
-          '50%': { boxShadow: '0 0 20px #ff1144, 0 0 40px #ff114466, 0 0 60px #cc113333' },
+          '0%, 100%': { boxShadow: '0 0 10px #f5f5f5, 0 0 20px #ebebeb66' },
+          '50%': { boxShadow: '0 0 20px #ffffff, 0 0 40px #ebebeb66, 0 0 60px #ebebeb33' },
         },
         scanline: {
           '0%': { transform: 'translateY(-100%)' },
@@ -75,14 +75,14 @@ export default {
         },
       },
       backgroundImage: {
-        'grid-pattern': 'linear-gradient(rgba(204,17,51,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(204,17,51,0.06) 1px, transparent 1px)',
+        'grid-pattern': 'linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)',
       },
       backgroundSize: {
         'grid': '40px 40px',
       },
       dropShadow: {
-        'glow-red': ['0 0 8px rgba(204,17,51,0.8)', '0 0 20px rgba(204,17,51,0.4)'],
-        'glow-red-lg': ['0 0 15px rgba(255,17,68,0.9)', '0 0 40px rgba(204,17,51,0.5)'],
+        'glow-red': ['0 0 8px rgba(255,255,255,0.8)', '0 0 20px rgba(255,255,255,0.4)'],
+        'glow-red-lg': ['0 0 15px rgba(255,255,255,0.9)', '0 0 40px rgba(255,255,255,0.5)'],
       },
     },
   },

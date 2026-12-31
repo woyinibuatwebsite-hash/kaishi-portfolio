@@ -13,10 +13,10 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'React',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61dafb" strokeWidth="1.4" />
-        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61dafb" strokeWidth="1.4" transform="rotate(60 12 12)" />
-        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#61dafb" strokeWidth="1.4" transform="rotate(120 12 12)" />
-        <circle cx="12" cy="12" r="2" fill="#61dafb" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#bababa" strokeWidth="1.4" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#bababa" strokeWidth="1.4" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#bababa" strokeWidth="1.4" transform="rotate(120 12 12)" />
+        <circle cx="12" cy="12" r="2" fill="#bababa" />
       </svg>
     ),
   },
@@ -24,10 +24,10 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'TypeScript',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <rect width="24" height="24" rx="3" fill="#3178c6" opacity="0.18" />
-        <rect width="24" height="24" rx="3" stroke="#3178c6" strokeWidth="1.4" />
-        <path d="M4 8h6M7 8v8" stroke="#3178c6" strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M13 9.5c.5-1 1.2-1.5 2.5-1.5s2.5.8 2.5 2-.8 1.8-2.5 2-2.5.8-2.5 2 1 2 2.5 2 2-.5 2.5-1.5" stroke="#3178c6" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+        <rect width="24" height="24" rx="3" fill="#6c6c6c" opacity="0.18" />
+        <rect width="24" height="24" rx="3" stroke="#6c6c6c" strokeWidth="1.4" />
+        <path d="M4 8h6M7 8v8" stroke="#6c6c6c" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M13 9.5c.5-1 1.2-1.5 2.5-1.5s2.5.8 2.5 2-.8 1.8-2.5 2-2.5.8-2.5 2 1 2 2.5 2 2-.5 2.5-1.5" stroke="#6c6c6c" strokeWidth="1.8" strokeLinecap="round" fill="none" />
       </svg>
     ),
   },
@@ -35,9 +35,9 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Tailwind',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M5 8a4 4 0 018 0" stroke="#38bdf8" strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M3 12h14a3 3 0 000-6h-1" stroke="#38bdf8" strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M3 16h10a3 3 0 010 6h-1" stroke="#38bdf8" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M5 8a4 4 0 018 0" stroke="#9c9c9c" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M3 12h14a3 3 0 000-6h-1" stroke="#9c9c9c" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M3 16h10a3 3 0 010 6h-1" stroke="#9c9c9c" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
     ),
   },
@@ -45,7 +45,7 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Framer',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M5 4h14v6H12l7 6v4H12l-7-6V4z" stroke="#cc1133" strokeWidth="1.6" strokeLinejoin="round" fill="rgba(204,17,51,0.12)" />
+        <path d="M5 4h14v6H12l7 6v4H12l-7-6V4z" stroke="#ebebeb" strokeWidth="1.6" strokeLinejoin="round" fill="rgba(235,235,235,0.12)" />
       </svg>
     ),
   },
@@ -53,8 +53,8 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Node.js',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M12 3L20.5 7.5v9L12 21 3.5 16.5v-9L12 3z" stroke="#68a063" strokeWidth="1.4" />
-        <path d="M9 16V8l6 8V8" stroke="#68a063" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M12 3L20.5 7.5v9L12 21 3.5 16.5v-9L12 3z" stroke="#888888" strokeWidth="1.4" />
+        <path d="M9 16V8l6 8V8" stroke="#888888" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     ),
   },
@@ -62,9 +62,9 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'PostgreSQL',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <ellipse cx="12" cy="6" rx="7" ry="3" stroke="#336791" strokeWidth="1.4" />
-        <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" stroke="#336791" strokeWidth="1.4" />
-        <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" stroke="#336791" strokeWidth="1.4" />
+        <ellipse cx="12" cy="6" rx="7" ry="3" stroke="#5c5c5c" strokeWidth="1.4" />
+        <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" stroke="#5c5c5c" strokeWidth="1.4" />
+        <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" stroke="#5c5c5c" strokeWidth="1.4" />
       </svg>
     ),
   },
@@ -72,7 +72,7 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Supabase',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M12 2L4 14h6l-2 8 10-12h-6l2-8z" stroke="#3ecf8e" strokeWidth="1.6" strokeLinejoin="round" fill="rgba(62,207,142,0.12)" />
+        <path d="M12 2L4 14h6l-2 8 10-12h-6l2-8z" stroke="#9c9c9c" strokeWidth="1.6" strokeLinejoin="round" fill="rgba(156,156,156,0.12)" />
       </svg>
     ),
   },
@@ -80,11 +80,11 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Figma',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <circle cx="9" cy="6" r="3" stroke="#a259ff" strokeWidth="1.4" />
-        <circle cx="9" cy="12" r="3" stroke="#a259ff" strokeWidth="1.4" />
-        <circle cx="9" cy="18" r="3" stroke="#a259ff" strokeWidth="1.4" />
-        <circle cx="15" cy="6" r="3" stroke="#f24e1e" strokeWidth="1.4" />
-        <circle cx="15" cy="12" r="3" stroke="#1abcfe" strokeWidth="1.4" />
+        <circle cx="9" cy="6" r="3" stroke="#828282" strokeWidth="1.4" />
+        <circle cx="9" cy="12" r="3" stroke="#828282" strokeWidth="1.4" />
+        <circle cx="9" cy="18" r="3" stroke="#828282" strokeWidth="1.4" />
+        <circle cx="15" cy="6" r="3" stroke="#ebebeb" strokeWidth="1.4" />
+        <circle cx="15" cy="12" r="3" stroke="#939393" strokeWidth="1.4" />
       </svg>
     ),
   },
@@ -92,8 +92,8 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Three.js',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M5 4l1.4 15L12 21l6.6-2L20 4H5z" stroke="#e8e0e3" strokeWidth="1.4" />
-        <path d="M8 10l-2.5 2L8 14M16 10l2.5 2L16 14M13 9l-2 6" stroke="#e8e0e3" strokeWidth="1.4" strokeLinecap="round" />
+        <path d="M5 4l1.4 15L12 21l6.6-2L20 4H5z" stroke="#e3e3e3" strokeWidth="1.4" />
+        <path d="M8 10l-2.5 2L8 14M16 10l2.5 2L16 14M13 9l-2 6" stroke="#e3e3e3" strokeWidth="1.4" strokeLinecap="round" />
       </svg>
     ),
   },
@@ -101,8 +101,8 @@ const TOOL_LIBRARY: Record<string, ToolIcon> = {
     name: 'Vite',
     svg: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-        <path d="M3 8l9-5 9 5-9 13L3 8z" stroke="#ffd028" strokeWidth="1.4" strokeLinejoin="round" />
-        <path d="M3 8h18M12 21V3" stroke="#ffd028" strokeWidth="1.2" opacity="0.5" />
+        <path d="M3 8l9-5 9 5-9 13L3 8z" stroke="#cbcbcb" strokeWidth="1.4" strokeLinejoin="round" />
+        <path d="M3 8h18M12 21V3" stroke="#cbcbcb" strokeWidth="1.2" opacity="0.5" />
       </svg>
     ),
   },
@@ -137,7 +137,7 @@ const MAIN_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/pirate-discord-bot' },
       { label: 'WEBSITE', href: 'https://kichi.web.id' },
     ],
-    accent: '#22c55e',
+    accent: '#898989',
   },
   {
     id: 'aegis',
@@ -152,7 +152,7 @@ const MAIN_PROJECTS: Project[] = [
     links: [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/aegis' },
     ],
-    accent: '#f59e0b',
+    accent: '#a7a7a7',
   },
   {
     id: 'darknes',
@@ -167,7 +167,7 @@ const MAIN_PROJECTS: Project[] = [
     links: [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/darknes-game' },
     ],
-    accent: '#9c27b0',
+    accent: '#aaaaaa',
   },
   {
     id: 'kaishi',
@@ -183,7 +183,7 @@ const MAIN_PROJECTS: Project[] = [
       { label: 'YOU ARE HERE', href: '#' },
       { label: 'GITHUB', href: 'https://github.com/woyinibuatwebsite-hash/kaishi-portfolio' },
     ],
-    accent: '#cc1133',
+    accent: '#ebebeb',
   },
 ];
 
@@ -202,7 +202,7 @@ const EXPERIMENT_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/pro-draw-app' },
       { label: 'LIVE DEMO', href: 'https://pro-draw-app.vercel.app' },
     ],
-    accent: '#a855f7',
+    accent: '#808080',
   },
   {
     id: 'cyberpunkcard',
@@ -218,7 +218,7 @@ const EXPERIMENT_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/cyberpunk-friendship-card' },
       { label: 'LIVE DEMO', href: 'https://syfaarizal.github.io/cyberpunk-friendship-card/' },
     ],
-    accent: '#22d3ee',
+    accent: '#a1a1a1',
   },
   {
     id: 'lovecard',
@@ -234,7 +234,7 @@ const EXPERIMENT_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/loveanddeepspace-card' },
       { label: 'LIVE DEMO', href: 'https://syfaarizal.github.io/loveanddeepspace-card/' },
     ],
-    accent: '#f472b6',
+    accent: '#aaaaaa',
   },
   {
     id: 'aichalk',
@@ -250,7 +250,7 @@ const EXPERIMENT_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/ai-chalkboard' },
       { label: 'LIVE DEMO', href: 'https://syfaarizal.github.io/ai-chalkboard/' },
     ],
-    accent: '#fbbf24',
+    accent: '#bfbfbf',
   },
   {
     id: 'biocard',
@@ -266,7 +266,7 @@ const EXPERIMENT_PROJECTS: Project[] = [
       { label: 'GITHUB', href: 'https://github.com/syfaarizal/biocard' },
       { label: 'LIVE DEMO', href: 'https://biocard-ten.vercel.app' },
     ],
-    accent: '#10b981',
+    accent: '#808080',
   },
 ];
 
@@ -275,7 +275,7 @@ const PROJECTS = [...MAIN_PROJECTS, ...EXPERIMENT_PROJECTS];
 const CATEGORY_FILTERS = ['ALL', 'WEB', 'BOT', 'GAME', 'EXPERIMENT'] as const;
 type Filter = typeof CATEGORY_FILTERS[number];
 
-const R = '#cc1133';
+const R = '#ebebeb';
 const SECTION_IDS: SectionId[] = ['hero', 'about', 'skills', 'projects', 'loadout', 'contact'];
 const SECTION_LABELS: Record<SectionId, string> = {
   hero: 'INTRO',
@@ -298,31 +298,31 @@ export function Inventory({ onNavigate }: InventoryProps) {
   const active = activeId ? PROJECTS.find(p => p.id === activeId) ?? null : allVisible[0] ?? null;
 
   return (
-    <section className="relative h-screen w-full overflow-hidden" style={{ background: '#07020a' }}>
+    <section className="relative h-screen w-full overflow-hidden" style={{ background: '#040404' }}>
       <PixelGrid />
 
       <div className="relative z-10 flex flex-col h-full pt-20 sm:pt-24 md:pt-[80px] pb-8 sm:pb-10 md:pb-12 px-4 sm:px-6 md:px-8 lg:px-10">
         {/* Header */}
         <header className="shrink-0 mb-4 sm:mb-5 md:mb-6">
           <div className="flex items-center gap-3 mb-1.5 sm:mb-2">
-            <span className="font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#cc1133]/70">
+            <span className="font-pixel text-[8px] sm:text-[9px] tracking-widest text-[#ebebeb]/70">
               [ INVENTORY.LOG ]
             </span>
-            <span className="block h-px flex-1 max-w-[60px] sm:max-w-[100px] md:max-w-[140px] bg-gradient-to-r from-[#cc1133]/40 to-transparent" />
-            <span className="font-pixel text-[7px] sm:text-[8px] tracking-widest text-[#7a6068]">
+            <span className="block h-px flex-1 max-w-[60px] sm:max-w-[100px] md:max-w-[140px] bg-gradient-to-r from-[#ebebeb]/40 to-transparent" />
+            <span className="font-pixel text-[7px] sm:text-[8px] tracking-widest text-[#696969]">
               {PROJECTS.length} ENTRIES
             </span>
           </div>
           <h1
-            className="font-pixel text-[#cc1133] tracking-widest leading-none"
+            className="font-pixel text-[#ebebeb] tracking-widest leading-none"
             style={{
               fontSize: 'clamp(18px, 3.4vw, 36px)',
-              textShadow: '0 0 18px rgba(204,17,51,0.55), 0 0 36px rgba(204,17,51,0.25)',
+              textShadow: '0 0 18px rgba(235,235,235,0.55), 0 0 36px rgba(235,235,235,0.25)',
             }}
           >
             INVENTORY ARCHIVE
           </h1>
-          <p className="mt-1.5 sm:mt-2 text-[9px] sm:text-[10px] md:text-[11px] tracking-[0.16em] sm:tracking-[0.2em] text-[#7a6068] max-w-[640px] leading-relaxed">
+          <p className="mt-1.5 sm:mt-2 text-[9px] sm:text-[10px] md:text-[11px] tracking-[0.16em] sm:tracking-[0.2em] text-[#696969] max-w-[640px] leading-relaxed">
             Builds I've shipped and the ones still in the forge.
           </p>
         </header>
@@ -337,10 +337,10 @@ export function Inventory({ onNavigate }: InventoryProps) {
                 onClick={() => setFilter(f)}
                 className="px-1.5 sm:px-2 md:px-3 py-1 sm:py-1.5 font-pixel text-[7px] sm:text-[8px] md:text-[9px] tracking-[0.14em] sm:tracking-[0.16em] transition-all min-h-[32px] sm:min-h-0"
                 style={{
-                  border: `1px solid ${active ? R : 'rgba(122,96,104,0.45)'}`,
-                  color: active ? R : '#7a6068',
-                  background: active ? 'rgba(204,17,51,0.08)' : 'transparent',
-                  boxShadow: active ? '0 0 8px rgba(204,17,51,0.4)' : 'none',
+                  border: `1px solid ${active ? R : 'rgba(105,105,105,0.45)'}`,
+                  color: active ? R : '#696969',
+                  background: active ? 'rgba(235,235,235,0.08)' : 'transparent',
+                  boxShadow: active ? '0 0 8px rgba(235,235,235,0.4)' : 'none',
                 }}
               >
                 {f}
@@ -356,7 +356,7 @@ export function Inventory({ onNavigate }: InventoryProps) {
             <div className="flex flex-col gap-1.5 sm:gap-2 min-h-0 overflow-y-auto" style={{ maxHeight: 'calc(100vh - 280px)' }}>
             {filteredMain.map((p, idx) => {
               const isActive = active?.id === p.id;
-              const statusColor = p.status === 'SHIPPED' ? '#22c55e' : '#f59e0b';
+              const statusColor = p.status === 'SHIPPED' ? '#898989' : '#a7a7a7';
               return (
                 <motion.button
                   key={p.id}
@@ -367,10 +367,10 @@ export function Inventory({ onNavigate }: InventoryProps) {
                   onClick={() => setActiveId(p.id)}
                   className="text-left p-2 sm:p-2.5 group relative"
                   style={{
-                    background: isActive ? 'rgba(204,17,51,0.07)' : 'rgba(13,4,8,0.6)',
-                    border: `1px solid ${isActive ? R : 'rgba(61,15,26,0.8)'}`,
+                    background: isActive ? 'rgba(235,235,235,0.07)' : 'rgba(7,7,7,0.6)',
+                    border: `1px solid ${isActive ? R : 'rgba(30,30,30,0.8)'}`,
                     clipPath: 'polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)',
-                    boxShadow: isActive ? '0 0 12px rgba(204,17,51,0.3)' : 'none',
+                    boxShadow: isActive ? '0 0 12px rgba(235,235,235,0.3)' : 'none',
                   }}
                 >
                   <div className="flex items-start justify-between gap-1.5 sm:gap-2 mb-0.5 sm:mb-1">
@@ -392,12 +392,12 @@ export function Inventory({ onNavigate }: InventoryProps) {
                         {p.status}
                       </span>
                     </div>
-                    <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] text-[#7a6068]">{p.year}</span>
+                    <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] text-[#696969]">{p.year}</span>
                   </div>
-                  <div className="font-pixel text-[10px] sm:text-[11px] md:text-[12px] tracking-wider text-[#e8d8dc] mb-0.5">
+                  <div className="font-pixel text-[10px] sm:text-[11px] md:text-[12px] tracking-wider text-[#dddddd] mb-0.5">
                     {p.title}
                   </div>
-                  <div className="text-[8px] sm:text-[9px] md:text-[10px] text-[#7a6068] leading-snug line-clamp-2">
+                  <div className="text-[8px] sm:text-[9px] md:text-[10px] text-[#696969] leading-snug line-clamp-2">
                     {p.description}
                   </div>
 
@@ -414,12 +414,12 @@ export function Inventory({ onNavigate }: InventoryProps) {
 
             {/* Experiment section */}
             {filteredExp.length > 0 && (
-              <div className="mt-2 sm:mt-3 pt-2 sm:pt-3" style={{ borderTop: '1px solid rgba(61,15,26,0.7)' }}>
+              <div className="mt-2 sm:mt-3 pt-2 sm:pt-3" style={{ borderTop: '1px solid rgba(30,30,30,0.7)' }}>
                 <div className="flex items-center gap-1.5 sm:gap-2 mb-1.5 sm:mb-2">
-                  <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] tracking-[0.2em] text-[#a855f7]/80">
+                  <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] tracking-[0.2em] text-[#808080]/80">
                     // EXPERIMENT.LAB
                   </span>
-                  <span className="block h-px flex-1 max-w-[30px] sm:max-w-[40px] md:max-w-[60px] bg-gradient-to-r from-[#a855f7]/30 to-transparent" />
+                  <span className="block h-px flex-1 max-w-[30px] sm:max-w-[40px] md:max-w-[60px] bg-gradient-to-r from-[#808080]/30 to-transparent" />
                 </div>
                 {filteredExp.map((p, idx) => {
                   const isActive = active?.id === p.id;
@@ -433,10 +433,10 @@ export function Inventory({ onNavigate }: InventoryProps) {
                       onClick={() => setActiveId(p.id)}
                       className="text-left p-2 sm:p-2.5 group relative mb-1.5 sm:mb-2 w-full"
                       style={{
-                        background: isActive ? 'rgba(168,85,247,0.07)' : 'rgba(13,4,8,0.6)',
-                        border: `1px solid ${isActive ? '#a855f7' : 'rgba(61,15,26,0.8)'}`,
+                        background: isActive ? 'rgba(128,128,128,0.07)' : 'rgba(7,7,7,0.6)',
+                        border: `1px solid ${isActive ? '#808080' : 'rgba(30,30,30,0.8)'}`,
                         clipPath: 'polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)',
-                        boxShadow: isActive ? '0 0 12px rgba(168,85,247,0.3)' : 'none',
+                        boxShadow: isActive ? '0 0 12px rgba(128,128,128,0.3)' : 'none',
                       }}
                     >
                       <div className="flex items-start justify-between gap-1.5 sm:gap-2 mb-0.5 sm:mb-1">
@@ -458,12 +458,12 @@ export function Inventory({ onNavigate }: InventoryProps) {
                             EXPERIMENT
                           </span>
                         </div>
-                        <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] text-[#7a6068]">{p.year}</span>
+                        <span className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] text-[#696969]">{p.year}</span>
                       </div>
-                      <div className="font-pixel text-[10px] sm:text-[11px] md:text-[12px] tracking-wider text-[#e8d8dc] mb-0.5">
+                      <div className="font-pixel text-[10px] sm:text-[11px] md:text-[12px] tracking-wider text-[#dddddd] mb-0.5">
                         {p.title}
                       </div>
-                      <div className="text-[8px] sm:text-[9px] md:text-[10px] text-[#7a6068] leading-snug line-clamp-2">
+                      <div className="text-[8px] sm:text-[9px] md:text-[10px] text-[#696969] leading-snug line-clamp-2">
                         {p.description}
                       </div>
 
@@ -471,7 +471,7 @@ export function Inventory({ onNavigate }: InventoryProps) {
                       {isActive && (
                         <span
                           className="absolute right-1 sm:right-1.5 top-1 sm:top-1.5 w-1 sm:w-1.5 h-1 sm:h-1.5"
-                          style={{ background: '#a855f7', boxShadow: `0 0 4px #a855f7`, transform: 'rotate(45deg)' }}
+                          style={{ background: '#808080', boxShadow: `0 0 4px #808080`, transform: 'rotate(45deg)' }}
                         />
                       )}
                     </motion.button>
@@ -497,9 +497,9 @@ export function Inventory({ onNavigate }: InventoryProps) {
 
 function ProjectDetail({ project }: { project: Project }) {
   const statusColor =
-    project.status === 'SHIPPED' ? '#22c55e' :
+    project.status === 'SHIPPED' ? '#898989' :
     project.status === 'EXPERIMENT' ? project.accent :
-    '#f59e0b';
+    '#a7a7a7';
   const isExp = project.status === 'EXPERIMENT';
   return (
     <motion.div
@@ -509,8 +509,8 @@ function ProjectDetail({ project }: { project: Project }) {
       transition={{ duration: 0.3 }}
       className="relative h-full p-3 sm:p-4 md:p-5"
       style={{
-        background: isExp ? `${project.accent}08` : 'rgba(13,4,8,0.7)',
-        border: `1px solid ${isExp ? project.accent + '40' : 'rgba(61,15,26,0.85)'}`,
+        background: isExp ? `${project.accent}08` : 'rgba(7,7,7,0.7)',
+        border: `1px solid ${isExp ? project.accent + '40' : 'rgba(30,30,30,0.85)'}`,
         clipPath: 'polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)',
       }}
     >
@@ -526,7 +526,7 @@ function ProjectDetail({ project }: { project: Project }) {
 
       {/* Title row */}
       <div className="flex items-start justify-between gap-2 mb-1">
-        <h2 className="font-pixel text-[11px] sm:text-[12px] md:text-[14px] lg:text-[16px] tracking-wider text-[#e8d8dc]">
+        <h2 className="font-pixel text-[11px] sm:text-[12px] md:text-[14px] lg:text-[16px] tracking-wider text-[#dddddd]">
           {project.title}
         </h2>
         <div className="flex items-center gap-1 flex-wrap justify-end shrink-0">
@@ -553,7 +553,7 @@ function ProjectDetail({ project }: { project: Project }) {
       </div>
 
       {/* Long description */}
-      <p className="text-[10px] sm:text-[11px] md:text-[12px] leading-relaxed text-[#c7b6bd] mt-2 sm:mt-3 mb-3 sm:mb-4 max-w-prose">
+      <p className="text-[10px] sm:text-[11px] md:text-[12px] leading-relaxed text-[#bcbcbc] mt-2 sm:mt-3 mb-3 sm:mb-4 max-w-prose">
         {project.longDescription}
       </p>
 
@@ -565,7 +565,7 @@ function ProjectDetail({ project }: { project: Project }) {
             <span
               key={s}
               className="font-pixel text-[6px] sm:text-[7px] md:text-[8px] tracking-widest px-1 sm:px-1.5 py-0.5"
-              style={{ border: '1px solid rgba(122,96,104,0.4)', color: '#c0a8b4' }}
+              style={{ border: '1px solid rgba(105,105,105,0.4)', color: '#b1b1b1' }}
             >
               {s}
             </span>
@@ -585,13 +585,13 @@ function ProjectDetail({ project }: { project: Project }) {
                 key={key}
                 className="flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 sm:py-1.5"
                 style={{
-                  border: '1px solid rgba(61,15,26,0.85)',
-                  background: 'rgba(8,2,6,0.7)',
+                  border: '1px solid rgba(30,30,30,0.85)',
+                  background: 'rgba(4,4,4,0.7)',
                 }}
                 title={t.name}
               >
                 {t.svg}
-                <span className="font-pixel text-[7px] sm:text-[8px] md:text-[9px] tracking-wider text-[#c0a8b4]">
+                <span className="font-pixel text-[7px] sm:text-[8px] md:text-[9px] tracking-wider text-[#b1b1b1]">
                   {t.name}
                 </span>
               </div>
@@ -634,10 +634,10 @@ function ProjectDetail({ project }: { project: Project }) {
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex items-center gap-2">
-      <span className="font-pixel text-[8px] tracking-[0.22em] text-[#cc1133]/80">
+      <span className="font-pixel text-[8px] tracking-[0.22em] text-[#ebebeb]/80">
         // {children}
       </span>
-      <span className="block h-px flex-1 max-w-[80px] bg-gradient-to-r from-[#cc1133]/30 to-transparent" />
+      <span className="block h-px flex-1 max-w-[80px] bg-gradient-to-r from-[#ebebeb]/30 to-transparent" />
     </div>
   );
 }
@@ -676,16 +676,16 @@ function SectionNav({ active, onNavigate }: { active: SectionId; onNavigate: (id
                 animate={{
                   width:       isActive ? '11px' : '8px',
                   height:      isActive ? '11px' : '8px',
-                  background:  isActive ? '#cc1133' : 'transparent',
-                  borderColor: isActive ? '#cc1133' : 'rgba(204,17,51,0.5)',
-                  boxShadow:   isActive ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.4)' : 'none',
+                  background:  isActive ? '#ebebeb' : 'transparent',
+                  borderColor: isActive ? '#ebebeb' : 'rgba(235,235,235,0.5)',
+                  boxShadow:   isActive ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.4)' : 'none',
                   rotate: 45,
                 }}
                 transition={{ duration: 0.2 }}
               />
               <span
                 className="absolute -top-7 left-1/2 -translate-x-1/2 font-pixel whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 hidden sm:block"
-                style={{ fontSize: '6px', color: '#cc1133', textShadow: '0 0 8px #cc1133' }}
+                style={{ fontSize: '6px', color: '#ebebeb', textShadow: '0 0 8px #ebebeb' }}
               >
                 {SECTION_LABELS[section]}
               </span>
@@ -712,22 +712,22 @@ function NavBtn({ label, icon, onClick, side }: { label: string; icon: string; o
       className="flex-shrink-0 flex items-center gap-1.5 sm:gap-2 font-pixel transition-all whitespace-nowrap"
       style={{
         fontSize: 'clamp(7px, 2vw, 9px)',
-        color: '#7a6068',
-        border: '1px solid rgba(61,15,26,0.9)',
+        color: '#696969',
+        border: '1px solid rgba(30,30,30,0.9)',
         padding: 'clamp(6px, 2vw, 9px) clamp(8px, 3vw, 18px)',
-        background: 'rgba(8,2,6,0.78)',
+        background: 'rgba(4,4,4,0.78)',
         clipPath: clip,
       }}
       onMouseEnter={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#cc1133';
-        element.style.borderColor = '#cc1133';
-        element.style.boxShadow = '0 0 12px rgba(204,17,51,0.3)';
+        element.style.color = '#ebebeb';
+        element.style.borderColor = '#ebebeb';
+        element.style.boxShadow = '0 0 12px rgba(235,235,235,0.3)';
       }}
       onMouseLeave={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#7a6068';
-        element.style.borderColor = 'rgba(61,15,26,0.9)';
+        element.style.color = '#696969';
+        element.style.borderColor = 'rgba(30,30,30,0.9)';
         element.style.boxShadow = 'none';
       }}
     >

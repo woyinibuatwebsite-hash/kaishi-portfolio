@@ -7,7 +7,7 @@ interface QuestRewardProps {
 }
 
 // Corner brackets
-function CornerBrackets({ color = '#cc1133', size = 16 }: { color?: string; size?: number }) {
+function CornerBrackets({ color = '#ebebeb', size = 16 }: { color?: string; size?: number }) {
   return (
     <div className="pointer-events-none absolute inset-0" aria-hidden="true">
       <span style={{ position: 'absolute', width: size, height: size, top: 0, left: 0, borderTop: `2px solid ${color}`, borderLeft: `2px solid ${color}`, boxShadow: `0 0 8px ${color}66` }} />
@@ -26,7 +26,7 @@ export function QuestReward({ quest, onCollect }: QuestRewardProps) {
       exit={{ opacity: 0 }}
       transition={{ duration: 0.25 }}
       className="fixed inset-0 z-[300] flex items-center justify-center p-4"
-      style={{ background: 'rgba(7,2,10,0.94)', backdropFilter: 'blur(8px)' }}
+      style={{ background: 'rgba(4,4,4,0.94)', backdropFilter: 'blur(8px)' }}
       onClick={onCollect}
     >
       {/* Burst rings */}
@@ -57,7 +57,7 @@ export function QuestReward({ quest, onCollect }: QuestRewardProps) {
       <motion.div
         className="relative w-full max-w-sm text-center"
         style={{
-          background: 'rgba(8,3,7,0.98)',
+          background: 'rgba(5,5,5,0.98)',
           border: `1px solid ${quest.color}40`,
           boxShadow: `0 0 60px ${quest.color}20, 0 0 120px ${quest.color}0a`,
         }}
@@ -97,7 +97,7 @@ export function QuestReward({ quest, onCollect }: QuestRewardProps) {
 
           <p
             className="mb-4 sm:mb-5"
-            style={{ fontSize: 'clamp(10px, 1.5vw, 13px)', color: '#c7b5bd' }}
+            style={{ fontSize: 'clamp(10px, 1.5vw, 13px)', color: '#bbbbbb' }}
           >
             You conquered{' '}
             <span style={{ color: quest.color, fontWeight: 'bold' }}>{quest.title}</span>

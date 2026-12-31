@@ -330,7 +330,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
       <div className="kai-progress mb-3">
         <div
           className={`h-full transition-all duration-500 ${
-            integrity > 50 ? 'bg-kai-red' : integrity > 25 ? 'bg-yellow-500' : 'bg-red-500'
+            integrity > 50 ? 'bg-kai-red' : integrity > 25 ? 'bg-neutral-500' : 'bg-neutral-500'
           }`}
           style={{ width: `${integrity}%` }}
         />
@@ -359,7 +359,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
             className={`font-pixel text-[8px] mb-2 ${
-              flash.startsWith('LOCKED') ? 'text-green-400' : 'text-kai-red'
+              flash.startsWith('LOCKED') ? 'text-neutral-400' : 'text-kai-red'
             }`}
           >
             {flash}
@@ -413,7 +413,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
                 whileDrag={{ scale: 1.08, zIndex: 50, cursor: 'grabbing' }}
                 className={`absolute pixel-border hud-panel flex flex-col items-center justify-center font-pixel text-[7px] select-none ${
                   isPlaced
-                    ? 'bg-green-500/20 border-green-400 text-green-300 cursor-default'
+                    ? 'bg-neutral-500/20 border-neutral-400 text-neutral-300 cursor-default'
                     : phase === 'playing'
                       ? 'cursor-grab text-kai-text hover:border-kai-red'
                       : 'cursor-default text-kai-muted'
@@ -440,7 +440,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
             exit={{ opacity: 0 }}
             className="mt-4 text-center"
           >
-            <div className="font-pixel text-sm text-green-400 text-glow mb-2">LAYOUT COMPLETE</div>
+            <div className="font-pixel text-sm text-neutral-400 text-glow mb-2">LAYOUT COMPLETE</div>
             <div className="font-display text-xs text-kai-muted mb-3">
               Integrity {integrity}% • Time left {timeLeft}s
             </div>

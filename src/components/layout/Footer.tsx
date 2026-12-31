@@ -12,7 +12,7 @@ export function Footer() {
               src="/assets/icon-kai-cat1.png"
               alt="Xin"
               className="w-6 h-6 object-contain"
-              style={{ imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #cc1133)' }}
+              style={{ imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #ebebeb)' }}
             />
             <span className="font-pixel text-[8px] text-kai-red">XIN</span>
           </div>

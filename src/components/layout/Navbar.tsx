@@ -26,10 +26,10 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
       <nav
         className="absolute top-0 left-0 right-0 z-[200]"
         style={{
-          background: 'rgba(5,2,8,0.82)',
+          background: 'rgba(4,4,4,0.82)',
           backdropFilter: 'blur(10px)',
-          borderBottom: '1.5px solid rgba(204,17,51,0.6)',
-          boxShadow: '0 2px 20px rgba(204,17,51,0.18), 0 1px 0 rgba(204,17,51,0.4)',
+          borderBottom: '1.5px solid rgba(235,235,235,0.6)',
+          boxShadow: '0 2px 20px rgba(235,235,235,0.18), 0 1px 0 rgba(235,235,235,0.4)',
         }}
       >
         <div className="flex items-center justify-between px-5 xl:px-8" style={{ height: '58px' }}>
@@ -41,7 +41,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
           >
-            <div className="relative w-9 h-9 flex items-center justify-center border border-[#3d0f1a] bg-[#0d0408]/80"
+            <div className="relative w-9 h-9 flex items-center justify-center border border-[#1e1e1e] bg-[#070707]/80"
               style={{ clipPath: 'polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)' }}
             >
               <img
@@ -50,22 +50,22 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
                 className="w-6 h-6 object-contain"
                 style={{
                   imageRendering: 'pixelated',
-                  filter: 'drop-shadow(0 0 5px #cc1133)',
+                  filter: 'drop-shadow(0 0 5px #ebebeb)',
                   transition: 'filter 0.2s',
                 }}
-                onMouseEnter={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 10px #ff1144) brightness(1.2)')}
-                onMouseLeave={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 5px #cc1133)')}
+                onMouseEnter={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 10px #ebebeb) brightness(1.2)')}
+                onMouseLeave={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 5px #ebebeb)')}
               />
               {/* Animated glow border */}
               <motion.div
                 className="absolute inset-0 pointer-events-none"
-                animate={{ boxShadow: ['0 0 0px #cc1133', '0 0 10px rgba(204,17,51,0.6)', '0 0 0px #cc1133'] }}
+                animate={{ boxShadow: ['0 0 0px #ebebeb', '0 0 10px rgba(235,235,235,0.6)', '0 0 0px #ebebeb'] }}
                 transition={{ duration: 2.5, repeat: Infinity }}
               />
             </div>
             <span
-              className="font-pixel text-[13px] text-[#cc1133] tracking-widest hidden sm:block"
-              style={{ textShadow: '0 0 12px rgba(204,17,51,0.9), 0 0 25px rgba(204,17,51,0.4)' }}
+              className="font-pixel text-[13px] text-[#ebebeb] tracking-widest hidden sm:block"
+              style={{ textShadow: '0 0 12px rgba(235,235,235,0.9), 0 0 25px rgba(235,235,235,0.4)' }}
             >
               XIN
             </span>
@@ -99,11 +99,11 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
             {/* Hamburger — mobile only */}
             <button
               onClick={() => setMobileOpen(v => !v)}
-              className="md:hidden flex flex-col items-center justify-center gap-[5px] w-11 h-11 border border-[#3d0f1a] bg-[#0d0408]/80 hover:border-[#cc1133] transition-colors touch-manipulation"
+              className="md:hidden flex flex-col items-center justify-center gap-[5px] w-11 h-11 border border-[#1e1e1e] bg-[#070707]/80 hover:border-[#ebebeb] transition-colors touch-manipulation"
             >
-              <span className="block w-5 h-[1.5px] bg-[#cc1133]" />
-              <span className="block w-3.5 h-[1.5px] bg-[#cc1133]" />
-              <span className="block w-5 h-[1.5px] bg-[#cc1133]" />
+              <span className="block w-5 h-[1.5px] bg-[#ebebeb]" />
+              <span className="block w-3.5 h-[1.5px] bg-[#ebebeb]" />
+              <span className="block w-5 h-[1.5px] bg-[#ebebeb]" />
             </button>
           </div>
         </div>
@@ -116,7 +116,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
               className="md:hidden overflow-hidden"
-              style={{ borderTop: '1px solid rgba(61,15,26,0.8)', background: 'rgba(5,2,8,0.95)' }}
+              style={{ borderTop: '1px solid rgba(30,30,30,0.8)', background: 'rgba(4,4,4,0.95)' }}
             >
               <div className="px-5 py-3 flex flex-col gap-1">
                 {NAV_ITEMS.map(item => (
@@ -124,13 +124,13 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
                     key={item.id}
                     onClick={() => { onNavigate(item.id); setMobileOpen(false); }}
                     className="flex items-center gap-2 py-3.5 px-3 text-left transition-colors min-h-[44px] w-full touch-manipulation"
-                    style={{ borderBottom: '1px solid rgba(61,15,26,0.4)' }}
+                    style={{ borderBottom: '1px solid rgba(30,30,30,0.4)' }}
                   >
                     <span
                       className="font-pixel text-[9px] tracking-widest"
-                      style={{ color: activeSection === item.id ? '#cc1133' : '#7a6068' }}
+                      style={{ color: activeSection === item.id ? '#ebebeb' : '#696969' }}
                     >
-                      <span style={{ color: '#cc1133', opacity: activeSection === item.id ? 1 : 0.5 }}>&gt; </span>
+                      <span style={{ color: '#ebebeb', opacity: activeSection === item.id ? 1 : 0.5 }}>&gt; </span>
                       {item.label}
                     </span>
                   </button>
@@ -158,18 +158,18 @@ function NavLink({ label, active, onClick }: { label: string; active: boolean; o
         variants={{ hover: { x: [-1, 1, 0], transition: { duration: 0.18 } } }}
         className="font-pixel text-[10px] tracking-widest flex items-center gap-1.5 relative z-10"
         style={{
-          color: active ? '#cc1133' : '#7a6068',
-          textShadow: active ? '0 0 12px rgba(204,17,51,1), 0 0 25px rgba(204,17,51,0.5)' : 'none',
+          color: active ? '#ebebeb' : '#696969',
+          textShadow: active ? '0 0 12px rgba(235,235,235,1), 0 0 25px rgba(235,235,235,0.5)' : 'none',
           transition: 'color 0.15s, text-shadow 0.15s',
         }}
         onMouseEnter={e => {
-          if (!active) e.currentTarget.style.color = '#c0a0a8';
+          if (!active) e.currentTarget.style.color = '#aaaaaa';
         }}
         onMouseLeave={e => {
-          if (!active) e.currentTarget.style.color = '#7a6068';
+          if (!active) e.currentTarget.style.color = '#696969';
         }}
       >
-        <span style={{ color: '#cc1133', opacity: active ? 1 : 0.45 }}>&gt;</span>
+        <span style={{ color: '#ebebeb', opacity: active ? 1 : 0.45 }}>&gt;</span>
         {label}
       </motion.span>
 
@@ -177,8 +177,8 @@ function NavLink({ label, active, onClick }: { label: string; active: boolean; o
       {active && (
         <motion.div
           layoutId="navBar"
-          className="absolute bottom-0 left-2 right-2 h-[1.5px] bg-[#cc1133]"
-          style={{ boxShadow: '0 0 8px #cc1133, 0 0 16px rgba(204,17,51,0.5)' }}
+          className="absolute bottom-0 left-2 right-2 h-[1.5px] bg-[#ebebeb]"
+          style={{ boxShadow: '0 0 8px #ebebeb, 0 0 16px rgba(235,235,235,0.5)' }}
           transition={{ type: 'spring', stiffness: 420, damping: 32 }}
         />
       )}
@@ -188,7 +188,7 @@ function NavLink({ label, active, onClick }: { label: string; active: boolean; o
         variants={{ hover: { opacity: 1 } }}
         initial={{ opacity: 0 }}
         className="absolute inset-0 pointer-events-none"
-        style={{ background: 'rgba(204,17,51,0.06)', border: '1px solid rgba(204,17,51,0.18)' }}
+        style={{ background: 'rgba(235,235,235,0.06)', border: '1px solid rgba(235,235,235,0.18)' }}
       />
     </motion.button>
   );
@@ -201,7 +201,7 @@ function HUDIcon({ src, alt, onClick }: { src: string; alt: string; onClick?: ()
       onClick={onClick}
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.9 }}
-      className="w-11 h-11 sm:w-10 sm:h-10 flex items-center justify-center border border-[#3d0f1a] bg-[#0d0408]/80 transition-all hover:border-[#cc1133] group touch-manipulation"
+      className="w-11 h-11 sm:w-10 sm:h-10 flex items-center justify-center border border-[#1e1e1e] bg-[#070707]/80 transition-all hover:border-[#ebebeb] group touch-manipulation"
       style={{ clipPath: 'polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)' }}
     >
       <img
@@ -209,7 +209,7 @@ function HUDIcon({ src, alt, onClick }: { src: string; alt: string; onClick?: ()
         alt={alt}
         className="w-5 h-5 object-contain transition-all duration-150"
         style={{ imageRendering: 'pixelated' }}
-        onMouseEnter={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 7px #cc1133) brightness(1.3)')}
+        onMouseEnter={e => (e.currentTarget.style.filter = 'drop-shadow(0 0 7px #ebebeb) brightness(1.3)')}
         onMouseLeave={e => (e.currentTarget.style.filter = 'none')}
       />
     </motion.button>
@@ -226,11 +226,11 @@ function MusicToggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
       title={on ? 'MUSIC: ON' : 'MUSIC: OFF'}
       aria-label={on ? 'Mute backsound' : 'Play backsound'}
       aria-pressed={on}
-      className="relative w-11 h-11 sm:w-10 sm:h-10 flex items-center justify-center border bg-[#0d0408]/80 transition-all touch-manipulation"
+      className="relative w-11 h-11 sm:w-10 sm:h-10 flex items-center justify-center border bg-[#070707]/80 transition-all touch-manipulation"
       style={{
         clipPath: 'polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)',
-        borderColor: on ? '#cc1133' : '#3d0f1a',
-        boxShadow: on ? '0 0 10px rgba(204,17,51,0.55)' : 'none',
+        borderColor: on ? '#ebebeb' : '#1e1e1e',
+        boxShadow: on ? '0 0 10px rgba(235,235,235,0.55)' : 'none',
       }}
     >
       <svg
@@ -240,22 +240,22 @@ function MusicToggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
         style={{
           imageRendering: 'pixelated',
           filter: on
-            ? 'drop-shadow(0 0 6px #cc1133) brightness(1.3)'
+            ? 'drop-shadow(0 0 6px #ebebeb) brightness(1.3)'
             : 'none',
           transition: 'filter 0.2s',
         }}
       >
         {on ? (
           // Speaker with sound waves
-          <g fill="none" stroke="#cc1133" strokeWidth="2" strokeLinecap="square">
-            <path d="M3 9 H7 L12 4 V20 L7 15 H3 Z" fill="#cc1133" />
+          <g fill="none" stroke="#ebebeb" strokeWidth="2" strokeLinecap="square">
+            <path d="M3 9 H7 L12 4 V20 L7 15 H3 Z" fill="#ebebeb" />
             <path d="M15 9 Q18 12 15 15" />
             <path d="M17 6 Q22 12 17 18" />
           </g>
         ) : (
           // Speaker with X
-          <g fill="none" stroke="#7a6068" strokeWidth="2" strokeLinecap="square">
-            <path d="M3 9 H7 L12 4 V20 L7 15 H3 Z" fill="#7a6068" />
+          <g fill="none" stroke="#696969" strokeWidth="2" strokeLinecap="square">
+            <path d="M3 9 H7 L12 4 V20 L7 15 H3 Z" fill="#696969" />
             <line x1="16" y1="8" x2="22" y2="14" />
             <line x1="22" y1="8" x2="16" y2="14" />
           </g>

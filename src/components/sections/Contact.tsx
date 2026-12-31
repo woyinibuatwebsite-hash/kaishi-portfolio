@@ -166,7 +166,7 @@ function Icon({ name, className = '' }: { name: IconName; className?: string }) 
   }
 }
 
-function CornerAccents({ color = '#cc1133' }: { color?: string }) {
+function CornerAccents({ color = '#ebebeb' }: { color?: string }) {
   return (
     <>
       <div className="absolute left-[-1px] top-[-1px] h-3 w-3 border-l-2 border-t-2" style={{ borderColor: color }} />
@@ -201,7 +201,7 @@ export function Contact({ onNavigate }: ContactProps) {
     <section
       id="contact"
       ref={ref}
-      className="relative h-full overflow-y-auto overflow-x-hidden overscroll-contain bg-[#040108]"
+      className="relative h-full overflow-y-auto overflow-x-hidden overscroll-contain bg-[#030303]"
     >
       <div className="pointer-events-none sticky top-0 z-0 -mb-[100vh] h-screen overflow-hidden">
         <video
@@ -215,7 +215,7 @@ export function Contact({ onNavigate }: ContactProps) {
         >
           <source src="/assets/portal-background.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0" style={{ background: 'rgba(4,1,8,0.72)', zIndex: 1 }} />
+        <div className="absolute inset-0" style={{ background: 'rgba(3,3,3,0.72)', zIndex: 1 }} />
         <div className="relative z-[2] h-full">
           <PixelGrid />
         </div>
@@ -223,36 +223,36 @@ export function Contact({ onNavigate }: ContactProps) {
 
       <div className="pointer-events-none absolute left-4 top-4 z-[3] hidden sm:block">
         <div className="mb-2 flex items-center gap-2">
-          <span className="h-2 w-2 animate-pulse rounded-full bg-[#cc1133]" style={{ boxShadow: '0 0 10px #cc1133' }} />
-          <span className="font-pixel text-[7px] text-[#cc1133]">SYSTEM ONLINE</span>
+          <span className="h-2 w-2 animate-pulse rounded-full bg-[#ebebeb]" style={{ boxShadow: '0 0 10px #ebebeb' }} />
+          <span className="font-pixel text-[7px] text-[#ebebeb]">SYSTEM ONLINE</span>
         </div>
-        <div className="whitespace-pre-line font-mono text-[6px] leading-3 text-[#cc1133]/40">
+        <div className="whitespace-pre-line font-mono text-[6px] leading-3 text-[#ebebeb]/40">
           scan data{'\n'}0x4A 19 FF{'\n'}RX 0017-A{'\n'}SYS 93.12%
         </div>
       </div>
 
       <div className="pointer-events-none absolute right-4 top-4 z-[3] hidden text-right sm:block">
-        <div className="flex items-center justify-end gap-1.5 font-pixel text-[7px] text-[#cc1133]">
+        <div className="flex items-center justify-end gap-1.5 font-pixel text-[7px] text-[#ebebeb]">
           <Icon name="spark" className="h-3 w-3" />
           <span>XIN PORTAL V1.0</span>
           <Icon name="spark" className="h-3 w-3" />
         </div>
-        <div className="mt-2 h-px w-full bg-[#cc1133]/30" />
+        <div className="mt-2 h-px w-full bg-[#ebebeb]/30" />
       </div>
 
-      <div className="pointer-events-none absolute bottom-4 left-4 z-[3] hidden font-pixel text-[7px] text-[#cc1133]/50 sm:block">
+      <div className="pointer-events-none absolute bottom-4 left-4 z-[3] hidden font-pixel text-[7px] text-[#ebebeb]/50 sm:block">
         SECURE CONNECTION ESTABLISHED
       </div>
 
       <div className="pointer-events-none absolute bottom-4 right-4 z-[3] hidden items-center gap-2 sm:flex">
         <div className="inline-flex items-center gap-0.5">
-          <span className="h-1.5 w-3 bg-[#cc1133]" />
-          <span className="h-1.5 w-3 bg-[#cc1133]" />
-          <span className="h-1.5 w-3 bg-[#cc1133]/70" />
-          <span className="h-1.5 w-3 bg-[#cc1133]/30" />
-          <span className="h-1.5 w-3 bg-[#cc1133]/30" />
+          <span className="h-1.5 w-3 bg-[#ebebeb]" />
+          <span className="h-1.5 w-3 bg-[#ebebeb]" />
+          <span className="h-1.5 w-3 bg-[#ebebeb]/70" />
+          <span className="h-1.5 w-3 bg-[#ebebeb]/30" />
+          <span className="h-1.5 w-3 bg-[#ebebeb]/30" />
         </div>
-        <span className="font-pixel text-[7px] text-[#cc1133]">STATUS: READY</span>
+        <span className="font-pixel text-[7px] text-[#ebebeb]">STATUS: READY</span>
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 pt-16 pb-7 sm:px-6 sm:pt-20 sm:pb-7 lg:px-12 lg:pt-24 lg:pb-7">
@@ -262,17 +262,17 @@ export function Contact({ onNavigate }: ContactProps) {
           transition={{ duration: 0.6 }}
           className="mb-10 text-center"
         >
-          <div className="my-4 font-pixel text-[7px] tracking-widest text-[#cc1133]/70 sm:text-[8px]">// PORTAL //</div>
+          <div className="my-4 font-pixel text-[7px] tracking-widest text-[#ebebeb]/70 sm:text-[8px]">// PORTAL //</div>
           <h2
             className="flex flex-wrap items-center justify-center gap-3 font-pixel leading-tight"
             style={{ fontSize: 'clamp(28px, 4vw, 52px)' }}
           >
-            <span className="text-[#e8e0e3]">INITIATE</span>
-            <span className="text-[#cc1133]" style={{ textShadow: '0 0 20px #cc1133, 0 0 40px #cc113366' }}>
+            <span className="text-[#e3e3e3]">INITIATE</span>
+            <span className="text-[#ebebeb]" style={{ textShadow: '0 0 20px #ebebeb, 0 0 40px #ebebeb66' }}>
               CONNECTION
             </span>
           </h2>
-          <div className="mt-5 text-center font-mono text-[11px] tracking-widest text-[#cc1133]/60 sm:text-[13px]">
+          <div className="mt-5 text-center font-mono text-[11px] tracking-widest text-[#ebebeb]/60 sm:text-[13px]">
             {'>>> \u63a5\u7d9a\u3092\u958b\u59cb\u3059\u308b <<<'}
           </div>
         </motion.div>
@@ -284,29 +284,29 @@ export function Contact({ onNavigate }: ContactProps) {
             transition={{ duration: 0.7, delay: 0.1 }}
           >
             <div
-              className="relative border-[1.5px] border-[#cc1133] bg-[rgba(8,4,12,0.85)]"
-              style={{ boxShadow: '0 0 30px rgba(204,17,51,0.25), inset 0 0 20px rgba(204,17,51,0.04)' }}
+              className="relative border-[1.5px] border-[#ebebeb] bg-[rgba(6,6,6,0.85)]"
+              style={{ boxShadow: '0 0 30px rgba(235,235,235,0.25), inset 0 0 20px rgba(235,235,235,0.04)' }}
             >
               <CornerAccents />
-              <div className="flex items-center gap-2 border-b border-[#cc1133]/30 px-3 py-3 sm:gap-3 sm:px-4">
-                <div className="flex h-8 w-8 items-center justify-center border border-[#cc1133] bg-[#cc1133]/20 text-[#cc1133]">
+              <div className="flex items-center gap-2 border-b border-[#ebebeb]/30 px-3 py-3 sm:gap-3 sm:px-4">
+                <div className="flex h-8 w-8 items-center justify-center border border-[#ebebeb] bg-[#ebebeb]/20 text-[#ebebeb]">
                   <Icon name="message" className="h-4 w-4" />
                 </div>
-                <span className="font-pixel text-[9px] text-[#cc1133]/60">&gt;&gt;</span>
-                <span className="font-pixel text-[9px] text-[#cc1133] sm:text-[10px]" style={{ textShadow: '0 0 10px rgba(204,17,51,0.7)' }}>
+                <span className="font-pixel text-[9px] text-[#ebebeb]/60">&gt;&gt;</span>
+                <span className="font-pixel text-[9px] text-[#ebebeb] sm:text-[10px]" style={{ textShadow: '0 0 10px rgba(235,235,235,0.7)' }}>
                   SEND MESSAGE
                 </span>
-                <span className="ml-auto hidden font-mono text-[8px] text-[#cc1133]/20 min-[380px]:inline">/ / / / /</span>
+                <span className="ml-auto hidden font-mono text-[8px] text-[#ebebeb]/20 min-[380px]:inline">/ / / / /</span>
               </div>
 
               <div className="p-4 sm:p-5">
                 {sent ? (
                   <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="py-8 text-center">
-                    <Icon name="success" className="mx-auto h-12 w-12 text-[#cc1133] drop-shadow-[0_0_10px_rgba(204,17,51,0.85)]" />
-                    <div className="mt-3 font-pixel text-[9px] text-[#cc1133]" style={{ textShadow: '0 0 10px rgba(204,17,51,0.8)' }}>
+                    <Icon name="success" className="mx-auto h-12 w-12 text-[#ebebeb] drop-shadow-[0_0_10px_rgba(235,235,235,0.85)]" />
+                    <div className="mt-3 font-pixel text-[9px] text-[#ebebeb]" style={{ textShadow: '0 0 10px rgba(235,235,235,0.8)' }}>
                       MESSAGE SENT!
                     </div>
-                    <div className="mt-3 font-mono text-xs text-[#7a6068]">I'll get back to you ASAP.</div>
+                    <div className="mt-3 font-mono text-xs text-[#696969]">I'll get back to you ASAP.</div>
                   </motion.div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-4">
@@ -316,8 +316,8 @@ export function Contact({ onNavigate }: ContactProps) {
                     ].map(field => (
                       <div key={field.id}>
                         <label className="mb-1.5 flex items-center gap-2">
-                          <span className="h-1.5 w-1.5 bg-[#cc1133]" />
-                          <span className="font-pixel text-[8px] tracking-widest text-[#cc1133]">{field.label}</span>
+                          <span className="h-1.5 w-1.5 bg-[#ebebeb]" />
+                          <span className="font-pixel text-[8px] tracking-widest text-[#ebebeb]">{field.label}</span>
                         </label>
                         <div className="relative">
                           <input
@@ -327,10 +327,10 @@ export function Contact({ onNavigate }: ContactProps) {
                             onKeyDown={stopKeyboardPropagation}
                             onKeyUp={stopKeyboardPropagation}
                             placeholder={field.placeholder}
-                            className="w-full border border-[rgba(204,17,51,0.25)] bg-[rgba(15,5,10,0.7)] px-3 py-2 pr-9 font-mono text-xs text-[#e8e0e3] placeholder-[#7a6068] outline-none transition-all focus:border-[#cc1133] focus:shadow-[0_0_10px_rgba(204,17,51,0.2)]"
+                            className="w-full border border-[rgba(235,235,235,0.25)] bg-[rgba(9,9,9,0.7)] px-3 py-2 pr-9 font-mono text-xs text-[#e3e3e3] placeholder-[#696969] outline-none transition-all focus:border-[#ebebeb] focus:shadow-[0_0_10px_rgba(235,235,235,0.2)]"
                             required
                           />
-                          <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#cc1133] opacity-30">
+                          <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#ebebeb] opacity-30">
                             <Icon name={field.icon} className="h-4 w-4" />
                           </span>
                         </div>
@@ -338,8 +338,8 @@ export function Contact({ onNavigate }: ContactProps) {
                     ))}
                     <div>
                       <label className="mb-1.5 flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 bg-[#cc1133]" />
-                        <span className="font-pixel text-[8px] tracking-widest text-[#cc1133]">MESSAGE</span>
+                        <span className="h-1.5 w-1.5 bg-[#ebebeb]" />
+                        <span className="font-pixel text-[8px] tracking-widest text-[#ebebeb]">MESSAGE</span>
                       </label>
                       <div className="relative">
                         <textarea
@@ -349,10 +349,10 @@ export function Contact({ onNavigate }: ContactProps) {
                           onKeyUp={stopKeyboardPropagation}
                           placeholder="What's your quest?..."
                           rows={4}
-                          className="w-full resize-none border border-[rgba(204,17,51,0.25)] bg-[rgba(15,5,10,0.7)] px-3 py-2 pr-9 font-mono text-xs text-[#e8e0e3] placeholder-[#7a6068] outline-none transition-all focus:border-[#cc1133] focus:shadow-[0_0_10px_rgba(204,17,51,0.2)]"
+                          className="w-full resize-none border border-[rgba(235,235,235,0.25)] bg-[rgba(9,9,9,0.7)] px-3 py-2 pr-9 font-mono text-xs text-[#e3e3e3] placeholder-[#696969] outline-none transition-all focus:border-[#ebebeb] focus:shadow-[0_0_10px_rgba(235,235,235,0.2)]"
                           required
                         />
-                        <span className="pointer-events-none absolute bottom-3 right-3 text-[#cc1133] opacity-30">
+                        <span className="pointer-events-none absolute bottom-3 right-3 text-[#ebebeb] opacity-30">
                           <Icon name="pencil" className="h-4 w-4" />
                         </span>
                       </div>
@@ -361,8 +361,8 @@ export function Contact({ onNavigate }: ContactProps) {
                       type="submit"
                       className="group relative w-full overflow-hidden py-3.5 font-pixel text-[9px] tracking-widest text-white transition-all hover:brightness-[1.15]"
                       style={{
-                        background: 'linear-gradient(135deg, #cc1133, #ff1144)',
-                        boxShadow: '0 0 20px rgba(204,17,51,0.5), 0 4px 15px rgba(204,17,51,0.3)',
+                        background: 'linear-gradient(135deg, #ebebeb, #ebebeb)',
+                        boxShadow: '0 0 20px rgba(235,235,235,0.5), 0 4px 15px rgba(235,235,235,0.3)',
                       }}
                     >
                       <span className="relative z-10">&gt; TRANSMIT MESSAGE &lt;</span>
@@ -381,14 +381,14 @@ export function Contact({ onNavigate }: ContactProps) {
             className="space-y-4"
           >
             <div
-              className="relative border-[1.5px] border-[#cc1133] bg-[rgba(8,4,12,0.85)]"
-              style={{ boxShadow: '0 0 30px rgba(204,17,51,0.25), inset 0 0 20px rgba(204,17,51,0.04)' }}
+              className="relative border-[1.5px] border-[#ebebeb] bg-[rgba(6,6,6,0.85)]"
+              style={{ boxShadow: '0 0 30px rgba(235,235,235,0.25), inset 0 0 20px rgba(235,235,235,0.04)' }}
             >
               <CornerAccents />
-              <div className="flex items-center justify-between border-b border-[#cc1133]/30 px-3 py-3 sm:px-4">
-                <span className="font-pixel text-[9px] text-[#cc1133]/80 sm:text-[10px]">// SOCIAL LINKS</span>
-                <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#cc1133]">
-                  <span className="h-2 w-2 animate-pulse rounded-full bg-[#cc1133]" />
+              <div className="flex items-center justify-between border-b border-[#ebebeb]/30 px-3 py-3 sm:px-4">
+                <span className="font-pixel text-[9px] text-[#ebebeb]/80 sm:text-[10px]">// SOCIAL LINKS</span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#ebebeb]">
+                  <span className="h-2 w-2 animate-pulse rounded-full bg-[#ebebeb]" />
                 </span>
               </div>
 
@@ -404,16 +404,16 @@ export function Contact({ onNavigate }: ContactProps) {
                     animate={inView ? { opacity: 1, x: 0 } : {}}
                     transition={{ duration: 0.4, delay: 0.4 + i * 0.08 }}
                     whileHover={{ x: 4 }}
-                    className="group flex items-center gap-3 border border-[rgba(204,17,51,0.15)] bg-[rgba(204,17,51,0.04)] px-3 py-3 transition-colors hover:border-[#cc1133]/60 hover:bg-[rgba(204,17,51,0.08)] sm:gap-4 sm:px-4 sm:py-3.5"
+                    className="group flex items-center gap-3 border border-[rgba(235,235,235,0.15)] bg-[rgba(235,235,235,0.04)] px-3 py-3 transition-colors hover:border-[#ebebeb]/60 hover:bg-[rgba(235,235,235,0.08)] sm:gap-4 sm:px-4 sm:py-3.5"
                   >
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[#cc1133] bg-[#cc1133]/15 text-[#cc1133] sm:h-11 sm:w-11">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[#ebebeb] bg-[#ebebeb]/15 text-[#ebebeb] sm:h-11 sm:w-11">
                       <Icon name={socialIcons[s.label]} className="h-4 w-4 sm:h-5 sm:w-5" />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block break-words font-pixel text-[7px] leading-relaxed tracking-wider text-[#cc1133] sm:text-[9px]">{s.label}</span>
-                      <span className="mt-1 block truncate font-mono text-[13px] text-[#e8e0e3]">{s.handle}</span>
+                      <span className="block break-words font-pixel text-[7px] leading-relaxed tracking-wider text-[#ebebeb] sm:text-[9px]">{s.label}</span>
+                      <span className="mt-1 block truncate font-mono text-[13px] text-[#e3e3e3]">{s.handle}</span>
                     </span>
-                    <span className="text-[#cc1133]">
+                    <span className="text-[#ebebeb]">
                       <Icon name="chevron" className="h-4 w-4" />
                     </span>
                   </motion.a>
@@ -425,20 +425,20 @@ export function Contact({ onNavigate }: ContactProps) {
               initial={{ opacity: 0, y: 15 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.8 }}
-              className="relative flex items-center gap-3 border-[1.5px] border-[#00b4b4] bg-[rgba(0,20,20,0.8)] px-4 py-4 sm:gap-4 sm:px-5"
-              style={{ boxShadow: '0 0 20px rgba(0,180,180,0.15)' }}
+              className="relative flex items-center gap-3 border-[1.5px] border-[#7e7e7e] bg-[rgba(14,14,14,0.8)] px-4 py-4 sm:gap-4 sm:px-5"
+              style={{ boxShadow: '0 0 20px rgba(126,126,126,0.15)' }}
             >
-              <CornerAccents color="#00b4b4" />
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-[#00b4b4] bg-[rgba(0,180,180,0.1)] sm:h-12 sm:w-12">
-                <span className="h-4 w-4 animate-pulse rounded-full bg-[#00b4b4]" style={{ boxShadow: '0 0 10px #00b4b4' }} />
+              <CornerAccents color="#7e7e7e" />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-[#7e7e7e] bg-[rgba(126,126,126,0.1)] sm:h-12 sm:w-12">
+                <span className="h-4 w-4 animate-pulse rounded-full bg-[#7e7e7e]" style={{ boxShadow: '0 0 10px #7e7e7e' }} />
               </div>
               <div className="min-w-0 pr-8">
-                <div className="font-pixel text-[7px] leading-relaxed tracking-widest text-[#00b4b4] sm:text-[9px]" style={{ textShadow: '0 0 10px #00b4b480' }}>
+                <div className="font-pixel text-[7px] leading-relaxed tracking-widest text-[#7e7e7e] sm:text-[9px]" style={{ textShadow: '0 0 10px #7e7e7e80' }}>
                   AVAILABLE FOR QUESTS
                 </div>
-                <div className="mt-1 font-mono text-[11px] text-[#7a6068] sm:text-[12px]">Open for freelance &amp; collaboration</div>
+                <div className="mt-1 font-mono text-[11px] text-[#696969] sm:text-[12px]">Open for freelance &amp; collaboration</div>
               </div>
-              <div className="absolute right-4 text-[#00b4b4]/30">
+              <div className="absolute right-4 text-[#7e7e7e]/30">
                 <Icon name="play" className="h-6 w-6" />
               </div>
             </motion.div>
@@ -485,16 +485,16 @@ function SectionNav({ active, onNavigate }: { active: SectionId; onNavigate: (id
                 animate={{
                   width:       isActive ? '11px' : '8px',
                   height:      isActive ? '11px' : '8px',
-                  background:  isActive ? '#cc1133' : 'transparent',
-                  borderColor: isActive ? '#cc1133' : 'rgba(204,17,51,0.5)',
-                  boxShadow:   isActive ? '0 0 10px #cc1133, 0 0 20px rgba(204,17,51,0.4)' : 'none',
+                  background:  isActive ? '#ebebeb' : 'transparent',
+                  borderColor: isActive ? '#ebebeb' : 'rgba(235,235,235,0.5)',
+                  boxShadow:   isActive ? '0 0 10px #ebebeb, 0 0 20px rgba(235,235,235,0.4)' : 'none',
                   rotate: 45,
                 }}
                 transition={{ duration: 0.2 }}
               />
               <span
                 className="absolute -top-7 left-1/2 -translate-x-1/2 font-pixel whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 hidden sm:block"
-                style={{ fontSize: '6px', color: '#cc1133', textShadow: '0 0 8px #cc1133' }}
+                style={{ fontSize: '6px', color: '#ebebeb', textShadow: '0 0 8px #ebebeb' }}
               >
                 {SECTION_LABELS[section]}
               </span>
@@ -521,22 +521,22 @@ function NavBtn({ label, icon, onClick, side }: { label: string; icon: string; o
       className="flex-shrink-0 flex items-center gap-1.5 sm:gap-2 font-pixel transition-all whitespace-nowrap"
       style={{
         fontSize: 'clamp(7px, 2vw, 9px)',
-        color: '#7a6068',
-        border: '1px solid rgba(61,15,26,0.9)',
+        color: '#696969',
+        border: '1px solid rgba(30,30,30,0.9)',
         padding: 'clamp(6px, 2vw, 9px) clamp(8px, 3vw, 18px)',
-        background: 'rgba(8,2,6,0.78)',
+        background: 'rgba(4,4,4,0.78)',
         clipPath: clip,
       }}
       onMouseEnter={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#cc1133';
-        element.style.borderColor = '#cc1133';
-        element.style.boxShadow = '0 0 12px rgba(204,17,51,0.3)';
+        element.style.color = '#ebebeb';
+        element.style.borderColor = '#ebebeb';
+        element.style.boxShadow = '0 0 12px rgba(235,235,235,0.3)';
       }}
       onMouseLeave={e => {
         const element = e.currentTarget as HTMLElement;
-        element.style.color = '#7a6068';
-        element.style.borderColor = 'rgba(61,15,26,0.9)';
+        element.style.color = '#696969';
+        element.style.borderColor = 'rgba(30,30,30,0.9)';
         element.style.boxShadow = 'none';
       }}
     >

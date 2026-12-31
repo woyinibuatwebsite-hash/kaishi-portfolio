@@ -12,7 +12,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['Canvas', 'Game Loop', 'Platformer'],
     description: 'A side-scrolling pixel platformer. Jump, dash, and collect orbs while the HUD tracks your run.',
-    color: '#cc1133',
+    color: '#ebebeb',
     gameType: 'code-runner',
   },
   {
@@ -25,7 +25,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['Logic', 'Pattern Match', 'Time Trial'],
     description: 'Spot the bug. Click the broken line before the timer runs out. Sharper eyes = better score.',
-    color: '#22c55e',
+    color: '#898989',
     gameType: 'bug-hunter',
   },
   {
@@ -38,7 +38,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['Layout', 'CSS Grid', 'Spatial'],
     description: 'Drag and drop UI panels into the right slots. Beat the clock to clear the level.',
-    color: '#9c27b0',
+    color: '#aaaaaa',
     gameType: 'ui-puzzle',
   },
   {
@@ -51,7 +51,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['Prompts', 'Tokens', 'Playground'],
     description: 'A sandbox for prompt experiments. Tweak temperature, watch the output react, ship a working prompt.',
-    color: '#3ecf8e',
+    color: '#9c9c9c',
     gameType: 'ai-lab',
   },
   {
@@ -64,7 +64,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['WebAudio', 'Oscillator', 'MIDI'],
     description: 'A browser synth that glitches on purpose. Currently wiring macro knobs and saving presets.',
-    color: '#ff6900',
+    color: '#ebebeb',
   },
   {
     id: 'arcade',
@@ -76,7 +76,7 @@ const quests: Quest[] = [
     xpReward: 0,
     tags: ['Three.js', 'Shaders', 'CRT FX'],
     description: 'A collection of micro-arcade cabinets rendered as a single 3D room. Early concept.',
-    color: '#7289da',
+    color: '#8b8b8b',
   },
 ];
 
