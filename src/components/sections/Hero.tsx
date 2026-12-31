@@ -117,8 +117,9 @@ export function Hero({ onNavigate }: HeroProps) {
       >
         <img
           src="/assets/Xin-Main.svg" alt="Xin"
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover"
           style={{
+            objectPosition: '72% center',
             filter: 'brightness(0.92) saturate(1.1) drop-shadow(0 0 28px rgba(204,17,51,0.45))',
           }}
           draggable={false}
