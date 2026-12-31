@@ -45,7 +45,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
               style={{ clipPath: 'polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)' }}
             >
               <img
-                src="/assets/icon-kai-cat1.png"
+                src="/assets/xin-icon.svg"
                 alt="Xin"
                 className="w-6 h-6 object-contain"
                 style={{

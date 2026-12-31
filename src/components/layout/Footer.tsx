@@ -9,7 +9,7 @@ export function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
           <div className="flex items-center gap-2">
             <img
-              src="/assets/icon-kai-cat1.png"
+              src="/assets/xin-icon.svg"
               alt="Xin"
               className="w-6 h-6 object-contain"
               style={{ imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #ebebeb)' }}

@@ -11,12 +11,12 @@ const GALLERY_FILTERS = ['ALL','WORK','LIFE','CODE','EXPERIMENT'] as const;
 type GFilter = typeof GALLERY_FILTERS[number];
 
 const GALLERY: GalleryItem[] = [
-  { id:1, title:'DARK DASHBOARD',   sub:'UI/UX • WEB APP',   tag:'WORK',       image:'/assets/gallery/dark-dashboard.png' },
-  { id:2, title:'NEON CODE',        sub:'UI DESIGN ◆',       tag:'CODE',       image:'/assets/gallery/neon-code.png' },
-  { id:3, title:'MIDNIGHT SESSION', sub:'CODING ◆',          tag:'LIFE',       image:'/assets/gallery/midnight-session.png' },
-  { id:4, title:'GAME DEV',         sub:'PROJECT ◆',         tag:'WORK',       image:'/assets/gallery/game-dev.png' },
-  { id:5, title:'CONTENT CREATOR',  sub:'YOUTUBE • TIKTOK',  tag:'LIFE',       image:'/assets/gallery/content-creator.png' },
-  { id:6, title:'CHAOS MODE',       sub:'EXPERIMENT ◆',      tag:'EXPERIMENT', image:'/assets/gallery/chaos-mode.png' },
+  { id:1, title:'DARK DASHBOARD',   sub:'UI/UX • WEB APP',   tag:'WORK',       image:'/assets/gallery/xin-log-1.svg' },
+  { id:2, title:'VOID CODE',        sub:'UI DESIGN ◆',       tag:'CODE',       image:'/assets/gallery/xin-log-2.svg' },
+  { id:3, title:'MIDNIGHT SESSION', sub:'CODING ◆',          tag:'LIFE',       image:'/assets/gallery/xin-log-3.svg' },
+  { id:4, title:'GAME DEV',         sub:'PROJECT ◆',         tag:'WORK',       image:'/assets/gallery/xin-log-4.svg' },
+  { id:5, title:'CONTENT CREATOR',  sub:'YOUTUBE • TIKTOK',  tag:'LIFE',       image:'/assets/gallery/xin-log-5.svg' },
+  { id:6, title:'CHAOS MODE',       sub:'EXPERIMENT ◆',      tag:'EXPERIMENT', image:'/assets/gallery/xin-log-6.svg' },
 ];
 
 const CORE_STATS = [
@@ -188,7 +188,7 @@ function ProfileCard({inView}:{inView:boolean}) {
       <Corners c={R} s={9} />
       {/* Header label */}
       <div className="flex items-center gap-[8px] p-[12px_12px_4px]">
-        <img src="/assets/icon-kai-cat1.png" alt="" className="w-[14px] h-[14px] [image-rendering:pixelated] drop-shadow-[0_0_4px_#ebebeb]"/>
+        <img src="/assets/xin-icon.svg" alt="" className="w-[14px] h-[14px] [image-rendering:pixelated] drop-shadow-[0_0_4px_#ebebeb]"/>
         <span className="font-pixel text-[9px] tracking-[0.1em] text-[#ebebeb]">/ USER PROFILE</span>
         <div className="flex items-center gap-[2px] ml-[4px]">
           {[1,0.6,0.4].map((o,i)=>(
@@ -381,7 +381,7 @@ function BiographyPanel({inView}:{inView:boolean}) {
   return (
     <Panel>
       <Corners c={R} s={9} />
-      <PanelHeader icon="/assets/icon-kai-cat1.png" label="BIOGRAPHY"/>
+      <PanelHeader icon="/assets/xin-icon.svg" label="BIOGRAPHY"/>
 
       <div className="p-3 sm:p-[18px_17px_14px]">
         {/* Main quote row */}
@@ -404,7 +404,7 @@ function BiographyPanel({inView}:{inView:boolean}) {
           {/* Floating mascot */}
           <div className="relative shrink-0 mx-auto sm:mx-0 sm:relative sm:top-[10px]" style={{width:'clamp(80px, 22vw, 110px)'}}>
             <motion.div className="w-full animate-float-y" style={{height:'clamp(80px, 22vw, 114px)'}}>
-              <img src="/assets/icon-kai-cat1.png" alt="" className="w-full h-full object-cover object-top drop-shadow-[0_0_16px_#ebebeb88] brightness-90 rounded-[4px]" />
+              <img src="/assets/xin-icon.svg" alt="" className="w-full h-full object-cover object-top drop-shadow-[0_0_16px_#ebebeb88] brightness-90 rounded-[4px]" />
               <div className="absolute inset-0 rounded-[4px] shadow-[inset_0_0_20px_rgba(235,235,235,0.3),0_0_20px_#ebebeb44] pointer-events-none" />
               <Corners c={R} s={6}/>
             </motion.div>
@@ -446,7 +446,7 @@ function BiographyPanel({inView}:{inView:boolean}) {
               data-hoverable
               whileHover={{scale:1.06,boxShadow:`0 0 18px ${R}66`}}
             >
-              <img src={['/assets/icon-kai-code.png','/assets/icon-kai-mekanik.png','/assets/kai-icon-cat-cyber.png','/assets/icon-kai-target.png'][i]}
+              <img src={['/assets/icon-kai-code.png','/assets/icon-kai-mekanik.png','/assets/xin-icon.svg','/assets/icon-kai-target.png'][i]}
                 alt="" className="w-[14px] h-[14px] object-contain [image-rendering:pixelated] drop-shadow-[0_0_4px_#ebebeb88]" />
               <span className="font-pixel tracking-[0.05em] text-[#b1b1b1]" style={{fontSize:'clamp(9px, 2.5vw, 11px)'}}>{tag}</span>
             </motion.div>
@@ -987,7 +987,7 @@ function AboutRailStack({inView}: {onNavigate:(id:SectionId)=>void;inView:boolea
             <div className="min-w-0 flex-1 flex flex-col justify-center gap-[8px]">
               <div className="font-pixel text-[7px] tracking-[0.14em] text-[#ebebeb]">FIELD NOTES</div>
               <p className="m-0 text-[10px] leading-[1.65] text-[#bcbcbc]">
-                Built for late-night pushes, polished motion, and a clean red-signal UI that keeps the archive readable.
+                Built for late-night pushes, polished motion, and a clean white-signal domain UI that keeps the archive readable.
               </p>
             </div>
           </div>
@@ -1044,7 +1044,7 @@ function GallerySection() {
         {/* Header row */}
         <div className="flex items-center gap-[10px] p-[10px_16px] border-b border-[#1e1e1e]/70 flex-wrap row-gap-[6px]">
           <div className="flex items-center gap-[8px] shrink-0">
-            <img src="/assets/icon-kai-cat1.png" alt="" className="w-[16px] h-[16px] object-contain [image-rendering:pixelated] drop-shadow-[0_0_5px_#ebebeb]"/>
+            <img src="/assets/xin-icon.svg" alt="" className="w-[16px] h-[16px] object-contain [image-rendering:pixelated] drop-shadow-[0_0_5px_#ebebeb]"/>
             <span className="font-pixel text-[10px] tracking-widest" style={{color:R}}>DIGITAL LOGS</span>
           </div>
 
@@ -1060,7 +1060,7 @@ function GallerySection() {
                 style={{
                   border:`1px solid ${filter===f?R:'rgba(30,30,30,0.6)'}`,
                   background: filter===f?R:'rgba(4,4,4,0.8)',
-                  color: filter===f?'#fff':'#696969',
+                  color: filter===f?'#000':'#8a8a8a',
                   boxShadow: filter===f?`0 0 12px ${R}66`:'none',
                 }}
               >{f}</motion.button>
@@ -1106,7 +1106,7 @@ function GallerySection() {
                     {/* SELECTED badge */}
                     {isSel && (
                       <motion.div className="absolute top-0 left-1/2 -translate-x-1/2 bg-[#ebebeb] p-[4px_18px] [clip-path:polygon(0_0,calc(100%-8px)_0,100%_8px,100%_100%,8px_100%,0_calc(100%-8px))] shadow-[0_0_18px_#ebebeb,0_2px_8px_rgba(235,235,235,0.4)] z-10" initial={{y:-20,opacity:0}} animate={{y:0,opacity:1}}>
-                        <span className="font-pixel text-[7px] text-white tracking-[0.1em]">SELECTED</span>
+                        <span className="font-pixel text-[7px] text-black tracking-[0.1em]">SELECTED</span>
                       </motion.div>
                     )}
 

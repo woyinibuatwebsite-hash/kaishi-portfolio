@@ -446,7 +446,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
             </div>
             <button
               onClick={onComplete}
-              className="font-pixel text-[8px] px-6 py-2 bg-kai-red border border-kai-red text-white hover:bg-kai-red/80 transition-colors"
+              className="font-pixel text-[8px] px-6 py-2 bg-kai-red border border-kai-red text-black hover:bg-kai-red/80 transition-colors"
             >
               COMPLETE QUEST
             </button>
@@ -465,7 +465,7 @@ export function UIPuzzle({ onComplete }: UIPuzzleProps) {
             </div>
             <button
               onClick={onComplete}
-              className="font-pixel text-[8px] px-6 py-2 bg-kai-red border border-kai-red text-white hover:bg-kai-red/80 transition-colors"
+              className="font-pixel text-[8px] px-6 py-2 bg-kai-red border border-kai-red text-black hover:bg-kai-red/80 transition-colors"
             >
               RETURN
             </button>

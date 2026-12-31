@@ -250,14 +250,14 @@ export function Hero({ onNavigate }: HeroProps) {
             clipPath: 'polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))',
             boxShadow: '0 0 14px rgba(235,235,235,0.1)',
           }}>
-            <img src="/assets/icon-kai-cat2.png" alt=""
+            <img src="/assets/xin-icon.svg" alt=""
               style={{ width: '14px', height: '14px', objectFit: 'contain', imageRendering: 'pixelated', filter: 'drop-shadow(0 0 4px #ebebeb)', flexShrink: 0 }}
             />
             <span className="font-pixel tracking-[0.1em] sm:tracking-[0.16em] whitespace-nowrap overflow-hidden text-ellipsis" style={{ fontSize: 'clamp(7px, 2.4vw, 10px)', color: '#e3e3e3', maxWidth: '80vw' }}>
               {typedText}
               <span className="animate-blink ml-0.5" style={{ color: '#ebebeb' }}>_</span>
             </span>
-            <img src="/assets/icon-kai-cat1.png" alt=""
+            <img src="/assets/xin-icon.svg" alt=""
               style={{ width: '14px', height: '14px', objectFit: 'contain', imageRendering: 'pixelated', opacity: 0.5, flexShrink: 0 }}
             />
           </div>
@@ -544,7 +544,7 @@ function BottomHUD() {
         </div>
         <div className="flex items-center gap-1.5 sm:gap-3">
           <div className="relative shrink-0">
-            <img src="/assets/icon-kai-cat2.png" alt="" style={{width:'clamp(34px, 9vw, 50px)',height:'clamp(34px, 9vw, 50px)',objectFit:'contain',imageRendering:'pixelated',border:'1px solid #1e1e1e'}}/>
+            <img src="/assets/xin-icon.svg" alt="" style={{width:'clamp(34px, 9vw, 50px)',height:'clamp(34px, 9vw, 50px)',objectFit:'contain',imageRendering:'pixelated',border:'1px solid #1e1e1e'}}/>
             <span className="absolute -bottom-1 -right-1 w-3 sm:w-3.5 h-3 sm:h-3.5 rounded-full border-2 block" style={{background:'#898989',borderColor:'#030303',boxShadow:'0 0 7px #898989'}}/>
           </div>
           <div className="flex-1 min-w-0 space-y-1 sm:space-y-1.5">
@@ -719,7 +719,7 @@ function AIChatButton({ onClick }: { onClick: () => void }) {
       </motion.span>
 
       {/* Cat icon */}
-      <img src="/assets/icon-kai-cat1.png" alt=""
+      <img src="/assets/xin-icon.svg" alt=""
         style={{
           width: '18px', height: '18px', objectFit: 'contain', imageRendering: 'pixelated',
           filter: hovered ? 'drop-shadow(0 0 6px #ebebeb) brightness(1.2)' : 'drop-shadow(0 0 3px #ebebeb)',

@@ -500,7 +500,7 @@ function Overlay({ title, subtitle, actions }: { title: string; subtitle?: strin
             onClick={a.onClick}
             className={`font-pixel text-[8px] px-4 py-2.5 border transition-colors ${
               a.primary
-                ? 'bg-kai-red text-white border-kai-red hover:bg-kai-crimson'
+                ? 'bg-kai-red text-black border-kai-red hover:bg-kai-crimson'
                 : 'border-kai-border text-kai-muted hover:text-kai-red hover:border-kai-red'
             }`}
           >

@@ -151,7 +151,7 @@ export function AILab({ onComplete }: AILabProps) {
                     onClick={() => pickModel(slot, m.id)}
                     className={`font-pixel text-[7px] px-2 py-1 border transition-colors ${
                       active
-                        ? 'bg-kai-red/30 border-kai-red text-white'
+                        ? 'bg-kai-red/30 border-kai-red text-black'
                         : disabled
                         ? 'border-kai-border text-kai-muted/30 cursor-not-allowed'
                         : 'border-kai-border text-kai-muted hover:text-kai-red hover:border-kai-red/50'
@@ -209,7 +209,7 @@ export function AILab({ onComplete }: AILabProps) {
       <div className="flex items-center justify-between gap-4 mb-2">
         <button
           onClick={runCombination}
-          className="font-pixel text-[8px] px-5 py-2 bg-kai-red border border-kai-red text-white hover:bg-kai-red/80 transition-colors"
+          className="font-pixel text-[8px] px-5 py-2 bg-kai-red border border-kai-red text-black hover:bg-kai-red/80 transition-colors"
         >
           ▶ RUN COMBINATION
         </button>

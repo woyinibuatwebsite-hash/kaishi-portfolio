@@ -319,7 +319,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
               {/* Left: avatar + title */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <div style={{ position: 'relative', flexShrink: 0 }}>
-                  <img src="/assets/icon-kai-cat1.png" alt=""
+                  <img src="/assets/xin-icon.svg" alt=""
                     style={{ width: '30px', height: '30px', objectFit: 'contain', imageRendering: 'pixelated',
                       filter: 'drop-shadow(0 0 7px #ebebeb)' }}
                   />
@@ -399,7 +399,7 @@ export function KaiShiChatModal({ open, onClose }: KaiShiChatModalProps) {
               {/* Loading dots */}
               {loading && !streamText && (
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                  <img src="/assets/icon-kai-cat2.png" alt=""
+                  <img src="/assets/xin-icon.svg" alt=""
                     style={{ width: '26px', height: '26px', objectFit: 'contain', imageRendering: 'pixelated',
                       filter: 'drop-shadow(0 0 5px #ebebeb)', flexShrink: 0, marginTop: '4px' }}
                   />
@@ -537,7 +537,7 @@ function ChatBubble({ message, streaming }: { message: Message; streaming?: bool
           <span style={{ fontSize: '9px', color: '#ebebeb' }}>U</span>
         </div>
       ) : (
-        <img src="/assets/icon-kai-cat2.png" alt="Kai"
+        <img src="/assets/xin-icon.svg" alt="Xin"
           style={{ width: '26px', height: '26px', objectFit: 'contain', imageRendering: 'pixelated',
             filter: 'drop-shadow(0 0 5px #ebebeb)', flexShrink: 0, marginTop: '2px' }}
         />

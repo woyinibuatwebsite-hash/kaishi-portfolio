@@ -214,3 +214,8 @@ html { scroll-behavior: smooth; }
   -webkit-user-select: none;
   user-select: none;
 }
+
+/* Domain expansion: every image/video renders monochrome */
+img, video {
+  filter: grayscale(1) contrast(1.04) !important;
+}
